@@ -1,0 +1,210 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"system_stm32l4xx.c"
+  16              		.text
+  17              		.section	.text.SystemInit,"ax",%progbits
+  18              		.align	1
+  19              		.global	SystemInit
+  20              		.syntax unified
+  21              		.thumb
+  22              		.thumb_func
+  24              	SystemInit:
+  25              		@ args = 0, pretend = 0, frame = 0
+  26              		@ frame_needed = 0, uses_anonymous_args = 0
+  27              		@ link register save eliminated.
+  28 0000 034A     		ldr	r2, .L2
+  29 0002 D2F88830 		ldr	r3, [r2, #136]
+  30 0006 43F47003 		orr	r3, r3, #15728640
+  31 000a C2F88830 		str	r3, [r2, #136]
+  32 000e 7047     		bx	lr
+  33              	.L3:
+  34              		.align	2
+  35              	.L2:
+  36 0010 00ED00E0 		.word	-536810240
+  38              		.section	.text.SystemCoreClockUpdate,"ax",%progbits
+  39              		.align	1
+  40              		.global	SystemCoreClockUpdate
+  41              		.syntax unified
+  42              		.thumb
+  43              		.thumb_func
+  45              	SystemCoreClockUpdate:
+  46              		@ args = 0, pretend = 0, frame = 0
+  47              		@ frame_needed = 0, uses_anonymous_args = 0
+  48              		@ link register save eliminated.
+  49 0000 2D4B     		ldr	r3, .L19
+  50 0002 1B68     		ldr	r3, [r3]
+  51 0004 13F0080F 		tst	r3, #8
+  52 0008 15D1     		bne	.L5
+  53 000a 2B4B     		ldr	r3, .L19
+  54 000c D3F89430 		ldr	r3, [r3, #148]
+  55 0010 C3F30323 		ubfx	r3, r3, #8, #4
+  56              	.L6:
+  57 0014 294A     		ldr	r2, .L19+4
+  58 0016 52F82320 		ldr	r2, [r2, r3, lsl #2]
+  59 001a 274B     		ldr	r3, .L19
+  60 001c 9B68     		ldr	r3, [r3, #8]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s 			page 2
+
+
+  61 001e 03F00C03 		and	r3, r3, #12
+  62 0022 082B     		cmp	r3, #8
+  63 0024 20D0     		beq	.L7
+  64 0026 0BD8     		bhi	.L8
+  65 0028 DBB1     		cbz	r3, .L9
+  66 002a 042B     		cmp	r3, #4
+  67 002c 41D1     		bne	.L11
+  68 002e 244B     		ldr	r3, .L19+8
+  69 0030 244A     		ldr	r2, .L19+12
+  70 0032 1A60     		str	r2, [r3]
+  71 0034 2EE0     		b	.L13
+  72              	.L5:
+  73 0036 204B     		ldr	r3, .L19
+  74 0038 1B68     		ldr	r3, [r3]
+  75 003a C3F30313 		ubfx	r3, r3, #4, #4
+  76 003e E9E7     		b	.L6
+  77              	.L8:
+  78 0040 0C2B     		cmp	r3, #12
+  79 0042 36D1     		bne	.L11
+  80 0044 1C4B     		ldr	r3, .L19
+  81 0046 D968     		ldr	r1, [r3, #12]
+  82 0048 01F00301 		and	r1, r1, #3
+  83 004c DB68     		ldr	r3, [r3, #12]
+  84 004e C3F30313 		ubfx	r3, r3, #4, #4
+  85 0052 0133     		adds	r3, r3, #1
+  86 0054 0229     		cmp	r1, #2
+  87 0056 0BD0     		beq	.L14
+  88 0058 0329     		cmp	r1, #3
+  89 005a 26D0     		beq	.L15
+  90 005c B2FBF3F2 		udiv	r2, r2, r3
+  91 0060 09E0     		b	.L17
+  92              	.L9:
+  93 0062 174B     		ldr	r3, .L19+8
+  94 0064 1A60     		str	r2, [r3]
+  95 0066 15E0     		b	.L13
+  96              	.L7:
+  97 0068 154B     		ldr	r3, .L19+8
+  98 006a 174A     		ldr	r2, .L19+16
+  99 006c 1A60     		str	r2, [r3]
+ 100 006e 11E0     		b	.L13
+ 101              	.L14:
+ 102 0070 144A     		ldr	r2, .L19+12
+ 103 0072 B2FBF3F2 		udiv	r2, r2, r3
+ 104              	.L17:
+ 105 0076 1049     		ldr	r1, .L19
+ 106 0078 CB68     		ldr	r3, [r1, #12]
+ 107 007a C3F30623 		ubfx	r3, r3, #8, #7
+ 108 007e 02FB03F3 		mul	r3, r2, r3
+ 109 0082 CA68     		ldr	r2, [r1, #12]
+ 110 0084 C2F34162 		ubfx	r2, r2, #25, #2
+ 111 0088 0132     		adds	r2, r2, #1
+ 112 008a 5200     		lsls	r2, r2, #1
+ 113 008c B3FBF2F3 		udiv	r3, r3, r2
+ 114 0090 0B4A     		ldr	r2, .L19+8
+ 115 0092 1360     		str	r3, [r2]
+ 116              	.L13:
+ 117 0094 084B     		ldr	r3, .L19
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s 			page 3
+
+
+ 118 0096 9B68     		ldr	r3, [r3, #8]
+ 119 0098 C3F30313 		ubfx	r3, r3, #4, #4
+ 120 009c 0B4A     		ldr	r2, .L19+20
+ 121 009e D15C     		ldrb	r1, [r2, r3]	@ zero_extendqisi2
+ 122 00a0 074A     		ldr	r2, .L19+8
+ 123 00a2 1368     		ldr	r3, [r2]
+ 124 00a4 CB40     		lsrs	r3, r3, r1
+ 125 00a6 1360     		str	r3, [r2]
+ 126 00a8 7047     		bx	lr
+ 127              	.L15:
+ 128 00aa 074A     		ldr	r2, .L19+16
+ 129 00ac B2FBF3F2 		udiv	r2, r2, r3
+ 130 00b0 E1E7     		b	.L17
+ 131              	.L11:
+ 132 00b2 034B     		ldr	r3, .L19+8
+ 133 00b4 1A60     		str	r2, [r3]
+ 134 00b6 EDE7     		b	.L13
+ 135              	.L20:
+ 136              		.align	2
+ 137              	.L19:
+ 138 00b8 00100240 		.word	1073876992
+ 139 00bc 00000000 		.word	MSIRangeTable
+ 140 00c0 00000000 		.word	SystemCoreClock
+ 141 00c4 0024F400 		.word	16000000
+ 142 00c8 00127A00 		.word	8000000
+ 143 00cc 00000000 		.word	AHBPrescTable
+ 145              		.global	MSIRangeTable
+ 146              		.section	.rodata.MSIRangeTable,"a"
+ 147              		.align	2
+ 150              	MSIRangeTable:
+ 151 0000 A0860100 		.word	100000
+ 152 0004 400D0300 		.word	200000
+ 153 0008 801A0600 		.word	400000
+ 154 000c 00350C00 		.word	800000
+ 155 0010 40420F00 		.word	1000000
+ 156 0014 80841E00 		.word	2000000
+ 157 0018 00093D00 		.word	4000000
+ 158 001c 00127A00 		.word	8000000
+ 159 0020 0024F400 		.word	16000000
+ 160 0024 00366E01 		.word	24000000
+ 161 0028 0048E801 		.word	32000000
+ 162 002c 006CDC02 		.word	48000000
+ 163              		.global	APBPrescTable
+ 164              		.section	.rodata.APBPrescTable,"a"
+ 165              		.align	2
+ 168              	APBPrescTable:
+ 169 0000 00000000 		.ascii	"\000\000\000\000\001\002\003\004"
+ 169      01020304 
+ 170              		.global	AHBPrescTable
+ 171              		.section	.rodata.AHBPrescTable,"a"
+ 172              		.align	2
+ 175              	AHBPrescTable:
+ 176 0000 00000000 		.ascii	"\000\000\000\000\000\000\000\000\001\002\003\004\006"
+ 176      00000000 
+ 176      01020304 
+ 176      06
+ 177 000d 070809   		.ascii	"\007\010\011"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s 			page 4
+
+
+ 178              		.global	SystemCoreClock
+ 179              		.section	.data.SystemCoreClock,"aw"
+ 180              		.align	2
+ 183              	SystemCoreClock:
+ 184 0000 00093D00 		.word	4000000
+ 185              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s 			page 5
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 system_stm32l4xx.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:18     .text.SystemInit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:24     .text.SystemInit:00000000 SystemInit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:36     .text.SystemInit:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:39     .text.SystemCoreClockUpdate:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:45     .text.SystemCoreClockUpdate:00000000 SystemCoreClockUpdate
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:138    .text.SystemCoreClockUpdate:000000b8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:150    .rodata.MSIRangeTable:00000000 MSIRangeTable
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:183    .data.SystemCoreClock:00000000 SystemCoreClock
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:175    .rodata.AHBPrescTable:00000000 AHBPrescTable
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:147    .rodata.MSIRangeTable:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:168    .rodata.APBPrescTable:00000000 APBPrescTable
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:165    .rodata.APBPrescTable:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:172    .rodata.AHBPrescTable:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBxT8If.s:180    .data.SystemCoreClock:00000000 $d
+
+NO UNDEFINED SYMBOLS

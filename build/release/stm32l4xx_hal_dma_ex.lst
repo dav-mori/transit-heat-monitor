@@ -1,0 +1,244 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"stm32l4xx_hal_dma_ex.c"
+  16              		.text
+  17              		.section	.text.HAL_DMAEx_ConfigMuxSync,"ax",%progbits
+  18              		.align	1
+  19              		.global	HAL_DMAEx_ConfigMuxSync
+  20              		.syntax unified
+  21              		.thumb
+  22              		.thumb_func
+  24              	HAL_DMAEx_ConfigMuxSync:
+  25              		@ args = 0, pretend = 0, frame = 0
+  26              		@ frame_needed = 0, uses_anonymous_args = 0
+  27 0000 90F82530 		ldrb	r3, [r0, #37]	@ zero_extendqisi2
+  28 0004 012B     		cmp	r3, #1
+  29 0006 23D1     		bne	.L2
+  30 0008 90F82430 		ldrb	r3, [r0, #36]	@ zero_extendqisi2
+  31 000c 012B     		cmp	r3, #1
+  32 000e 23D0     		beq	.L4
+  33 0010 10B5     		push	{r4, lr}
+  34 0012 0123     		movs	r3, #1
+  35 0014 80F82430 		strb	r3, [r0, #36]
+  36 0018 D0F848E0 		ldr	lr, [r0, #72]
+  37 001c DEF80020 		ldr	r2, [lr]
+  38 0020 D2B2     		uxtb	r2, r2
+  39 0022 0B68     		ldr	r3, [r1]
+  40 0024 CC68     		ldr	r4, [r1, #12]
+  41 0026 04F1FF3C 		add	ip, r4, #-1
+  42 002a 43EACC43 		orr	r3, r3, ip, lsl #19
+  43 002e 4C68     		ldr	r4, [r1, #4]
+  44 0030 2343     		orrs	r3, r3, r4
+  45 0032 91F808C0 		ldrb	ip, [r1, #8]	@ zero_extendqisi2
+  46 0036 43EA0C43 		orr	r3, r3, ip, lsl #16
+  47 003a 497A     		ldrb	r1, [r1, #9]	@ zero_extendqisi2
+  48 003c 43EA4123 		orr	r3, r3, r1, lsl #9
+  49 0040 1343     		orrs	r3, r3, r2
+  50 0042 CEF80030 		str	r3, [lr]
+  51 0046 0023     		movs	r3, #0
+  52 0048 80F82430 		strb	r3, [r0, #36]
+  53 004c 1846     		mov	r0, r3
+  54 004e 10BD     		pop	{r4, pc}
+  55              	.L2:
+  56 0050 8023     		movs	r3, #128
+  57 0052 C363     		str	r3, [r0, #60]
+  58 0054 0120     		movs	r0, #1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s 			page 2
+
+
+  59 0056 7047     		bx	lr
+  60              	.L4:
+  61 0058 0220     		movs	r0, #2
+  62 005a 7047     		bx	lr
+  64              		.section	.text.HAL_DMAEx_ConfigMuxRequestGenerator,"ax",%progbits
+  65              		.align	1
+  66              		.global	HAL_DMAEx_ConfigMuxRequestGenerator
+  67              		.syntax unified
+  68              		.thumb
+  69              		.thumb_func
+  71              	HAL_DMAEx_ConfigMuxRequestGenerator:
+  72              		@ args = 0, pretend = 0, frame = 0
+  73              		@ frame_needed = 0, uses_anonymous_args = 0
+  74              		@ link register save eliminated.
+  75 0000 90F82530 		ldrb	r3, [r0, #37]	@ zero_extendqisi2
+  76 0004 426D     		ldr	r2, [r0, #84]
+  77 0006 5AB1     		cbz	r2, .L18
+  78 0008 DBB2     		uxtb	r3, r3
+  79 000a D2F800C0 		ldr	ip, [r2]
+  80 000e 1CF4803F 		tst	ip, #65536
+  81 0012 01D1     		bne	.L12
+  82 0014 012B     		cmp	r3, #1
+  83 0016 07D0     		beq	.L19
+  84              	.L12:
+  85 0018 8023     		movs	r3, #128
+  86 001a C363     		str	r3, [r0, #60]
+  87 001c 0120     		movs	r0, #1
+  88 001e 7047     		bx	lr
+  89              	.L18:
+  90 0020 4023     		movs	r3, #64
+  91 0022 C363     		str	r3, [r0, #60]
+  92 0024 0120     		movs	r0, #1
+  93 0026 7047     		bx	lr
+  94              	.L19:
+  95 0028 90F82430 		ldrb	r3, [r0, #36]	@ zero_extendqisi2
+  96 002c 012B     		cmp	r3, #1
+  97 002e 12D0     		beq	.L13
+  98 0030 10B4     		push	{r4}
+  99 0032 0123     		movs	r3, #1
+ 100 0034 80F82430 		strb	r3, [r0, #36]
+ 101 0038 0B68     		ldr	r3, [r1]
+ 102 003a 8C68     		ldr	r4, [r1, #8]
+ 103 003c 04F1FF3C 		add	ip, r4, #-1
+ 104 0040 43EACC43 		orr	r3, r3, ip, lsl #19
+ 105 0044 4968     		ldr	r1, [r1, #4]
+ 106 0046 0B43     		orrs	r3, r3, r1
+ 107 0048 1360     		str	r3, [r2]
+ 108 004a 0023     		movs	r3, #0
+ 109 004c 80F82430 		strb	r3, [r0, #36]
+ 110 0050 1846     		mov	r0, r3
+ 111 0052 10BC     		pop	{r4}
+ 112 0054 7047     		bx	lr
+ 113              	.L13:
+ 114 0056 0220     		movs	r0, #2
+ 115 0058 7047     		bx	lr
+ 117              		.section	.text.HAL_DMAEx_EnableMuxRequestGenerator,"ax",%progbits
+ 118              		.align	1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s 			page 3
+
+
+ 119              		.global	HAL_DMAEx_EnableMuxRequestGenerator
+ 120              		.syntax unified
+ 121              		.thumb
+ 122              		.thumb_func
+ 124              	HAL_DMAEx_EnableMuxRequestGenerator:
+ 125              		@ args = 0, pretend = 0, frame = 0
+ 126              		@ frame_needed = 0, uses_anonymous_args = 0
+ 127              		@ link register save eliminated.
+ 128 0000 90F82530 		ldrb	r3, [r0, #37]	@ zero_extendqisi2
+ 129 0004 3BB1     		cbz	r3, .L22
+ 130 0006 436D     		ldr	r3, [r0, #84]
+ 131 0008 3BB1     		cbz	r3, .L23
+ 132 000a 1A68     		ldr	r2, [r3]
+ 133 000c 42F48032 		orr	r2, r2, #65536
+ 134 0010 1A60     		str	r2, [r3]
+ 135 0012 0020     		movs	r0, #0
+ 136 0014 7047     		bx	lr
+ 137              	.L22:
+ 138 0016 0120     		movs	r0, #1
+ 139 0018 7047     		bx	lr
+ 140              	.L23:
+ 141 001a 0120     		movs	r0, #1
+ 142 001c 7047     		bx	lr
+ 144              		.section	.text.HAL_DMAEx_DisableMuxRequestGenerator,"ax",%progbits
+ 145              		.align	1
+ 146              		.global	HAL_DMAEx_DisableMuxRequestGenerator
+ 147              		.syntax unified
+ 148              		.thumb
+ 149              		.thumb_func
+ 151              	HAL_DMAEx_DisableMuxRequestGenerator:
+ 152              		@ args = 0, pretend = 0, frame = 0
+ 153              		@ frame_needed = 0, uses_anonymous_args = 0
+ 154              		@ link register save eliminated.
+ 155 0000 90F82530 		ldrb	r3, [r0, #37]	@ zero_extendqisi2
+ 156 0004 3BB1     		cbz	r3, .L26
+ 157 0006 436D     		ldr	r3, [r0, #84]
+ 158 0008 3BB1     		cbz	r3, .L27
+ 159 000a 1A68     		ldr	r2, [r3]
+ 160 000c 22F48032 		bic	r2, r2, #65536
+ 161 0010 1A60     		str	r2, [r3]
+ 162 0012 0020     		movs	r0, #0
+ 163 0014 7047     		bx	lr
+ 164              	.L26:
+ 165 0016 0120     		movs	r0, #1
+ 166 0018 7047     		bx	lr
+ 167              	.L27:
+ 168 001a 0120     		movs	r0, #1
+ 169 001c 7047     		bx	lr
+ 171              		.section	.text.HAL_DMAEx_MUX_IRQHandler,"ax",%progbits
+ 172              		.align	1
+ 173              		.global	HAL_DMAEx_MUX_IRQHandler
+ 174              		.syntax unified
+ 175              		.thumb
+ 176              		.thumb_func
+ 178              	HAL_DMAEx_MUX_IRQHandler:
+ 179              		@ args = 0, pretend = 0, frame = 0
+ 180              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s 			page 4
+
+
+ 181 0000 10B5     		push	{r4, lr}
+ 182 0002 0446     		mov	r4, r0
+ 183 0004 C36C     		ldr	r3, [r0, #76]
+ 184 0006 1A68     		ldr	r2, [r3]
+ 185 0008 036D     		ldr	r3, [r0, #80]
+ 186 000a 1A42     		tst	r2, r3
+ 187 000c 0ED0     		beq	.L29
+ 188 000e 826C     		ldr	r2, [r0, #72]
+ 189 0010 1368     		ldr	r3, [r2]
+ 190 0012 23F48073 		bic	r3, r3, #256
+ 191 0016 1360     		str	r3, [r2]
+ 192 0018 C36C     		ldr	r3, [r0, #76]
+ 193 001a 026D     		ldr	r2, [r0, #80]
+ 194 001c 5A60     		str	r2, [r3, #4]
+ 195 001e C36B     		ldr	r3, [r0, #60]
+ 196 0020 43F40073 		orr	r3, r3, #512
+ 197 0024 C363     		str	r3, [r0, #60]
+ 198 0026 436B     		ldr	r3, [r0, #52]
+ 199 0028 03B1     		cbz	r3, .L29
+ 200 002a 9847     		blx	r3
+ 201              	.L29:
+ 202 002c 636D     		ldr	r3, [r4, #84]
+ 203 002e 9BB1     		cbz	r3, .L28
+ 204 0030 A26D     		ldr	r2, [r4, #88]
+ 205 0032 1168     		ldr	r1, [r2]
+ 206 0034 E26D     		ldr	r2, [r4, #92]
+ 207 0036 1142     		tst	r1, r2
+ 208 0038 0ED0     		beq	.L28
+ 209 003a 1A68     		ldr	r2, [r3]
+ 210 003c 22F48072 		bic	r2, r2, #256
+ 211 0040 1A60     		str	r2, [r3]
+ 212 0042 A36D     		ldr	r3, [r4, #88]
+ 213 0044 E26D     		ldr	r2, [r4, #92]
+ 214 0046 5A60     		str	r2, [r3, #4]
+ 215 0048 E36B     		ldr	r3, [r4, #60]
+ 216 004a 43F48063 		orr	r3, r3, #1024
+ 217 004e E363     		str	r3, [r4, #60]
+ 218 0050 636B     		ldr	r3, [r4, #52]
+ 219 0052 0BB1     		cbz	r3, .L28
+ 220 0054 2046     		mov	r0, r4
+ 221 0056 9847     		blx	r3
+ 222              	.L28:
+ 223 0058 10BD     		pop	{r4, pc}
+ 225              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s 			page 5
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32l4xx_hal_dma_ex.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:18     .text.HAL_DMAEx_ConfigMuxSync:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:24     .text.HAL_DMAEx_ConfigMuxSync:00000000 HAL_DMAEx_ConfigMuxSync
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:65     .text.HAL_DMAEx_ConfigMuxRequestGenerator:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:71     .text.HAL_DMAEx_ConfigMuxRequestGenerator:00000000 HAL_DMAEx_ConfigMuxRequestGenerator
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:118    .text.HAL_DMAEx_EnableMuxRequestGenerator:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:124    .text.HAL_DMAEx_EnableMuxRequestGenerator:00000000 HAL_DMAEx_EnableMuxRequestGenerator
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:145    .text.HAL_DMAEx_DisableMuxRequestGenerator:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:151    .text.HAL_DMAEx_DisableMuxRequestGenerator:00000000 HAL_DMAEx_DisableMuxRequestGenerator
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:172    .text.HAL_DMAEx_MUX_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBsqDTK.s:178    .text.HAL_DMAEx_MUX_IRQHandler:00000000 HAL_DMAEx_MUX_IRQHandler
+
+NO UNDEFINED SYMBOLS

@@ -1,0 +1,1979 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"stm32l4xx_hal_pwr_ex.c"
+  16              		.text
+  17              		.section	.text.HAL_PWREx_GetVoltageRange,"ax",%progbits
+  18              		.align	1
+  19              		.global	HAL_PWREx_GetVoltageRange
+  20              		.syntax unified
+  21              		.thumb
+  22              		.thumb_func
+  24              	HAL_PWREx_GetVoltageRange:
+  25              		@ args = 0, pretend = 0, frame = 0
+  26              		@ frame_needed = 0, uses_anonymous_args = 0
+  27              		@ link register save eliminated.
+  28 0000 074B     		ldr	r3, .L4
+  29 0002 1868     		ldr	r0, [r3]
+  30 0004 00F4C060 		and	r0, r0, #1536
+  31 0008 B0F5806F 		cmp	r0, #1024
+  32 000c 04D0     		beq	.L1
+  33 000e D3F88000 		ldr	r0, [r3, #128]
+  34 0012 10F48070 		ands	r0, r0, #256
+  35 0016 00D1     		bne	.L3
+  36              	.L1:
+  37 0018 7047     		bx	lr
+  38              	.L3:
+  39 001a 4FF40070 		mov	r0, #512
+  40 001e FBE7     		b	.L1
+  41              	.L5:
+  42              		.align	2
+  43              	.L4:
+  44 0020 00700040 		.word	1073770496
+  46              		.section	.text.HAL_PWREx_ControlVoltageScaling,"ax",%progbits
+  47              		.align	1
+  48              		.global	HAL_PWREx_ControlVoltageScaling
+  49              		.syntax unified
+  50              		.thumb
+  51              		.thumb_func
+  53              	HAL_PWREx_ControlVoltageScaling:
+  54              		@ args = 0, pretend = 0, frame = 0
+  55              		@ frame_needed = 0, uses_anonymous_args = 0
+  56              		@ link register save eliminated.
+  57 0000 0028     		cmp	r0, #0
+  58 0002 36D1     		bne	.L7
+  59 0004 3E4B     		ldr	r3, .L23
+  60 0006 1B68     		ldr	r3, [r3]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 2
+
+
+  61 0008 03F4C063 		and	r3, r3, #1536
+  62 000c B3F5806F 		cmp	r3, #1024
+  63 0010 08D0     		beq	.L20
+  64 0012 3B4A     		ldr	r2, .L23
+  65 0014 D2F88030 		ldr	r3, [r2, #128]
+  66 0018 23F48073 		bic	r3, r3, #256
+  67 001c C2F88030 		str	r3, [r2, #128]
+  68 0020 0020     		movs	r0, #0
+  69 0022 7047     		bx	lr
+  70              	.L20:
+  71 0024 364A     		ldr	r2, .L23
+  72 0026 D2F88030 		ldr	r3, [r2, #128]
+  73 002a 23F48073 		bic	r3, r3, #256
+  74 002e C2F88030 		str	r3, [r2, #128]
+  75 0032 1368     		ldr	r3, [r2]
+  76 0034 23F4C063 		bic	r3, r3, #1536
+  77 0038 43F40073 		orr	r3, r3, #512
+  78 003c 1360     		str	r3, [r2]
+  79 003e 314B     		ldr	r3, .L23+4
+  80 0040 1B68     		ldr	r3, [r3]
+  81 0042 3222     		movs	r2, #50
+  82 0044 02FB03F3 		mul	r3, r2, r3
+  83 0048 2F4A     		ldr	r2, .L23+8
+  84 004a A2FB0323 		umull	r2, r3, r2, r3
+  85 004e 9B0C     		lsrs	r3, r3, #18
+  86 0050 0133     		adds	r3, r3, #1
+  87 0052 00E0     		b	.L9
+  88              	.L11:
+  89 0054 013B     		subs	r3, r3, #1
+  90              	.L9:
+  91 0056 2A4A     		ldr	r2, .L23
+  92 0058 5269     		ldr	r2, [r2, #20]
+  93 005a 12F4806F 		tst	r2, #1024
+  94 005e 01D0     		beq	.L10
+  95 0060 002B     		cmp	r3, #0
+  96 0062 F7D1     		bne	.L11
+  97              	.L10:
+  98 0064 264B     		ldr	r3, .L23
+  99 0066 5B69     		ldr	r3, [r3, #20]
+ 100 0068 13F4806F 		tst	r3, #1024
+ 101 006c 44D1     		bne	.L18
+ 102 006e 0020     		movs	r0, #0
+ 103 0070 7047     		bx	lr
+ 104              	.L7:
+ 105 0072 B0F5007F 		cmp	r0, #512
+ 106 0076 08D0     		beq	.L21
+ 107 0078 214A     		ldr	r2, .L23
+ 108 007a 1368     		ldr	r3, [r2]
+ 109 007c 23F4C063 		bic	r3, r3, #1536
+ 110 0080 43F48063 		orr	r3, r3, #1024
+ 111 0084 1360     		str	r3, [r2]
+ 112 0086 0020     		movs	r0, #0
+ 113 0088 7047     		bx	lr
+ 114              	.L21:
+ 115 008a 1D4B     		ldr	r3, .L23
+ 116 008c 1B68     		ldr	r3, [r3]
+ 117 008e 03F4C063 		and	r3, r3, #1536
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 3
+
+
+ 118 0092 B3F5806F 		cmp	r3, #1024
+ 119 0096 08D0     		beq	.L22
+ 120 0098 194A     		ldr	r2, .L23
+ 121 009a D2F88030 		ldr	r3, [r2, #128]
+ 122 009e 43F48073 		orr	r3, r3, #256
+ 123 00a2 C2F88030 		str	r3, [r2, #128]
+ 124 00a6 0020     		movs	r0, #0
+ 125 00a8 7047     		bx	lr
+ 126              	.L22:
+ 127 00aa 154A     		ldr	r2, .L23
+ 128 00ac D2F88030 		ldr	r3, [r2, #128]
+ 129 00b0 43F48073 		orr	r3, r3, #256
+ 130 00b4 C2F88030 		str	r3, [r2, #128]
+ 131 00b8 1368     		ldr	r3, [r2]
+ 132 00ba 23F4C063 		bic	r3, r3, #1536
+ 133 00be 43F40073 		orr	r3, r3, #512
+ 134 00c2 1360     		str	r3, [r2]
+ 135 00c4 0F4B     		ldr	r3, .L23+4
+ 136 00c6 1B68     		ldr	r3, [r3]
+ 137 00c8 3222     		movs	r2, #50
+ 138 00ca 02FB03F3 		mul	r3, r2, r3
+ 139 00ce 0E4A     		ldr	r2, .L23+8
+ 140 00d0 A2FB0323 		umull	r2, r3, r2, r3
+ 141 00d4 9B0C     		lsrs	r3, r3, #18
+ 142 00d6 0133     		adds	r3, r3, #1
+ 143 00d8 00E0     		b	.L15
+ 144              	.L17:
+ 145 00da 013B     		subs	r3, r3, #1
+ 146              	.L15:
+ 147 00dc 084A     		ldr	r2, .L23
+ 148 00de 5269     		ldr	r2, [r2, #20]
+ 149 00e0 12F4806F 		tst	r2, #1024
+ 150 00e4 01D0     		beq	.L16
+ 151 00e6 002B     		cmp	r3, #0
+ 152 00e8 F7D1     		bne	.L17
+ 153              	.L16:
+ 154 00ea 054B     		ldr	r3, .L23
+ 155 00ec 5B69     		ldr	r3, [r3, #20]
+ 156 00ee 13F4806F 		tst	r3, #1024
+ 157 00f2 03D1     		bne	.L19
+ 158 00f4 0020     		movs	r0, #0
+ 159 00f6 7047     		bx	lr
+ 160              	.L18:
+ 161 00f8 0320     		movs	r0, #3
+ 162 00fa 7047     		bx	lr
+ 163              	.L19:
+ 164 00fc 0320     		movs	r0, #3
+ 165 00fe 7047     		bx	lr
+ 166              	.L24:
+ 167              		.align	2
+ 168              	.L23:
+ 169 0100 00700040 		.word	1073770496
+ 170 0104 00000000 		.word	SystemCoreClock
+ 171 0108 83DE1B43 		.word	1125899907
+ 173              		.section	.text.HAL_PWREx_EnableBatteryCharging,"ax",%progbits
+ 174              		.align	1
+ 175              		.global	HAL_PWREx_EnableBatteryCharging
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 4
+
+
+ 176              		.syntax unified
+ 177              		.thumb
+ 178              		.thumb_func
+ 180              	HAL_PWREx_EnableBatteryCharging:
+ 181              		@ args = 0, pretend = 0, frame = 0
+ 182              		@ frame_needed = 0, uses_anonymous_args = 0
+ 183              		@ link register save eliminated.
+ 184 0000 054A     		ldr	r2, .L26
+ 185 0002 D368     		ldr	r3, [r2, #12]
+ 186 0004 23F40073 		bic	r3, r3, #512
+ 187 0008 0343     		orrs	r3, r3, r0
+ 188 000a D360     		str	r3, [r2, #12]
+ 189 000c D368     		ldr	r3, [r2, #12]
+ 190 000e 43F48073 		orr	r3, r3, #256
+ 191 0012 D360     		str	r3, [r2, #12]
+ 192 0014 7047     		bx	lr
+ 193              	.L27:
+ 194 0016 00BF     		.align	2
+ 195              	.L26:
+ 196 0018 00700040 		.word	1073770496
+ 198              		.section	.text.HAL_PWREx_DisableBatteryCharging,"ax",%progbits
+ 199              		.align	1
+ 200              		.global	HAL_PWREx_DisableBatteryCharging
+ 201              		.syntax unified
+ 202              		.thumb
+ 203              		.thumb_func
+ 205              	HAL_PWREx_DisableBatteryCharging:
+ 206              		@ args = 0, pretend = 0, frame = 0
+ 207              		@ frame_needed = 0, uses_anonymous_args = 0
+ 208              		@ link register save eliminated.
+ 209 0000 024A     		ldr	r2, .L29
+ 210 0002 D368     		ldr	r3, [r2, #12]
+ 211 0004 23F48073 		bic	r3, r3, #256
+ 212 0008 D360     		str	r3, [r2, #12]
+ 213 000a 7047     		bx	lr
+ 214              	.L30:
+ 215              		.align	2
+ 216              	.L29:
+ 217 000c 00700040 		.word	1073770496
+ 219              		.section	.text.HAL_PWREx_EnableVddUSB,"ax",%progbits
+ 220              		.align	1
+ 221              		.global	HAL_PWREx_EnableVddUSB
+ 222              		.syntax unified
+ 223              		.thumb
+ 224              		.thumb_func
+ 226              	HAL_PWREx_EnableVddUSB:
+ 227              		@ args = 0, pretend = 0, frame = 0
+ 228              		@ frame_needed = 0, uses_anonymous_args = 0
+ 229              		@ link register save eliminated.
+ 230 0000 024A     		ldr	r2, .L32
+ 231 0002 5368     		ldr	r3, [r2, #4]
+ 232 0004 43F48063 		orr	r3, r3, #1024
+ 233 0008 5360     		str	r3, [r2, #4]
+ 234 000a 7047     		bx	lr
+ 235              	.L33:
+ 236              		.align	2
+ 237              	.L32:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 5
+
+
+ 238 000c 00700040 		.word	1073770496
+ 240              		.section	.text.HAL_PWREx_DisableVddUSB,"ax",%progbits
+ 241              		.align	1
+ 242              		.global	HAL_PWREx_DisableVddUSB
+ 243              		.syntax unified
+ 244              		.thumb
+ 245              		.thumb_func
+ 247              	HAL_PWREx_DisableVddUSB:
+ 248              		@ args = 0, pretend = 0, frame = 0
+ 249              		@ frame_needed = 0, uses_anonymous_args = 0
+ 250              		@ link register save eliminated.
+ 251 0000 024A     		ldr	r2, .L35
+ 252 0002 5368     		ldr	r3, [r2, #4]
+ 253 0004 23F48063 		bic	r3, r3, #1024
+ 254 0008 5360     		str	r3, [r2, #4]
+ 255 000a 7047     		bx	lr
+ 256              	.L36:
+ 257              		.align	2
+ 258              	.L35:
+ 259 000c 00700040 		.word	1073770496
+ 261              		.section	.text.HAL_PWREx_EnableVddIO2,"ax",%progbits
+ 262              		.align	1
+ 263              		.global	HAL_PWREx_EnableVddIO2
+ 264              		.syntax unified
+ 265              		.thumb
+ 266              		.thumb_func
+ 268              	HAL_PWREx_EnableVddIO2:
+ 269              		@ args = 0, pretend = 0, frame = 0
+ 270              		@ frame_needed = 0, uses_anonymous_args = 0
+ 271              		@ link register save eliminated.
+ 272 0000 024A     		ldr	r2, .L38
+ 273 0002 5368     		ldr	r3, [r2, #4]
+ 274 0004 43F40073 		orr	r3, r3, #512
+ 275 0008 5360     		str	r3, [r2, #4]
+ 276 000a 7047     		bx	lr
+ 277              	.L39:
+ 278              		.align	2
+ 279              	.L38:
+ 280 000c 00700040 		.word	1073770496
+ 282              		.section	.text.HAL_PWREx_DisableVddIO2,"ax",%progbits
+ 283              		.align	1
+ 284              		.global	HAL_PWREx_DisableVddIO2
+ 285              		.syntax unified
+ 286              		.thumb
+ 287              		.thumb_func
+ 289              	HAL_PWREx_DisableVddIO2:
+ 290              		@ args = 0, pretend = 0, frame = 0
+ 291              		@ frame_needed = 0, uses_anonymous_args = 0
+ 292              		@ link register save eliminated.
+ 293 0000 024A     		ldr	r2, .L41
+ 294 0002 5368     		ldr	r3, [r2, #4]
+ 295 0004 23F40073 		bic	r3, r3, #512
+ 296 0008 5360     		str	r3, [r2, #4]
+ 297 000a 7047     		bx	lr
+ 298              	.L42:
+ 299              		.align	2
+ 300              	.L41:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 6
+
+
+ 301 000c 00700040 		.word	1073770496
+ 303              		.section	.text.HAL_PWREx_EnableInternalWakeUpLine,"ax",%progbits
+ 304              		.align	1
+ 305              		.global	HAL_PWREx_EnableInternalWakeUpLine
+ 306              		.syntax unified
+ 307              		.thumb
+ 308              		.thumb_func
+ 310              	HAL_PWREx_EnableInternalWakeUpLine:
+ 311              		@ args = 0, pretend = 0, frame = 0
+ 312              		@ frame_needed = 0, uses_anonymous_args = 0
+ 313              		@ link register save eliminated.
+ 314 0000 024A     		ldr	r2, .L44
+ 315 0002 9368     		ldr	r3, [r2, #8]
+ 316 0004 43F40043 		orr	r3, r3, #32768
+ 317 0008 9360     		str	r3, [r2, #8]
+ 318 000a 7047     		bx	lr
+ 319              	.L45:
+ 320              		.align	2
+ 321              	.L44:
+ 322 000c 00700040 		.word	1073770496
+ 324              		.section	.text.HAL_PWREx_DisableInternalWakeUpLine,"ax",%progbits
+ 325              		.align	1
+ 326              		.global	HAL_PWREx_DisableInternalWakeUpLine
+ 327              		.syntax unified
+ 328              		.thumb
+ 329              		.thumb_func
+ 331              	HAL_PWREx_DisableInternalWakeUpLine:
+ 332              		@ args = 0, pretend = 0, frame = 0
+ 333              		@ frame_needed = 0, uses_anonymous_args = 0
+ 334              		@ link register save eliminated.
+ 335 0000 024A     		ldr	r2, .L47
+ 336 0002 9368     		ldr	r3, [r2, #8]
+ 337 0004 23F40043 		bic	r3, r3, #32768
+ 338 0008 9360     		str	r3, [r2, #8]
+ 339 000a 7047     		bx	lr
+ 340              	.L48:
+ 341              		.align	2
+ 342              	.L47:
+ 343 000c 00700040 		.word	1073770496
+ 345              		.section	.text.HAL_PWREx_EnableGPIOPullUp,"ax",%progbits
+ 346              		.align	1
+ 347              		.global	HAL_PWREx_EnableGPIOPullUp
+ 348              		.syntax unified
+ 349              		.thumb
+ 350              		.thumb_func
+ 352              	HAL_PWREx_EnableGPIOPullUp:
+ 353              		@ args = 0, pretend = 0, frame = 0
+ 354              		@ frame_needed = 0, uses_anonymous_args = 0
+ 355              		@ link register save eliminated.
+ 356 0000 0428     		cmp	r0, #4
+ 357 0002 5ED0     		beq	.L50
+ 358 0004 10D9     		bls	.L63
+ 359 0006 0728     		cmp	r0, #7
+ 360 0008 6FD0     		beq	.L58
+ 361 000a 32D8     		bhi	.L59
+ 362 000c 0528     		cmp	r0, #5
+ 363 000e 62D0     		beq	.L60
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 7
+
+
+ 364 0010 0628     		cmp	r0, #6
+ 365 0012 2CD1     		bne	.L64
+ 366 0014 3A4B     		ldr	r3, .L68
+ 367 0016 1A6D     		ldr	r2, [r3, #80]
+ 368 0018 0A43     		orrs	r2, r2, r1
+ 369 001a 1A65     		str	r2, [r3, #80]
+ 370 001c 5A6D     		ldr	r2, [r3, #84]
+ 371 001e 22EA0102 		bic	r2, r2, r1
+ 372 0022 5A65     		str	r2, [r3, #84]
+ 373 0024 0020     		movs	r0, #0
+ 374 0026 7047     		bx	lr
+ 375              	.L63:
+ 376 0028 0228     		cmp	r0, #2
+ 377 002a 40D0     		beq	.L52
+ 378 002c 11D8     		bhi	.L53
+ 379 002e 0028     		cmp	r0, #0
+ 380 0030 2FD0     		beq	.L54
+ 381 0032 0128     		cmp	r0, #1
+ 382 0034 0BD1     		bne	.L65
+ 383 0036 324B     		ldr	r3, .L68
+ 384 0038 9A6A     		ldr	r2, [r3, #40]
+ 385 003a 0A43     		orrs	r2, r2, r1
+ 386 003c 9A62     		str	r2, [r3, #40]
+ 387 003e DA6A     		ldr	r2, [r3, #44]
+ 388 0040 21F01001 		bic	r1, r1, #16
+ 389 0044 22EA0102 		bic	r2, r2, r1
+ 390 0048 DA62     		str	r2, [r3, #44]
+ 391 004a 0020     		movs	r0, #0
+ 392 004c 7047     		bx	lr
+ 393              	.L65:
+ 394 004e 0120     		movs	r0, #1
+ 395 0050 7047     		bx	lr
+ 396              	.L53:
+ 397 0052 0328     		cmp	r0, #3
+ 398 0054 09D1     		bne	.L66
+ 399 0056 2A4B     		ldr	r3, .L68
+ 400 0058 9A6B     		ldr	r2, [r3, #56]
+ 401 005a 0A43     		orrs	r2, r2, r1
+ 402 005c 9A63     		str	r2, [r3, #56]
+ 403 005e DA6B     		ldr	r2, [r3, #60]
+ 404 0060 22EA0102 		bic	r2, r2, r1
+ 405 0064 DA63     		str	r2, [r3, #60]
+ 406 0066 0020     		movs	r0, #0
+ 407 0068 7047     		bx	lr
+ 408              	.L66:
+ 409 006a 0120     		movs	r0, #1
+ 410 006c 7047     		bx	lr
+ 411              	.L64:
+ 412 006e 0120     		movs	r0, #1
+ 413 0070 7047     		bx	lr
+ 414              	.L59:
+ 415 0072 0828     		cmp	r0, #8
+ 416 0074 0BD1     		bne	.L67
+ 417 0076 224B     		ldr	r3, .L68
+ 418 0078 1A6E     		ldr	r2, [r3, #96]
+ 419 007a C1F30B01 		ubfx	r1, r1, #0, #12
+ 420 007e 0A43     		orrs	r2, r2, r1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 8
+
+
+ 421 0080 1A66     		str	r2, [r3, #96]
+ 422 0082 5A6E     		ldr	r2, [r3, #100]
+ 423 0084 22EA0102 		bic	r2, r2, r1
+ 424 0088 5A66     		str	r2, [r3, #100]
+ 425 008a 0020     		movs	r0, #0
+ 426 008c 7047     		bx	lr
+ 427              	.L67:
+ 428 008e 0120     		movs	r0, #1
+ 429 0090 7047     		bx	lr
+ 430              	.L54:
+ 431 0092 1B4B     		ldr	r3, .L68
+ 432 0094 1A6A     		ldr	r2, [r3, #32]
+ 433 0096 21F48040 		bic	r0, r1, #16384
+ 434 009a 0243     		orrs	r2, r2, r0
+ 435 009c 1A62     		str	r2, [r3, #32]
+ 436 009e 5A6A     		ldr	r2, [r3, #36]
+ 437 00a0 21F42041 		bic	r1, r1, #40960
+ 438 00a4 22EA0102 		bic	r2, r2, r1
+ 439 00a8 5A62     		str	r2, [r3, #36]
+ 440 00aa 0020     		movs	r0, #0
+ 441 00ac 7047     		bx	lr
+ 442              	.L52:
+ 443 00ae 144B     		ldr	r3, .L68
+ 444 00b0 1A6B     		ldr	r2, [r3, #48]
+ 445 00b2 0A43     		orrs	r2, r2, r1
+ 446 00b4 1A63     		str	r2, [r3, #48]
+ 447 00b6 5A6B     		ldr	r2, [r3, #52]
+ 448 00b8 22EA0102 		bic	r2, r2, r1
+ 449 00bc 5A63     		str	r2, [r3, #52]
+ 450 00be 0020     		movs	r0, #0
+ 451 00c0 7047     		bx	lr
+ 452              	.L50:
+ 453 00c2 0F4B     		ldr	r3, .L68
+ 454 00c4 1A6C     		ldr	r2, [r3, #64]
+ 455 00c6 0A43     		orrs	r2, r2, r1
+ 456 00c8 1A64     		str	r2, [r3, #64]
+ 457 00ca 5A6C     		ldr	r2, [r3, #68]
+ 458 00cc 22EA0102 		bic	r2, r2, r1
+ 459 00d0 5A64     		str	r2, [r3, #68]
+ 460 00d2 0020     		movs	r0, #0
+ 461 00d4 7047     		bx	lr
+ 462              	.L60:
+ 463 00d6 0A4B     		ldr	r3, .L68
+ 464 00d8 9A6C     		ldr	r2, [r3, #72]
+ 465 00da 0A43     		orrs	r2, r2, r1
+ 466 00dc 9A64     		str	r2, [r3, #72]
+ 467 00de DA6C     		ldr	r2, [r3, #76]
+ 468 00e0 22EA0102 		bic	r2, r2, r1
+ 469 00e4 DA64     		str	r2, [r3, #76]
+ 470 00e6 0020     		movs	r0, #0
+ 471 00e8 7047     		bx	lr
+ 472              	.L58:
+ 473 00ea 054B     		ldr	r3, .L68
+ 474 00ec 9A6D     		ldr	r2, [r3, #88]
+ 475 00ee 89B2     		uxth	r1, r1
+ 476 00f0 0A43     		orrs	r2, r2, r1
+ 477 00f2 9A65     		str	r2, [r3, #88]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 9
+
+
+ 478 00f4 DA6D     		ldr	r2, [r3, #92]
+ 479 00f6 22EA0102 		bic	r2, r2, r1
+ 480 00fa DA65     		str	r2, [r3, #92]
+ 481 00fc 0020     		movs	r0, #0
+ 482 00fe 7047     		bx	lr
+ 483              	.L69:
+ 484              		.align	2
+ 485              	.L68:
+ 486 0100 00700040 		.word	1073770496
+ 488              		.section	.text.HAL_PWREx_DisableGPIOPullUp,"ax",%progbits
+ 489              		.align	1
+ 490              		.global	HAL_PWREx_DisableGPIOPullUp
+ 491              		.syntax unified
+ 492              		.thumb
+ 493              		.thumb_func
+ 495              	HAL_PWREx_DisableGPIOPullUp:
+ 496              		@ args = 0, pretend = 0, frame = 0
+ 497              		@ frame_needed = 0, uses_anonymous_args = 0
+ 498              		@ link register save eliminated.
+ 499 0000 0428     		cmp	r0, #4
+ 500 0002 46D0     		beq	.L71
+ 501 0004 0DD9     		bls	.L84
+ 502 0006 0728     		cmp	r0, #7
+ 503 0008 51D0     		beq	.L79
+ 504 000a 26D8     		bhi	.L80
+ 505 000c 0528     		cmp	r0, #5
+ 506 000e 47D0     		beq	.L81
+ 507 0010 0628     		cmp	r0, #6
+ 508 0012 20D1     		bne	.L85
+ 509 0014 2A4A     		ldr	r2, .L89
+ 510 0016 136D     		ldr	r3, [r2, #80]
+ 511 0018 23EA0103 		bic	r3, r3, r1
+ 512 001c 1365     		str	r3, [r2, #80]
+ 513 001e 0020     		movs	r0, #0
+ 514 0020 7047     		bx	lr
+ 515              	.L84:
+ 516 0022 0228     		cmp	r0, #2
+ 517 0024 2ED0     		beq	.L73
+ 518 0026 0BD8     		bhi	.L74
+ 519 0028 20B3     		cbz	r0, .L75
+ 520 002a 0128     		cmp	r0, #1
+ 521 002c 06D1     		bne	.L86
+ 522 002e 244A     		ldr	r2, .L89
+ 523 0030 936A     		ldr	r3, [r2, #40]
+ 524 0032 23EA0103 		bic	r3, r3, r1
+ 525 0036 9362     		str	r3, [r2, #40]
+ 526 0038 0020     		movs	r0, #0
+ 527 003a 7047     		bx	lr
+ 528              	.L86:
+ 529 003c 0120     		movs	r0, #1
+ 530 003e 7047     		bx	lr
+ 531              	.L74:
+ 532 0040 0328     		cmp	r0, #3
+ 533 0042 06D1     		bne	.L87
+ 534 0044 1E4A     		ldr	r2, .L89
+ 535 0046 936B     		ldr	r3, [r2, #56]
+ 536 0048 23EA0103 		bic	r3, r3, r1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 10
+
+
+ 537 004c 9363     		str	r3, [r2, #56]
+ 538 004e 0020     		movs	r0, #0
+ 539 0050 7047     		bx	lr
+ 540              	.L87:
+ 541 0052 0120     		movs	r0, #1
+ 542 0054 7047     		bx	lr
+ 543              	.L85:
+ 544 0056 0120     		movs	r0, #1
+ 545 0058 7047     		bx	lr
+ 546              	.L80:
+ 547 005a 0828     		cmp	r0, #8
+ 548 005c 08D1     		bne	.L88
+ 549 005e 184A     		ldr	r2, .L89
+ 550 0060 136E     		ldr	r3, [r2, #96]
+ 551 0062 C1F30B01 		ubfx	r1, r1, #0, #12
+ 552 0066 23EA0103 		bic	r3, r3, r1
+ 553 006a 1366     		str	r3, [r2, #96]
+ 554 006c 0020     		movs	r0, #0
+ 555 006e 7047     		bx	lr
+ 556              	.L88:
+ 557 0070 0120     		movs	r0, #1
+ 558 0072 7047     		bx	lr
+ 559              	.L75:
+ 560 0074 124A     		ldr	r2, .L89
+ 561 0076 136A     		ldr	r3, [r2, #32]
+ 562 0078 21F48041 		bic	r1, r1, #16384
+ 563 007c 23EA0101 		bic	r1, r3, r1
+ 564 0080 1162     		str	r1, [r2, #32]
+ 565 0082 7047     		bx	lr
+ 566              	.L73:
+ 567 0084 0E4A     		ldr	r2, .L89
+ 568 0086 136B     		ldr	r3, [r2, #48]
+ 569 0088 23EA0103 		bic	r3, r3, r1
+ 570 008c 1363     		str	r3, [r2, #48]
+ 571 008e 0020     		movs	r0, #0
+ 572 0090 7047     		bx	lr
+ 573              	.L71:
+ 574 0092 0B4A     		ldr	r2, .L89
+ 575 0094 136C     		ldr	r3, [r2, #64]
+ 576 0096 23EA0103 		bic	r3, r3, r1
+ 577 009a 1364     		str	r3, [r2, #64]
+ 578 009c 0020     		movs	r0, #0
+ 579 009e 7047     		bx	lr
+ 580              	.L81:
+ 581 00a0 074A     		ldr	r2, .L89
+ 582 00a2 936C     		ldr	r3, [r2, #72]
+ 583 00a4 23EA0103 		bic	r3, r3, r1
+ 584 00a8 9364     		str	r3, [r2, #72]
+ 585 00aa 0020     		movs	r0, #0
+ 586 00ac 7047     		bx	lr
+ 587              	.L79:
+ 588 00ae 044A     		ldr	r2, .L89
+ 589 00b0 936D     		ldr	r3, [r2, #88]
+ 590 00b2 89B2     		uxth	r1, r1
+ 591 00b4 23EA0101 		bic	r1, r3, r1
+ 592 00b8 9165     		str	r1, [r2, #88]
+ 593 00ba 0020     		movs	r0, #0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 11
+
+
+ 594 00bc 7047     		bx	lr
+ 595              	.L90:
+ 596 00be 00BF     		.align	2
+ 597              	.L89:
+ 598 00c0 00700040 		.word	1073770496
+ 600              		.section	.text.HAL_PWREx_EnableGPIOPullDown,"ax",%progbits
+ 601              		.align	1
+ 602              		.global	HAL_PWREx_EnableGPIOPullDown
+ 603              		.syntax unified
+ 604              		.thumb
+ 605              		.thumb_func
+ 607              	HAL_PWREx_EnableGPIOPullDown:
+ 608              		@ args = 0, pretend = 0, frame = 0
+ 609              		@ frame_needed = 0, uses_anonymous_args = 0
+ 610              		@ link register save eliminated.
+ 611 0000 0428     		cmp	r0, #4
+ 612 0002 5ED0     		beq	.L92
+ 613 0004 10D9     		bls	.L105
+ 614 0006 0728     		cmp	r0, #7
+ 615 0008 6FD0     		beq	.L100
+ 616 000a 32D8     		bhi	.L101
+ 617 000c 0528     		cmp	r0, #5
+ 618 000e 62D0     		beq	.L102
+ 619 0010 0628     		cmp	r0, #6
+ 620 0012 2CD1     		bne	.L106
+ 621 0014 3A4B     		ldr	r3, .L110
+ 622 0016 5A6D     		ldr	r2, [r3, #84]
+ 623 0018 0A43     		orrs	r2, r2, r1
+ 624 001a 5A65     		str	r2, [r3, #84]
+ 625 001c 1A6D     		ldr	r2, [r3, #80]
+ 626 001e 22EA0102 		bic	r2, r2, r1
+ 627 0022 1A65     		str	r2, [r3, #80]
+ 628 0024 0020     		movs	r0, #0
+ 629 0026 7047     		bx	lr
+ 630              	.L105:
+ 631 0028 0228     		cmp	r0, #2
+ 632 002a 40D0     		beq	.L94
+ 633 002c 11D8     		bhi	.L95
+ 634 002e 0028     		cmp	r0, #0
+ 635 0030 2FD0     		beq	.L96
+ 636 0032 0128     		cmp	r0, #1
+ 637 0034 0BD1     		bne	.L107
+ 638 0036 324B     		ldr	r3, .L110
+ 639 0038 DA6A     		ldr	r2, [r3, #44]
+ 640 003a 21F01000 		bic	r0, r1, #16
+ 641 003e 0243     		orrs	r2, r2, r0
+ 642 0040 DA62     		str	r2, [r3, #44]
+ 643 0042 9A6A     		ldr	r2, [r3, #40]
+ 644 0044 22EA0102 		bic	r2, r2, r1
+ 645 0048 9A62     		str	r2, [r3, #40]
+ 646 004a 0020     		movs	r0, #0
+ 647 004c 7047     		bx	lr
+ 648              	.L107:
+ 649 004e 0120     		movs	r0, #1
+ 650 0050 7047     		bx	lr
+ 651              	.L95:
+ 652 0052 0328     		cmp	r0, #3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 12
+
+
+ 653 0054 09D1     		bne	.L108
+ 654 0056 2A4B     		ldr	r3, .L110
+ 655 0058 DA6B     		ldr	r2, [r3, #60]
+ 656 005a 0A43     		orrs	r2, r2, r1
+ 657 005c DA63     		str	r2, [r3, #60]
+ 658 005e 9A6B     		ldr	r2, [r3, #56]
+ 659 0060 22EA0102 		bic	r2, r2, r1
+ 660 0064 9A63     		str	r2, [r3, #56]
+ 661 0066 0020     		movs	r0, #0
+ 662 0068 7047     		bx	lr
+ 663              	.L108:
+ 664 006a 0120     		movs	r0, #1
+ 665 006c 7047     		bx	lr
+ 666              	.L106:
+ 667 006e 0120     		movs	r0, #1
+ 668 0070 7047     		bx	lr
+ 669              	.L101:
+ 670 0072 0828     		cmp	r0, #8
+ 671 0074 0BD1     		bne	.L109
+ 672 0076 224B     		ldr	r3, .L110
+ 673 0078 5A6E     		ldr	r2, [r3, #100]
+ 674 007a C1F30B01 		ubfx	r1, r1, #0, #12
+ 675 007e 0A43     		orrs	r2, r2, r1
+ 676 0080 5A66     		str	r2, [r3, #100]
+ 677 0082 1A6E     		ldr	r2, [r3, #96]
+ 678 0084 22EA0102 		bic	r2, r2, r1
+ 679 0088 1A66     		str	r2, [r3, #96]
+ 680 008a 0020     		movs	r0, #0
+ 681 008c 7047     		bx	lr
+ 682              	.L109:
+ 683 008e 0120     		movs	r0, #1
+ 684 0090 7047     		bx	lr
+ 685              	.L96:
+ 686 0092 1B4B     		ldr	r3, .L110
+ 687 0094 5A6A     		ldr	r2, [r3, #36]
+ 688 0096 21F42040 		bic	r0, r1, #40960
+ 689 009a 0243     		orrs	r2, r2, r0
+ 690 009c 5A62     		str	r2, [r3, #36]
+ 691 009e 1A6A     		ldr	r2, [r3, #32]
+ 692 00a0 21F48041 		bic	r1, r1, #16384
+ 693 00a4 22EA0102 		bic	r2, r2, r1
+ 694 00a8 1A62     		str	r2, [r3, #32]
+ 695 00aa 0020     		movs	r0, #0
+ 696 00ac 7047     		bx	lr
+ 697              	.L94:
+ 698 00ae 144B     		ldr	r3, .L110
+ 699 00b0 5A6B     		ldr	r2, [r3, #52]
+ 700 00b2 0A43     		orrs	r2, r2, r1
+ 701 00b4 5A63     		str	r2, [r3, #52]
+ 702 00b6 1A6B     		ldr	r2, [r3, #48]
+ 703 00b8 22EA0102 		bic	r2, r2, r1
+ 704 00bc 1A63     		str	r2, [r3, #48]
+ 705 00be 0020     		movs	r0, #0
+ 706 00c0 7047     		bx	lr
+ 707              	.L92:
+ 708 00c2 0F4B     		ldr	r3, .L110
+ 709 00c4 5A6C     		ldr	r2, [r3, #68]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 13
+
+
+ 710 00c6 0A43     		orrs	r2, r2, r1
+ 711 00c8 5A64     		str	r2, [r3, #68]
+ 712 00ca 1A6C     		ldr	r2, [r3, #64]
+ 713 00cc 22EA0102 		bic	r2, r2, r1
+ 714 00d0 1A64     		str	r2, [r3, #64]
+ 715 00d2 0020     		movs	r0, #0
+ 716 00d4 7047     		bx	lr
+ 717              	.L102:
+ 718 00d6 0A4B     		ldr	r3, .L110
+ 719 00d8 DA6C     		ldr	r2, [r3, #76]
+ 720 00da 0A43     		orrs	r2, r2, r1
+ 721 00dc DA64     		str	r2, [r3, #76]
+ 722 00de 9A6C     		ldr	r2, [r3, #72]
+ 723 00e0 22EA0102 		bic	r2, r2, r1
+ 724 00e4 9A64     		str	r2, [r3, #72]
+ 725 00e6 0020     		movs	r0, #0
+ 726 00e8 7047     		bx	lr
+ 727              	.L100:
+ 728 00ea 054B     		ldr	r3, .L110
+ 729 00ec DA6D     		ldr	r2, [r3, #92]
+ 730 00ee 89B2     		uxth	r1, r1
+ 731 00f0 0A43     		orrs	r2, r2, r1
+ 732 00f2 DA65     		str	r2, [r3, #92]
+ 733 00f4 9A6D     		ldr	r2, [r3, #88]
+ 734 00f6 22EA0102 		bic	r2, r2, r1
+ 735 00fa 9A65     		str	r2, [r3, #88]
+ 736 00fc 0020     		movs	r0, #0
+ 737 00fe 7047     		bx	lr
+ 738              	.L111:
+ 739              		.align	2
+ 740              	.L110:
+ 741 0100 00700040 		.word	1073770496
+ 743              		.section	.text.HAL_PWREx_DisableGPIOPullDown,"ax",%progbits
+ 744              		.align	1
+ 745              		.global	HAL_PWREx_DisableGPIOPullDown
+ 746              		.syntax unified
+ 747              		.thumb
+ 748              		.thumb_func
+ 750              	HAL_PWREx_DisableGPIOPullDown:
+ 751              		@ args = 0, pretend = 0, frame = 0
+ 752              		@ frame_needed = 0, uses_anonymous_args = 0
+ 753              		@ link register save eliminated.
+ 754 0000 0428     		cmp	r0, #4
+ 755 0002 48D0     		beq	.L113
+ 756 0004 0DD9     		bls	.L126
+ 757 0006 0728     		cmp	r0, #7
+ 758 0008 53D0     		beq	.L121
+ 759 000a 28D8     		bhi	.L122
+ 760 000c 0528     		cmp	r0, #5
+ 761 000e 49D0     		beq	.L123
+ 762 0010 0628     		cmp	r0, #6
+ 763 0012 22D1     		bne	.L127
+ 764 0014 2B4A     		ldr	r2, .L131
+ 765 0016 536D     		ldr	r3, [r2, #84]
+ 766 0018 23EA0103 		bic	r3, r3, r1
+ 767 001c 5365     		str	r3, [r2, #84]
+ 768 001e 0020     		movs	r0, #0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 14
+
+
+ 769 0020 7047     		bx	lr
+ 770              	.L126:
+ 771 0022 0228     		cmp	r0, #2
+ 772 0024 30D0     		beq	.L115
+ 773 0026 0DD8     		bhi	.L116
+ 774 0028 30B3     		cbz	r0, .L117
+ 775 002a 0128     		cmp	r0, #1
+ 776 002c 08D1     		bne	.L128
+ 777 002e 254A     		ldr	r2, .L131
+ 778 0030 D36A     		ldr	r3, [r2, #44]
+ 779 0032 21F01001 		bic	r1, r1, #16
+ 780 0036 23EA0101 		bic	r1, r3, r1
+ 781 003a D162     		str	r1, [r2, #44]
+ 782 003c 0020     		movs	r0, #0
+ 783 003e 7047     		bx	lr
+ 784              	.L128:
+ 785 0040 0120     		movs	r0, #1
+ 786 0042 7047     		bx	lr
+ 787              	.L116:
+ 788 0044 0328     		cmp	r0, #3
+ 789 0046 06D1     		bne	.L129
+ 790 0048 1E4A     		ldr	r2, .L131
+ 791 004a D36B     		ldr	r3, [r2, #60]
+ 792 004c 23EA0103 		bic	r3, r3, r1
+ 793 0050 D363     		str	r3, [r2, #60]
+ 794 0052 0020     		movs	r0, #0
+ 795 0054 7047     		bx	lr
+ 796              	.L129:
+ 797 0056 0120     		movs	r0, #1
+ 798 0058 7047     		bx	lr
+ 799              	.L127:
+ 800 005a 0120     		movs	r0, #1
+ 801 005c 7047     		bx	lr
+ 802              	.L122:
+ 803 005e 0828     		cmp	r0, #8
+ 804 0060 08D1     		bne	.L130
+ 805 0062 184A     		ldr	r2, .L131
+ 806 0064 536E     		ldr	r3, [r2, #100]
+ 807 0066 C1F30B01 		ubfx	r1, r1, #0, #12
+ 808 006a 23EA0103 		bic	r3, r3, r1
+ 809 006e 5366     		str	r3, [r2, #100]
+ 810 0070 0020     		movs	r0, #0
+ 811 0072 7047     		bx	lr
+ 812              	.L130:
+ 813 0074 0120     		movs	r0, #1
+ 814 0076 7047     		bx	lr
+ 815              	.L117:
+ 816 0078 124A     		ldr	r2, .L131
+ 817 007a 536A     		ldr	r3, [r2, #36]
+ 818 007c 21F42041 		bic	r1, r1, #40960
+ 819 0080 23EA0101 		bic	r1, r3, r1
+ 820 0084 5162     		str	r1, [r2, #36]
+ 821 0086 7047     		bx	lr
+ 822              	.L115:
+ 823 0088 0E4A     		ldr	r2, .L131
+ 824 008a 536B     		ldr	r3, [r2, #52]
+ 825 008c 23EA0103 		bic	r3, r3, r1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 15
+
+
+ 826 0090 5363     		str	r3, [r2, #52]
+ 827 0092 0020     		movs	r0, #0
+ 828 0094 7047     		bx	lr
+ 829              	.L113:
+ 830 0096 0B4A     		ldr	r2, .L131
+ 831 0098 536C     		ldr	r3, [r2, #68]
+ 832 009a 23EA0103 		bic	r3, r3, r1
+ 833 009e 5364     		str	r3, [r2, #68]
+ 834 00a0 0020     		movs	r0, #0
+ 835 00a2 7047     		bx	lr
+ 836              	.L123:
+ 837 00a4 074A     		ldr	r2, .L131
+ 838 00a6 D36C     		ldr	r3, [r2, #76]
+ 839 00a8 23EA0103 		bic	r3, r3, r1
+ 840 00ac D364     		str	r3, [r2, #76]
+ 841 00ae 0020     		movs	r0, #0
+ 842 00b0 7047     		bx	lr
+ 843              	.L121:
+ 844 00b2 044A     		ldr	r2, .L131
+ 845 00b4 D36D     		ldr	r3, [r2, #92]
+ 846 00b6 89B2     		uxth	r1, r1
+ 847 00b8 23EA0101 		bic	r1, r3, r1
+ 848 00bc D165     		str	r1, [r2, #92]
+ 849 00be 0020     		movs	r0, #0
+ 850 00c0 7047     		bx	lr
+ 851              	.L132:
+ 852 00c2 00BF     		.align	2
+ 853              	.L131:
+ 854 00c4 00700040 		.word	1073770496
+ 856              		.section	.text.HAL_PWREx_EnablePullUpPullDownConfig,"ax",%progbits
+ 857              		.align	1
+ 858              		.global	HAL_PWREx_EnablePullUpPullDownConfig
+ 859              		.syntax unified
+ 860              		.thumb
+ 861              		.thumb_func
+ 863              	HAL_PWREx_EnablePullUpPullDownConfig:
+ 864              		@ args = 0, pretend = 0, frame = 0
+ 865              		@ frame_needed = 0, uses_anonymous_args = 0
+ 866              		@ link register save eliminated.
+ 867 0000 024A     		ldr	r2, .L134
+ 868 0002 9368     		ldr	r3, [r2, #8]
+ 869 0004 43F48063 		orr	r3, r3, #1024
+ 870 0008 9360     		str	r3, [r2, #8]
+ 871 000a 7047     		bx	lr
+ 872              	.L135:
+ 873              		.align	2
+ 874              	.L134:
+ 875 000c 00700040 		.word	1073770496
+ 877              		.section	.text.HAL_PWREx_DisablePullUpPullDownConfig,"ax",%progbits
+ 878              		.align	1
+ 879              		.global	HAL_PWREx_DisablePullUpPullDownConfig
+ 880              		.syntax unified
+ 881              		.thumb
+ 882              		.thumb_func
+ 884              	HAL_PWREx_DisablePullUpPullDownConfig:
+ 885              		@ args = 0, pretend = 0, frame = 0
+ 886              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 16
+
+
+ 887              		@ link register save eliminated.
+ 888 0000 024A     		ldr	r2, .L137
+ 889 0002 9368     		ldr	r3, [r2, #8]
+ 890 0004 23F48063 		bic	r3, r3, #1024
+ 891 0008 9360     		str	r3, [r2, #8]
+ 892 000a 7047     		bx	lr
+ 893              	.L138:
+ 894              		.align	2
+ 895              	.L137:
+ 896 000c 00700040 		.word	1073770496
+ 898              		.section	.text.HAL_PWREx_SetSRAM2ContentRetention,"ax",%progbits
+ 899              		.align	1
+ 900              		.global	HAL_PWREx_SetSRAM2ContentRetention
+ 901              		.syntax unified
+ 902              		.thumb
+ 903              		.thumb_func
+ 905              	HAL_PWREx_SetSRAM2ContentRetention:
+ 906              		@ args = 0, pretend = 0, frame = 0
+ 907              		@ frame_needed = 0, uses_anonymous_args = 0
+ 908              		@ link register save eliminated.
+ 909 0000 28B9     		cbnz	r0, .L140
+ 910 0002 094A     		ldr	r2, .L143
+ 911 0004 9368     		ldr	r3, [r2, #8]
+ 912 0006 23F48073 		bic	r3, r3, #256
+ 913 000a 9360     		str	r3, [r2, #8]
+ 914 000c 7047     		bx	lr
+ 915              	.L140:
+ 916 000e B0F5807F 		cmp	r0, #256
+ 917 0012 06D1     		bne	.L142
+ 918 0014 044A     		ldr	r2, .L143
+ 919 0016 9368     		ldr	r3, [r2, #8]
+ 920 0018 43F48073 		orr	r3, r3, #256
+ 921 001c 9360     		str	r3, [r2, #8]
+ 922 001e 0020     		movs	r0, #0
+ 923 0020 7047     		bx	lr
+ 924              	.L142:
+ 925 0022 0120     		movs	r0, #1
+ 926 0024 7047     		bx	lr
+ 927              	.L144:
+ 928 0026 00BF     		.align	2
+ 929              	.L143:
+ 930 0028 00700040 		.word	1073770496
+ 932              		.section	.text.HAL_PWREx_EnableSRAM2ContentRetention,"ax",%progbits
+ 933              		.align	1
+ 934              		.global	HAL_PWREx_EnableSRAM2ContentRetention
+ 935              		.syntax unified
+ 936              		.thumb
+ 937              		.thumb_func
+ 939              	HAL_PWREx_EnableSRAM2ContentRetention:
+ 940              		@ args = 0, pretend = 0, frame = 0
+ 941              		@ frame_needed = 0, uses_anonymous_args = 0
+ 942 0000 08B5     		push	{r3, lr}
+ 943 0002 4FF48070 		mov	r0, #256
+ 944 0006 FFF7FEFF 		bl	HAL_PWREx_SetSRAM2ContentRetention
+ 945 000a 08BD     		pop	{r3, pc}
+ 947              		.section	.text.HAL_PWREx_DisableSRAM2ContentRetention,"ax",%progbits
+ 948              		.align	1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 17
+
+
+ 949              		.global	HAL_PWREx_DisableSRAM2ContentRetention
+ 950              		.syntax unified
+ 951              		.thumb
+ 952              		.thumb_func
+ 954              	HAL_PWREx_DisableSRAM2ContentRetention:
+ 955              		@ args = 0, pretend = 0, frame = 0
+ 956              		@ frame_needed = 0, uses_anonymous_args = 0
+ 957 0000 08B5     		push	{r3, lr}
+ 958 0002 0020     		movs	r0, #0
+ 959 0004 FFF7FEFF 		bl	HAL_PWREx_SetSRAM2ContentRetention
+ 960 0008 08BD     		pop	{r3, pc}
+ 962              		.section	.text.HAL_PWREx_EnableSRAM3ContentRetention,"ax",%progbits
+ 963              		.align	1
+ 964              		.global	HAL_PWREx_EnableSRAM3ContentRetention
+ 965              		.syntax unified
+ 966              		.thumb
+ 967              		.thumb_func
+ 969              	HAL_PWREx_EnableSRAM3ContentRetention:
+ 970              		@ args = 0, pretend = 0, frame = 0
+ 971              		@ frame_needed = 0, uses_anonymous_args = 0
+ 972              		@ link register save eliminated.
+ 973 0000 024A     		ldr	r2, .L150
+ 974 0002 1368     		ldr	r3, [r2]
+ 975 0004 43F01003 		orr	r3, r3, #16
+ 976 0008 1360     		str	r3, [r2]
+ 977 000a 7047     		bx	lr
+ 978              	.L151:
+ 979              		.align	2
+ 980              	.L150:
+ 981 000c 00700040 		.word	1073770496
+ 983              		.section	.text.HAL_PWREx_DisableSRAM3ContentRetention,"ax",%progbits
+ 984              		.align	1
+ 985              		.global	HAL_PWREx_DisableSRAM3ContentRetention
+ 986              		.syntax unified
+ 987              		.thumb
+ 988              		.thumb_func
+ 990              	HAL_PWREx_DisableSRAM3ContentRetention:
+ 991              		@ args = 0, pretend = 0, frame = 0
+ 992              		@ frame_needed = 0, uses_anonymous_args = 0
+ 993              		@ link register save eliminated.
+ 994 0000 024A     		ldr	r2, .L153
+ 995 0002 1368     		ldr	r3, [r2]
+ 996 0004 23F01003 		bic	r3, r3, #16
+ 997 0008 1360     		str	r3, [r2]
+ 998 000a 7047     		bx	lr
+ 999              	.L154:
+ 1000              		.align	2
+ 1001              	.L153:
+ 1002 000c 00700040 		.word	1073770496
+ 1004              		.section	.text.HAL_PWREx_EnableDSIPinsPDActivation,"ax",%progbits
+ 1005              		.align	1
+ 1006              		.global	HAL_PWREx_EnableDSIPinsPDActivation
+ 1007              		.syntax unified
+ 1008              		.thumb
+ 1009              		.thumb_func
+ 1011              	HAL_PWREx_EnableDSIPinsPDActivation:
+ 1012              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 18
+
+
+ 1013              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1014              		@ link register save eliminated.
+ 1015 0000 024A     		ldr	r2, .L156
+ 1016 0002 9368     		ldr	r3, [r2, #8]
+ 1017 0004 43F48053 		orr	r3, r3, #4096
+ 1018 0008 9360     		str	r3, [r2, #8]
+ 1019 000a 7047     		bx	lr
+ 1020              	.L157:
+ 1021              		.align	2
+ 1022              	.L156:
+ 1023 000c 00700040 		.word	1073770496
+ 1025              		.section	.text.HAL_PWREx_DisableDSIPinsPDActivation,"ax",%progbits
+ 1026              		.align	1
+ 1027              		.global	HAL_PWREx_DisableDSIPinsPDActivation
+ 1028              		.syntax unified
+ 1029              		.thumb
+ 1030              		.thumb_func
+ 1032              	HAL_PWREx_DisableDSIPinsPDActivation:
+ 1033              		@ args = 0, pretend = 0, frame = 0
+ 1034              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1035              		@ link register save eliminated.
+ 1036 0000 024A     		ldr	r2, .L159
+ 1037 0002 9368     		ldr	r3, [r2, #8]
+ 1038 0004 23F48053 		bic	r3, r3, #4096
+ 1039 0008 9360     		str	r3, [r2, #8]
+ 1040 000a 7047     		bx	lr
+ 1041              	.L160:
+ 1042              		.align	2
+ 1043              	.L159:
+ 1044 000c 00700040 		.word	1073770496
+ 1046              		.section	.text.HAL_PWREx_EnablePVM1,"ax",%progbits
+ 1047              		.align	1
+ 1048              		.global	HAL_PWREx_EnablePVM1
+ 1049              		.syntax unified
+ 1050              		.thumb
+ 1051              		.thumb_func
+ 1053              	HAL_PWREx_EnablePVM1:
+ 1054              		@ args = 0, pretend = 0, frame = 0
+ 1055              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1056              		@ link register save eliminated.
+ 1057 0000 024A     		ldr	r2, .L162
+ 1058 0002 5368     		ldr	r3, [r2, #4]
+ 1059 0004 43F01003 		orr	r3, r3, #16
+ 1060 0008 5360     		str	r3, [r2, #4]
+ 1061 000a 7047     		bx	lr
+ 1062              	.L163:
+ 1063              		.align	2
+ 1064              	.L162:
+ 1065 000c 00700040 		.word	1073770496
+ 1067              		.section	.text.HAL_PWREx_DisablePVM1,"ax",%progbits
+ 1068              		.align	1
+ 1069              		.global	HAL_PWREx_DisablePVM1
+ 1070              		.syntax unified
+ 1071              		.thumb
+ 1072              		.thumb_func
+ 1074              	HAL_PWREx_DisablePVM1:
+ 1075              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 19
+
+
+ 1076              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1077              		@ link register save eliminated.
+ 1078 0000 024A     		ldr	r2, .L165
+ 1079 0002 5368     		ldr	r3, [r2, #4]
+ 1080 0004 23F01003 		bic	r3, r3, #16
+ 1081 0008 5360     		str	r3, [r2, #4]
+ 1082 000a 7047     		bx	lr
+ 1083              	.L166:
+ 1084              		.align	2
+ 1085              	.L165:
+ 1086 000c 00700040 		.word	1073770496
+ 1088              		.section	.text.HAL_PWREx_EnablePVM2,"ax",%progbits
+ 1089              		.align	1
+ 1090              		.global	HAL_PWREx_EnablePVM2
+ 1091              		.syntax unified
+ 1092              		.thumb
+ 1093              		.thumb_func
+ 1095              	HAL_PWREx_EnablePVM2:
+ 1096              		@ args = 0, pretend = 0, frame = 0
+ 1097              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1098              		@ link register save eliminated.
+ 1099 0000 024A     		ldr	r2, .L168
+ 1100 0002 5368     		ldr	r3, [r2, #4]
+ 1101 0004 43F02003 		orr	r3, r3, #32
+ 1102 0008 5360     		str	r3, [r2, #4]
+ 1103 000a 7047     		bx	lr
+ 1104              	.L169:
+ 1105              		.align	2
+ 1106              	.L168:
+ 1107 000c 00700040 		.word	1073770496
+ 1109              		.section	.text.HAL_PWREx_DisablePVM2,"ax",%progbits
+ 1110              		.align	1
+ 1111              		.global	HAL_PWREx_DisablePVM2
+ 1112              		.syntax unified
+ 1113              		.thumb
+ 1114              		.thumb_func
+ 1116              	HAL_PWREx_DisablePVM2:
+ 1117              		@ args = 0, pretend = 0, frame = 0
+ 1118              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1119              		@ link register save eliminated.
+ 1120 0000 024A     		ldr	r2, .L171
+ 1121 0002 5368     		ldr	r3, [r2, #4]
+ 1122 0004 23F02003 		bic	r3, r3, #32
+ 1123 0008 5360     		str	r3, [r2, #4]
+ 1124 000a 7047     		bx	lr
+ 1125              	.L172:
+ 1126              		.align	2
+ 1127              	.L171:
+ 1128 000c 00700040 		.word	1073770496
+ 1130              		.section	.text.HAL_PWREx_EnablePVM3,"ax",%progbits
+ 1131              		.align	1
+ 1132              		.global	HAL_PWREx_EnablePVM3
+ 1133              		.syntax unified
+ 1134              		.thumb
+ 1135              		.thumb_func
+ 1137              	HAL_PWREx_EnablePVM3:
+ 1138              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 20
+
+
+ 1139              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1140              		@ link register save eliminated.
+ 1141 0000 024A     		ldr	r2, .L174
+ 1142 0002 5368     		ldr	r3, [r2, #4]
+ 1143 0004 43F04003 		orr	r3, r3, #64
+ 1144 0008 5360     		str	r3, [r2, #4]
+ 1145 000a 7047     		bx	lr
+ 1146              	.L175:
+ 1147              		.align	2
+ 1148              	.L174:
+ 1149 000c 00700040 		.word	1073770496
+ 1151              		.section	.text.HAL_PWREx_DisablePVM3,"ax",%progbits
+ 1152              		.align	1
+ 1153              		.global	HAL_PWREx_DisablePVM3
+ 1154              		.syntax unified
+ 1155              		.thumb
+ 1156              		.thumb_func
+ 1158              	HAL_PWREx_DisablePVM3:
+ 1159              		@ args = 0, pretend = 0, frame = 0
+ 1160              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1161              		@ link register save eliminated.
+ 1162 0000 024A     		ldr	r2, .L177
+ 1163 0002 5368     		ldr	r3, [r2, #4]
+ 1164 0004 23F04003 		bic	r3, r3, #64
+ 1165 0008 5360     		str	r3, [r2, #4]
+ 1166 000a 7047     		bx	lr
+ 1167              	.L178:
+ 1168              		.align	2
+ 1169              	.L177:
+ 1170 000c 00700040 		.word	1073770496
+ 1172              		.section	.text.HAL_PWREx_EnablePVM4,"ax",%progbits
+ 1173              		.align	1
+ 1174              		.global	HAL_PWREx_EnablePVM4
+ 1175              		.syntax unified
+ 1176              		.thumb
+ 1177              		.thumb_func
+ 1179              	HAL_PWREx_EnablePVM4:
+ 1180              		@ args = 0, pretend = 0, frame = 0
+ 1181              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1182              		@ link register save eliminated.
+ 1183 0000 024A     		ldr	r2, .L180
+ 1184 0002 5368     		ldr	r3, [r2, #4]
+ 1185 0004 43F08003 		orr	r3, r3, #128
+ 1186 0008 5360     		str	r3, [r2, #4]
+ 1187 000a 7047     		bx	lr
+ 1188              	.L181:
+ 1189              		.align	2
+ 1190              	.L180:
+ 1191 000c 00700040 		.word	1073770496
+ 1193              		.section	.text.HAL_PWREx_DisablePVM4,"ax",%progbits
+ 1194              		.align	1
+ 1195              		.global	HAL_PWREx_DisablePVM4
+ 1196              		.syntax unified
+ 1197              		.thumb
+ 1198              		.thumb_func
+ 1200              	HAL_PWREx_DisablePVM4:
+ 1201              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 21
+
+
+ 1202              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1203              		@ link register save eliminated.
+ 1204 0000 024A     		ldr	r2, .L183
+ 1205 0002 5368     		ldr	r3, [r2, #4]
+ 1206 0004 23F08003 		bic	r3, r3, #128
+ 1207 0008 5360     		str	r3, [r2, #4]
+ 1208 000a 7047     		bx	lr
+ 1209              	.L184:
+ 1210              		.align	2
+ 1211              	.L183:
+ 1212 000c 00700040 		.word	1073770496
+ 1214              		.section	.text.HAL_PWREx_ConfigPVM,"ax",%progbits
+ 1215              		.align	1
+ 1216              		.global	HAL_PWREx_ConfigPVM
+ 1217              		.syntax unified
+ 1218              		.thumb
+ 1219              		.thumb_func
+ 1221              	HAL_PWREx_ConfigPVM:
+ 1222              		@ args = 0, pretend = 0, frame = 0
+ 1223              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1224              		@ link register save eliminated.
+ 1225 0000 0368     		ldr	r3, [r0]
+ 1226 0002 402B     		cmp	r3, #64
+ 1227 0004 00F0B180 		beq	.L186
+ 1228 0008 3DD8     		bhi	.L187
+ 1229 000a 102B     		cmp	r3, #16
+ 1230 000c 76D0     		beq	.L188
+ 1231 000e 202B     		cmp	r3, #32
+ 1232 0010 37D1     		bne	.L208
+ 1233 0012 754B     		ldr	r3, .L210
+ 1234 0014 5A6A     		ldr	r2, [r3, #36]
+ 1235 0016 22F01002 		bic	r2, r2, #16
+ 1236 001a 5A62     		str	r2, [r3, #36]
+ 1237 001c 1A6A     		ldr	r2, [r3, #32]
+ 1238 001e 22F01002 		bic	r2, r2, #16
+ 1239 0022 1A62     		str	r2, [r3, #32]
+ 1240 0024 DA6A     		ldr	r2, [r3, #44]
+ 1241 0026 22F01002 		bic	r2, r2, #16
+ 1242 002a DA62     		str	r2, [r3, #44]
+ 1243 002c 9A6A     		ldr	r2, [r3, #40]
+ 1244 002e 22F01002 		bic	r2, r2, #16
+ 1245 0032 9A62     		str	r2, [r3, #40]
+ 1246 0034 4368     		ldr	r3, [r0, #4]
+ 1247 0036 13F4803F 		tst	r3, #65536
+ 1248 003a 04D0     		beq	.L195
+ 1249 003c 6A4A     		ldr	r2, .L210
+ 1250 003e 136A     		ldr	r3, [r2, #32]
+ 1251 0040 43F01003 		orr	r3, r3, #16
+ 1252 0044 1362     		str	r3, [r2, #32]
+ 1253              	.L195:
+ 1254 0046 4368     		ldr	r3, [r0, #4]
+ 1255 0048 13F4003F 		tst	r3, #131072
+ 1256 004c 04D0     		beq	.L196
+ 1257 004e 664A     		ldr	r2, .L210
+ 1258 0050 536A     		ldr	r3, [r2, #36]
+ 1259 0052 43F01003 		orr	r3, r3, #16
+ 1260 0056 5362     		str	r3, [r2, #36]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 22
+
+
+ 1261              	.L196:
+ 1262 0058 4368     		ldr	r3, [r0, #4]
+ 1263 005a 13F0010F 		tst	r3, #1
+ 1264 005e 04D0     		beq	.L197
+ 1265 0060 614A     		ldr	r2, .L210
+ 1266 0062 936A     		ldr	r3, [r2, #40]
+ 1267 0064 43F01003 		orr	r3, r3, #16
+ 1268 0068 9362     		str	r3, [r2, #40]
+ 1269              	.L197:
+ 1270 006a 4368     		ldr	r3, [r0, #4]
+ 1271 006c 13F0020F 		tst	r3, #2
+ 1272 0070 00F0B480 		beq	.L205
+ 1273 0074 5C4A     		ldr	r2, .L210
+ 1274 0076 D36A     		ldr	r3, [r2, #44]
+ 1275 0078 43F01003 		orr	r3, r3, #16
+ 1276 007c D362     		str	r3, [r2, #44]
+ 1277 007e 0020     		movs	r0, #0
+ 1278 0080 7047     		bx	lr
+ 1279              	.L208:
+ 1280 0082 0120     		movs	r0, #1
+ 1281 0084 7047     		bx	lr
+ 1282              	.L187:
+ 1283 0086 802B     		cmp	r3, #128
+ 1284 0088 36D1     		bne	.L209
+ 1285 008a 574B     		ldr	r3, .L210
+ 1286 008c 5A6A     		ldr	r2, [r3, #36]
+ 1287 008e 22F04002 		bic	r2, r2, #64
+ 1288 0092 5A62     		str	r2, [r3, #36]
+ 1289 0094 1A6A     		ldr	r2, [r3, #32]
+ 1290 0096 22F04002 		bic	r2, r2, #64
+ 1291 009a 1A62     		str	r2, [r3, #32]
+ 1292 009c DA6A     		ldr	r2, [r3, #44]
+ 1293 009e 22F04002 		bic	r2, r2, #64
+ 1294 00a2 DA62     		str	r2, [r3, #44]
+ 1295 00a4 9A6A     		ldr	r2, [r3, #40]
+ 1296 00a6 22F04002 		bic	r2, r2, #64
+ 1297 00aa 9A62     		str	r2, [r3, #40]
+ 1298 00ac 4368     		ldr	r3, [r0, #4]
+ 1299 00ae 13F4803F 		tst	r3, #65536
+ 1300 00b2 04D0     		beq	.L201
+ 1301 00b4 4C4A     		ldr	r2, .L210
+ 1302 00b6 136A     		ldr	r3, [r2, #32]
+ 1303 00b8 43F04003 		orr	r3, r3, #64
+ 1304 00bc 1362     		str	r3, [r2, #32]
+ 1305              	.L201:
+ 1306 00be 4368     		ldr	r3, [r0, #4]
+ 1307 00c0 13F4003F 		tst	r3, #131072
+ 1308 00c4 04D0     		beq	.L202
+ 1309 00c6 484A     		ldr	r2, .L210
+ 1310 00c8 536A     		ldr	r3, [r2, #36]
+ 1311 00ca 43F04003 		orr	r3, r3, #64
+ 1312 00ce 5362     		str	r3, [r2, #36]
+ 1313              	.L202:
+ 1314 00d0 4368     		ldr	r3, [r0, #4]
+ 1315 00d2 13F0010F 		tst	r3, #1
+ 1316 00d6 04D0     		beq	.L203
+ 1317 00d8 434A     		ldr	r2, .L210
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 23
+
+
+ 1318 00da 936A     		ldr	r3, [r2, #40]
+ 1319 00dc 43F04003 		orr	r3, r3, #64
+ 1320 00e0 9362     		str	r3, [r2, #40]
+ 1321              	.L203:
+ 1322 00e2 4368     		ldr	r3, [r0, #4]
+ 1323 00e4 13F0020F 		tst	r3, #2
+ 1324 00e8 7CD0     		beq	.L207
+ 1325 00ea 3F4A     		ldr	r2, .L210
+ 1326 00ec D36A     		ldr	r3, [r2, #44]
+ 1327 00ee 43F04003 		orr	r3, r3, #64
+ 1328 00f2 D362     		str	r3, [r2, #44]
+ 1329 00f4 0020     		movs	r0, #0
+ 1330 00f6 7047     		bx	lr
+ 1331              	.L209:
+ 1332 00f8 0120     		movs	r0, #1
+ 1333 00fa 7047     		bx	lr
+ 1334              	.L188:
+ 1335 00fc 3A4B     		ldr	r3, .L210
+ 1336 00fe 5A6A     		ldr	r2, [r3, #36]
+ 1337 0100 22F00802 		bic	r2, r2, #8
+ 1338 0104 5A62     		str	r2, [r3, #36]
+ 1339 0106 1A6A     		ldr	r2, [r3, #32]
+ 1340 0108 22F00802 		bic	r2, r2, #8
+ 1341 010c 1A62     		str	r2, [r3, #32]
+ 1342 010e DA6A     		ldr	r2, [r3, #44]
+ 1343 0110 22F00802 		bic	r2, r2, #8
+ 1344 0114 DA62     		str	r2, [r3, #44]
+ 1345 0116 9A6A     		ldr	r2, [r3, #40]
+ 1346 0118 22F00802 		bic	r2, r2, #8
+ 1347 011c 9A62     		str	r2, [r3, #40]
+ 1348 011e 4368     		ldr	r3, [r0, #4]
+ 1349 0120 13F4803F 		tst	r3, #65536
+ 1350 0124 04D0     		beq	.L192
+ 1351 0126 304A     		ldr	r2, .L210
+ 1352 0128 136A     		ldr	r3, [r2, #32]
+ 1353 012a 43F00803 		orr	r3, r3, #8
+ 1354 012e 1362     		str	r3, [r2, #32]
+ 1355              	.L192:
+ 1356 0130 4368     		ldr	r3, [r0, #4]
+ 1357 0132 13F4003F 		tst	r3, #131072
+ 1358 0136 04D0     		beq	.L193
+ 1359 0138 2B4A     		ldr	r2, .L210
+ 1360 013a 536A     		ldr	r3, [r2, #36]
+ 1361 013c 43F00803 		orr	r3, r3, #8
+ 1362 0140 5362     		str	r3, [r2, #36]
+ 1363              	.L193:
+ 1364 0142 4368     		ldr	r3, [r0, #4]
+ 1365 0144 13F0010F 		tst	r3, #1
+ 1366 0148 04D0     		beq	.L194
+ 1367 014a 274A     		ldr	r2, .L210
+ 1368 014c 936A     		ldr	r3, [r2, #40]
+ 1369 014e 43F00803 		orr	r3, r3, #8
+ 1370 0152 9362     		str	r3, [r2, #40]
+ 1371              	.L194:
+ 1372 0154 4368     		ldr	r3, [r0, #4]
+ 1373 0156 13F0020F 		tst	r3, #2
+ 1374 015a 3DD0     		beq	.L204
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 24
+
+
+ 1375 015c 224A     		ldr	r2, .L210
+ 1376 015e D36A     		ldr	r3, [r2, #44]
+ 1377 0160 43F00803 		orr	r3, r3, #8
+ 1378 0164 D362     		str	r3, [r2, #44]
+ 1379 0166 0020     		movs	r0, #0
+ 1380 0168 7047     		bx	lr
+ 1381              	.L186:
+ 1382 016a 1F4B     		ldr	r3, .L210
+ 1383 016c 5A6A     		ldr	r2, [r3, #36]
+ 1384 016e 22F02002 		bic	r2, r2, #32
+ 1385 0172 5A62     		str	r2, [r3, #36]
+ 1386 0174 1A6A     		ldr	r2, [r3, #32]
+ 1387 0176 22F02002 		bic	r2, r2, #32
+ 1388 017a 1A62     		str	r2, [r3, #32]
+ 1389 017c DA6A     		ldr	r2, [r3, #44]
+ 1390 017e 22F02002 		bic	r2, r2, #32
+ 1391 0182 DA62     		str	r2, [r3, #44]
+ 1392 0184 9A6A     		ldr	r2, [r3, #40]
+ 1393 0186 22F02002 		bic	r2, r2, #32
+ 1394 018a 9A62     		str	r2, [r3, #40]
+ 1395 018c 4368     		ldr	r3, [r0, #4]
+ 1396 018e 13F4803F 		tst	r3, #65536
+ 1397 0192 04D0     		beq	.L198
+ 1398 0194 144A     		ldr	r2, .L210
+ 1399 0196 136A     		ldr	r3, [r2, #32]
+ 1400 0198 43F02003 		orr	r3, r3, #32
+ 1401 019c 1362     		str	r3, [r2, #32]
+ 1402              	.L198:
+ 1403 019e 4368     		ldr	r3, [r0, #4]
+ 1404 01a0 13F4003F 		tst	r3, #131072
+ 1405 01a4 04D0     		beq	.L199
+ 1406 01a6 104A     		ldr	r2, .L210
+ 1407 01a8 536A     		ldr	r3, [r2, #36]
+ 1408 01aa 43F02003 		orr	r3, r3, #32
+ 1409 01ae 5362     		str	r3, [r2, #36]
+ 1410              	.L199:
+ 1411 01b0 4368     		ldr	r3, [r0, #4]
+ 1412 01b2 13F0010F 		tst	r3, #1
+ 1413 01b6 04D0     		beq	.L200
+ 1414 01b8 0B4A     		ldr	r2, .L210
+ 1415 01ba 936A     		ldr	r3, [r2, #40]
+ 1416 01bc 43F02003 		orr	r3, r3, #32
+ 1417 01c0 9362     		str	r3, [r2, #40]
+ 1418              	.L200:
+ 1419 01c2 4368     		ldr	r3, [r0, #4]
+ 1420 01c4 13F0020F 		tst	r3, #2
+ 1421 01c8 0AD0     		beq	.L206
+ 1422 01ca 074A     		ldr	r2, .L210
+ 1423 01cc D36A     		ldr	r3, [r2, #44]
+ 1424 01ce 43F02003 		orr	r3, r3, #32
+ 1425 01d2 D362     		str	r3, [r2, #44]
+ 1426 01d4 0020     		movs	r0, #0
+ 1427 01d6 7047     		bx	lr
+ 1428              	.L204:
+ 1429 01d8 0020     		movs	r0, #0
+ 1430 01da 7047     		bx	lr
+ 1431              	.L205:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 25
+
+
+ 1432 01dc 0020     		movs	r0, #0
+ 1433 01de 7047     		bx	lr
+ 1434              	.L206:
+ 1435 01e0 0020     		movs	r0, #0
+ 1436 01e2 7047     		bx	lr
+ 1437              	.L207:
+ 1438 01e4 0020     		movs	r0, #0
+ 1439 01e6 7047     		bx	lr
+ 1440              	.L211:
+ 1441              		.align	2
+ 1442              	.L210:
+ 1443 01e8 00040140 		.word	1073808384
+ 1445              		.section	.text.HAL_PWREx_EnableLowPowerRunMode,"ax",%progbits
+ 1446              		.align	1
+ 1447              		.global	HAL_PWREx_EnableLowPowerRunMode
+ 1448              		.syntax unified
+ 1449              		.thumb
+ 1450              		.thumb_func
+ 1452              	HAL_PWREx_EnableLowPowerRunMode:
+ 1453              		@ args = 0, pretend = 0, frame = 0
+ 1454              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1455              		@ link register save eliminated.
+ 1456 0000 024A     		ldr	r2, .L213
+ 1457 0002 1368     		ldr	r3, [r2]
+ 1458 0004 43F48043 		orr	r3, r3, #16384
+ 1459 0008 1360     		str	r3, [r2]
+ 1460 000a 7047     		bx	lr
+ 1461              	.L214:
+ 1462              		.align	2
+ 1463              	.L213:
+ 1464 000c 00700040 		.word	1073770496
+ 1466              		.section	.text.HAL_PWREx_DisableLowPowerRunMode,"ax",%progbits
+ 1467              		.align	1
+ 1468              		.global	HAL_PWREx_DisableLowPowerRunMode
+ 1469              		.syntax unified
+ 1470              		.thumb
+ 1471              		.thumb_func
+ 1473              	HAL_PWREx_DisableLowPowerRunMode:
+ 1474              		@ args = 0, pretend = 0, frame = 0
+ 1475              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1476              		@ link register save eliminated.
+ 1477 0000 104A     		ldr	r2, .L221
+ 1478 0002 1368     		ldr	r3, [r2]
+ 1479 0004 23F48043 		bic	r3, r3, #16384
+ 1480 0008 1360     		str	r3, [r2]
+ 1481 000a 0F4B     		ldr	r3, .L221+4
+ 1482 000c 1B68     		ldr	r3, [r3]
+ 1483 000e 3222     		movs	r2, #50
+ 1484 0010 02FB03F3 		mul	r3, r2, r3
+ 1485 0014 0D4A     		ldr	r2, .L221+8
+ 1486 0016 A2FB0323 		umull	r2, r3, r2, r3
+ 1487 001a 9B0C     		lsrs	r3, r3, #18
+ 1488 001c 0133     		adds	r3, r3, #1
+ 1489 001e 00E0     		b	.L216
+ 1490              	.L218:
+ 1491 0020 013B     		subs	r3, r3, #1
+ 1492              	.L216:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 26
+
+
+ 1493 0022 084A     		ldr	r2, .L221
+ 1494 0024 5269     		ldr	r2, [r2, #20]
+ 1495 0026 12F4007F 		tst	r2, #512
+ 1496 002a 01D0     		beq	.L217
+ 1497 002c 002B     		cmp	r3, #0
+ 1498 002e F7D1     		bne	.L218
+ 1499              	.L217:
+ 1500 0030 044B     		ldr	r3, .L221
+ 1501 0032 5B69     		ldr	r3, [r3, #20]
+ 1502 0034 13F4007F 		tst	r3, #512
+ 1503 0038 01D1     		bne	.L220
+ 1504 003a 0020     		movs	r0, #0
+ 1505 003c 7047     		bx	lr
+ 1506              	.L220:
+ 1507 003e 0320     		movs	r0, #3
+ 1508 0040 7047     		bx	lr
+ 1509              	.L222:
+ 1510 0042 00BF     		.align	2
+ 1511              	.L221:
+ 1512 0044 00700040 		.word	1073770496
+ 1513 0048 00000000 		.word	SystemCoreClock
+ 1514 004c 83DE1B43 		.word	1125899907
+ 1516              		.section	.text.HAL_PWREx_EnterSTOP0Mode,"ax",%progbits
+ 1517              		.align	1
+ 1518              		.global	HAL_PWREx_EnterSTOP0Mode
+ 1519              		.syntax unified
+ 1520              		.thumb
+ 1521              		.thumb_func
+ 1523              	HAL_PWREx_EnterSTOP0Mode:
+ 1524              		@ args = 0, pretend = 0, frame = 0
+ 1525              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1526              		@ link register save eliminated.
+ 1527 0000 0B4A     		ldr	r2, .L227
+ 1528 0002 1368     		ldr	r3, [r2]
+ 1529 0004 23F00703 		bic	r3, r3, #7
+ 1530 0008 1360     		str	r3, [r2]
+ 1531 000a 0A4A     		ldr	r2, .L227+4
+ 1532 000c 1369     		ldr	r3, [r2, #16]
+ 1533 000e 43F00403 		orr	r3, r3, #4
+ 1534 0012 1361     		str	r3, [r2, #16]
+ 1535 0014 0128     		cmp	r0, #1
+ 1536 0016 08D0     		beq	.L226
+ 1537              		.syntax unified
+ 1538              	@ 1208 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1539 0018 40BF     		sev
+ 1540              	@ 0 "" 2
+ 1541              	@ 1209 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1542 001a 20BF     		wfe
+ 1543              	@ 0 "" 2
+ 1544              	@ 1210 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1545 001c 20BF     		wfe
+ 1546              	@ 0 "" 2
+ 1547              		.thumb
+ 1548              		.syntax unified
+ 1549              	.L225:
+ 1550 001e 054A     		ldr	r2, .L227+4
+ 1551 0020 1369     		ldr	r3, [r2, #16]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 27
+
+
+ 1552 0022 23F00403 		bic	r3, r3, #4
+ 1553 0026 1361     		str	r3, [r2, #16]
+ 1554 0028 7047     		bx	lr
+ 1555              	.L226:
+ 1556              		.syntax unified
+ 1557              	@ 1203 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1558 002a 30BF     		wfi
+ 1559              	@ 0 "" 2
+ 1560              		.thumb
+ 1561              		.syntax unified
+ 1562 002c F7E7     		b	.L225
+ 1563              	.L228:
+ 1564 002e 00BF     		.align	2
+ 1565              	.L227:
+ 1566 0030 00700040 		.word	1073770496
+ 1567 0034 00ED00E0 		.word	-536810240
+ 1569              		.section	.text.HAL_PWREx_EnterSTOP1Mode,"ax",%progbits
+ 1570              		.align	1
+ 1571              		.global	HAL_PWREx_EnterSTOP1Mode
+ 1572              		.syntax unified
+ 1573              		.thumb
+ 1574              		.thumb_func
+ 1576              	HAL_PWREx_EnterSTOP1Mode:
+ 1577              		@ args = 0, pretend = 0, frame = 0
+ 1578              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1579              		@ link register save eliminated.
+ 1580 0000 0C4A     		ldr	r2, .L233
+ 1581 0002 1368     		ldr	r3, [r2]
+ 1582 0004 23F00703 		bic	r3, r3, #7
+ 1583 0008 43F00103 		orr	r3, r3, #1
+ 1584 000c 1360     		str	r3, [r2]
+ 1585 000e 0A4A     		ldr	r2, .L233+4
+ 1586 0010 1369     		ldr	r3, [r2, #16]
+ 1587 0012 43F00403 		orr	r3, r3, #4
+ 1588 0016 1361     		str	r3, [r2, #16]
+ 1589 0018 0128     		cmp	r0, #1
+ 1590 001a 08D0     		beq	.L232
+ 1591              		.syntax unified
+ 1592              	@ 1259 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1593 001c 40BF     		sev
+ 1594              	@ 0 "" 2
+ 1595              	@ 1260 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1596 001e 20BF     		wfe
+ 1597              	@ 0 "" 2
+ 1598              	@ 1261 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1599 0020 20BF     		wfe
+ 1600              	@ 0 "" 2
+ 1601              		.thumb
+ 1602              		.syntax unified
+ 1603              	.L231:
+ 1604 0022 054A     		ldr	r2, .L233+4
+ 1605 0024 1369     		ldr	r3, [r2, #16]
+ 1606 0026 23F00403 		bic	r3, r3, #4
+ 1607 002a 1361     		str	r3, [r2, #16]
+ 1608 002c 7047     		bx	lr
+ 1609              	.L232:
+ 1610              		.syntax unified
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 28
+
+
+ 1611              	@ 1254 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1612 002e 30BF     		wfi
+ 1613              	@ 0 "" 2
+ 1614              		.thumb
+ 1615              		.syntax unified
+ 1616 0030 F7E7     		b	.L231
+ 1617              	.L234:
+ 1618 0032 00BF     		.align	2
+ 1619              	.L233:
+ 1620 0034 00700040 		.word	1073770496
+ 1621 0038 00ED00E0 		.word	-536810240
+ 1623              		.section	.text.HAL_PWREx_EnterSTOP2Mode,"ax",%progbits
+ 1624              		.align	1
+ 1625              		.global	HAL_PWREx_EnterSTOP2Mode
+ 1626              		.syntax unified
+ 1627              		.thumb
+ 1628              		.thumb_func
+ 1630              	HAL_PWREx_EnterSTOP2Mode:
+ 1631              		@ args = 0, pretend = 0, frame = 0
+ 1632              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1633              		@ link register save eliminated.
+ 1634 0000 0C4A     		ldr	r2, .L239
+ 1635 0002 1368     		ldr	r3, [r2]
+ 1636 0004 23F00703 		bic	r3, r3, #7
+ 1637 0008 43F00203 		orr	r3, r3, #2
+ 1638 000c 1360     		str	r3, [r2]
+ 1639 000e 0A4A     		ldr	r2, .L239+4
+ 1640 0010 1369     		ldr	r3, [r2, #16]
+ 1641 0012 43F00403 		orr	r3, r3, #4
+ 1642 0016 1361     		str	r3, [r2, #16]
+ 1643 0018 0128     		cmp	r0, #1
+ 1644 001a 08D0     		beq	.L238
+ 1645              		.syntax unified
+ 1646              	@ 1312 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1647 001c 40BF     		sev
+ 1648              	@ 0 "" 2
+ 1649              	@ 1313 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1650 001e 20BF     		wfe
+ 1651              	@ 0 "" 2
+ 1652              	@ 1314 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1653 0020 20BF     		wfe
+ 1654              	@ 0 "" 2
+ 1655              		.thumb
+ 1656              		.syntax unified
+ 1657              	.L237:
+ 1658 0022 054A     		ldr	r2, .L239+4
+ 1659 0024 1369     		ldr	r3, [r2, #16]
+ 1660 0026 23F00403 		bic	r3, r3, #4
+ 1661 002a 1361     		str	r3, [r2, #16]
+ 1662 002c 7047     		bx	lr
+ 1663              	.L238:
+ 1664              		.syntax unified
+ 1665              	@ 1307 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1666 002e 30BF     		wfi
+ 1667              	@ 0 "" 2
+ 1668              		.thumb
+ 1669              		.syntax unified
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 29
+
+
+ 1670 0030 F7E7     		b	.L237
+ 1671              	.L240:
+ 1672 0032 00BF     		.align	2
+ 1673              	.L239:
+ 1674 0034 00700040 		.word	1073770496
+ 1675 0038 00ED00E0 		.word	-536810240
+ 1677              		.section	.text.HAL_PWREx_EnterSHUTDOWNMode,"ax",%progbits
+ 1678              		.align	1
+ 1679              		.global	HAL_PWREx_EnterSHUTDOWNMode
+ 1680              		.syntax unified
+ 1681              		.thumb
+ 1682              		.thumb_func
+ 1684              	HAL_PWREx_EnterSHUTDOWNMode:
+ 1685              		@ args = 0, pretend = 0, frame = 0
+ 1686              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1687              		@ link register save eliminated.
+ 1688 0000 064A     		ldr	r2, .L242
+ 1689 0002 1368     		ldr	r3, [r2]
+ 1690 0004 23F00703 		bic	r3, r3, #7
+ 1691 0008 43F00403 		orr	r3, r3, #4
+ 1692 000c 1360     		str	r3, [r2]
+ 1693 000e 044A     		ldr	r2, .L242+4
+ 1694 0010 1369     		ldr	r3, [r2, #16]
+ 1695 0012 43F00403 		orr	r3, r3, #4
+ 1696 0016 1361     		str	r3, [r2, #16]
+ 1697              		.syntax unified
+ 1698              	@ 1348 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
+ 1699 0018 30BF     		wfi
+ 1700              	@ 0 "" 2
+ 1701              		.thumb
+ 1702              		.syntax unified
+ 1703 001a 7047     		bx	lr
+ 1704              	.L243:
+ 1705              		.align	2
+ 1706              	.L242:
+ 1707 001c 00700040 		.word	1073770496
+ 1708 0020 00ED00E0 		.word	-536810240
+ 1710              		.section	.text.HAL_PWREx_PVM1Callback,"ax",%progbits
+ 1711              		.align	1
+ 1712              		.weak	HAL_PWREx_PVM1Callback
+ 1713              		.syntax unified
+ 1714              		.thumb
+ 1715              		.thumb_func
+ 1717              	HAL_PWREx_PVM1Callback:
+ 1718              		@ args = 0, pretend = 0, frame = 0
+ 1719              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1720              		@ link register save eliminated.
+ 1721 0000 7047     		bx	lr
+ 1723              		.section	.text.HAL_PWREx_PVM2Callback,"ax",%progbits
+ 1724              		.align	1
+ 1725              		.weak	HAL_PWREx_PVM2Callback
+ 1726              		.syntax unified
+ 1727              		.thumb
+ 1728              		.thumb_func
+ 1730              	HAL_PWREx_PVM2Callback:
+ 1731              		@ args = 0, pretend = 0, frame = 0
+ 1732              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 30
+
+
+ 1733              		@ link register save eliminated.
+ 1734 0000 7047     		bx	lr
+ 1736              		.section	.text.HAL_PWREx_PVM3Callback,"ax",%progbits
+ 1737              		.align	1
+ 1738              		.weak	HAL_PWREx_PVM3Callback
+ 1739              		.syntax unified
+ 1740              		.thumb
+ 1741              		.thumb_func
+ 1743              	HAL_PWREx_PVM3Callback:
+ 1744              		@ args = 0, pretend = 0, frame = 0
+ 1745              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1746              		@ link register save eliminated.
+ 1747 0000 7047     		bx	lr
+ 1749              		.section	.text.HAL_PWREx_PVM4Callback,"ax",%progbits
+ 1750              		.align	1
+ 1751              		.weak	HAL_PWREx_PVM4Callback
+ 1752              		.syntax unified
+ 1753              		.thumb
+ 1754              		.thumb_func
+ 1756              	HAL_PWREx_PVM4Callback:
+ 1757              		@ args = 0, pretend = 0, frame = 0
+ 1758              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1759              		@ link register save eliminated.
+ 1760 0000 7047     		bx	lr
+ 1762              		.section	.text.HAL_PWREx_PVD_PVM_IRQHandler,"ax",%progbits
+ 1763              		.align	1
+ 1764              		.global	HAL_PWREx_PVD_PVM_IRQHandler
+ 1765              		.syntax unified
+ 1766              		.thumb
+ 1767              		.thumb_func
+ 1769              	HAL_PWREx_PVD_PVM_IRQHandler:
+ 1770              		@ args = 0, pretend = 0, frame = 0
+ 1771              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1772 0000 08B5     		push	{r3, lr}
+ 1773 0002 1C4B     		ldr	r3, .L260
+ 1774 0004 5B69     		ldr	r3, [r3, #20]
+ 1775 0006 13F4803F 		tst	r3, #65536
+ 1776 000a 14D1     		bne	.L255
+ 1777              	.L249:
+ 1778 000c 194B     		ldr	r3, .L260
+ 1779 000e 5B6B     		ldr	r3, [r3, #52]
+ 1780 0010 13F0080F 		tst	r3, #8
+ 1781 0014 16D1     		bne	.L256
+ 1782              	.L250:
+ 1783 0016 174B     		ldr	r3, .L260
+ 1784 0018 5B6B     		ldr	r3, [r3, #52]
+ 1785 001a 13F0100F 		tst	r3, #16
+ 1786 001e 17D1     		bne	.L257
+ 1787              	.L251:
+ 1788 0020 144B     		ldr	r3, .L260
+ 1789 0022 5B6B     		ldr	r3, [r3, #52]
+ 1790 0024 13F0200F 		tst	r3, #32
+ 1791 0028 18D1     		bne	.L258
+ 1792              	.L252:
+ 1793 002a 124B     		ldr	r3, .L260
+ 1794 002c 5B6B     		ldr	r3, [r3, #52]
+ 1795 002e 13F0400F 		tst	r3, #64
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 31
+
+
+ 1796 0032 19D1     		bne	.L259
+ 1797              	.L248:
+ 1798 0034 08BD     		pop	{r3, pc}
+ 1799              	.L255:
+ 1800 0036 FFF7FEFF 		bl	HAL_PWR_PVDCallback
+ 1801 003a 0E4B     		ldr	r3, .L260
+ 1802 003c 4FF48032 		mov	r2, #65536
+ 1803 0040 5A61     		str	r2, [r3, #20]
+ 1804 0042 E3E7     		b	.L249
+ 1805              	.L256:
+ 1806 0044 FFF7FEFF 		bl	HAL_PWREx_PVM1Callback
+ 1807 0048 0A4B     		ldr	r3, .L260
+ 1808 004a 0822     		movs	r2, #8
+ 1809 004c 5A63     		str	r2, [r3, #52]
+ 1810 004e E2E7     		b	.L250
+ 1811              	.L257:
+ 1812 0050 FFF7FEFF 		bl	HAL_PWREx_PVM2Callback
+ 1813 0054 074B     		ldr	r3, .L260
+ 1814 0056 1022     		movs	r2, #16
+ 1815 0058 5A63     		str	r2, [r3, #52]
+ 1816 005a E1E7     		b	.L251
+ 1817              	.L258:
+ 1818 005c FFF7FEFF 		bl	HAL_PWREx_PVM3Callback
+ 1819 0060 044B     		ldr	r3, .L260
+ 1820 0062 2022     		movs	r2, #32
+ 1821 0064 5A63     		str	r2, [r3, #52]
+ 1822 0066 E0E7     		b	.L252
+ 1823              	.L259:
+ 1824 0068 FFF7FEFF 		bl	HAL_PWREx_PVM4Callback
+ 1825 006c 014B     		ldr	r3, .L260
+ 1826 006e 4022     		movs	r2, #64
+ 1827 0070 5A63     		str	r2, [r3, #52]
+ 1828 0072 DFE7     		b	.L248
+ 1829              	.L261:
+ 1830              		.align	2
+ 1831              	.L260:
+ 1832 0074 00040140 		.word	1073808384
+ 1834              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 32
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32l4xx_hal_pwr_ex.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:18     .text.HAL_PWREx_GetVoltageRange:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:24     .text.HAL_PWREx_GetVoltageRange:00000000 HAL_PWREx_GetVoltageRange
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:44     .text.HAL_PWREx_GetVoltageRange:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:47     .text.HAL_PWREx_ControlVoltageScaling:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:53     .text.HAL_PWREx_ControlVoltageScaling:00000000 HAL_PWREx_ControlVoltageScaling
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:169    .text.HAL_PWREx_ControlVoltageScaling:00000100 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:174    .text.HAL_PWREx_EnableBatteryCharging:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:180    .text.HAL_PWREx_EnableBatteryCharging:00000000 HAL_PWREx_EnableBatteryCharging
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:196    .text.HAL_PWREx_EnableBatteryCharging:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:199    .text.HAL_PWREx_DisableBatteryCharging:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:205    .text.HAL_PWREx_DisableBatteryCharging:00000000 HAL_PWREx_DisableBatteryCharging
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:217    .text.HAL_PWREx_DisableBatteryCharging:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:220    .text.HAL_PWREx_EnableVddUSB:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:226    .text.HAL_PWREx_EnableVddUSB:00000000 HAL_PWREx_EnableVddUSB
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:238    .text.HAL_PWREx_EnableVddUSB:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:241    .text.HAL_PWREx_DisableVddUSB:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:247    .text.HAL_PWREx_DisableVddUSB:00000000 HAL_PWREx_DisableVddUSB
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:259    .text.HAL_PWREx_DisableVddUSB:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:262    .text.HAL_PWREx_EnableVddIO2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:268    .text.HAL_PWREx_EnableVddIO2:00000000 HAL_PWREx_EnableVddIO2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:280    .text.HAL_PWREx_EnableVddIO2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:283    .text.HAL_PWREx_DisableVddIO2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:289    .text.HAL_PWREx_DisableVddIO2:00000000 HAL_PWREx_DisableVddIO2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:301    .text.HAL_PWREx_DisableVddIO2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:304    .text.HAL_PWREx_EnableInternalWakeUpLine:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:310    .text.HAL_PWREx_EnableInternalWakeUpLine:00000000 HAL_PWREx_EnableInternalWakeUpLine
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:322    .text.HAL_PWREx_EnableInternalWakeUpLine:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:325    .text.HAL_PWREx_DisableInternalWakeUpLine:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:331    .text.HAL_PWREx_DisableInternalWakeUpLine:00000000 HAL_PWREx_DisableInternalWakeUpLine
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:343    .text.HAL_PWREx_DisableInternalWakeUpLine:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:346    .text.HAL_PWREx_EnableGPIOPullUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:352    .text.HAL_PWREx_EnableGPIOPullUp:00000000 HAL_PWREx_EnableGPIOPullUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:486    .text.HAL_PWREx_EnableGPIOPullUp:00000100 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:489    .text.HAL_PWREx_DisableGPIOPullUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:495    .text.HAL_PWREx_DisableGPIOPullUp:00000000 HAL_PWREx_DisableGPIOPullUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:598    .text.HAL_PWREx_DisableGPIOPullUp:000000c0 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:601    .text.HAL_PWREx_EnableGPIOPullDown:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:607    .text.HAL_PWREx_EnableGPIOPullDown:00000000 HAL_PWREx_EnableGPIOPullDown
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:741    .text.HAL_PWREx_EnableGPIOPullDown:00000100 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:744    .text.HAL_PWREx_DisableGPIOPullDown:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:750    .text.HAL_PWREx_DisableGPIOPullDown:00000000 HAL_PWREx_DisableGPIOPullDown
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:854    .text.HAL_PWREx_DisableGPIOPullDown:000000c4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:857    .text.HAL_PWREx_EnablePullUpPullDownConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:863    .text.HAL_PWREx_EnablePullUpPullDownConfig:00000000 HAL_PWREx_EnablePullUpPullDownConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:875    .text.HAL_PWREx_EnablePullUpPullDownConfig:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:878    .text.HAL_PWREx_DisablePullUpPullDownConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:884    .text.HAL_PWREx_DisablePullUpPullDownConfig:00000000 HAL_PWREx_DisablePullUpPullDownConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:896    .text.HAL_PWREx_DisablePullUpPullDownConfig:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:899    .text.HAL_PWREx_SetSRAM2ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:905    .text.HAL_PWREx_SetSRAM2ContentRetention:00000000 HAL_PWREx_SetSRAM2ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:930    .text.HAL_PWREx_SetSRAM2ContentRetention:00000028 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:933    .text.HAL_PWREx_EnableSRAM2ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:939    .text.HAL_PWREx_EnableSRAM2ContentRetention:00000000 HAL_PWREx_EnableSRAM2ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:948    .text.HAL_PWREx_DisableSRAM2ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:954    .text.HAL_PWREx_DisableSRAM2ContentRetention:00000000 HAL_PWREx_DisableSRAM2ContentRetention
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 33
+
+
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:963    .text.HAL_PWREx_EnableSRAM3ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:969    .text.HAL_PWREx_EnableSRAM3ContentRetention:00000000 HAL_PWREx_EnableSRAM3ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:981    .text.HAL_PWREx_EnableSRAM3ContentRetention:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:984    .text.HAL_PWREx_DisableSRAM3ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:990    .text.HAL_PWREx_DisableSRAM3ContentRetention:00000000 HAL_PWREx_DisableSRAM3ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1002   .text.HAL_PWREx_DisableSRAM3ContentRetention:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1005   .text.HAL_PWREx_EnableDSIPinsPDActivation:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1011   .text.HAL_PWREx_EnableDSIPinsPDActivation:00000000 HAL_PWREx_EnableDSIPinsPDActivation
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1023   .text.HAL_PWREx_EnableDSIPinsPDActivation:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1026   .text.HAL_PWREx_DisableDSIPinsPDActivation:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1032   .text.HAL_PWREx_DisableDSIPinsPDActivation:00000000 HAL_PWREx_DisableDSIPinsPDActivation
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1044   .text.HAL_PWREx_DisableDSIPinsPDActivation:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1047   .text.HAL_PWREx_EnablePVM1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1053   .text.HAL_PWREx_EnablePVM1:00000000 HAL_PWREx_EnablePVM1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1065   .text.HAL_PWREx_EnablePVM1:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1068   .text.HAL_PWREx_DisablePVM1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1074   .text.HAL_PWREx_DisablePVM1:00000000 HAL_PWREx_DisablePVM1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1086   .text.HAL_PWREx_DisablePVM1:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1089   .text.HAL_PWREx_EnablePVM2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1095   .text.HAL_PWREx_EnablePVM2:00000000 HAL_PWREx_EnablePVM2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1107   .text.HAL_PWREx_EnablePVM2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1110   .text.HAL_PWREx_DisablePVM2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1116   .text.HAL_PWREx_DisablePVM2:00000000 HAL_PWREx_DisablePVM2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1128   .text.HAL_PWREx_DisablePVM2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1131   .text.HAL_PWREx_EnablePVM3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1137   .text.HAL_PWREx_EnablePVM3:00000000 HAL_PWREx_EnablePVM3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1149   .text.HAL_PWREx_EnablePVM3:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1152   .text.HAL_PWREx_DisablePVM3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1158   .text.HAL_PWREx_DisablePVM3:00000000 HAL_PWREx_DisablePVM3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1170   .text.HAL_PWREx_DisablePVM3:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1173   .text.HAL_PWREx_EnablePVM4:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1179   .text.HAL_PWREx_EnablePVM4:00000000 HAL_PWREx_EnablePVM4
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1191   .text.HAL_PWREx_EnablePVM4:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1194   .text.HAL_PWREx_DisablePVM4:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1200   .text.HAL_PWREx_DisablePVM4:00000000 HAL_PWREx_DisablePVM4
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1212   .text.HAL_PWREx_DisablePVM4:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1215   .text.HAL_PWREx_ConfigPVM:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1221   .text.HAL_PWREx_ConfigPVM:00000000 HAL_PWREx_ConfigPVM
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1443   .text.HAL_PWREx_ConfigPVM:000001e8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1446   .text.HAL_PWREx_EnableLowPowerRunMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1452   .text.HAL_PWREx_EnableLowPowerRunMode:00000000 HAL_PWREx_EnableLowPowerRunMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1464   .text.HAL_PWREx_EnableLowPowerRunMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1467   .text.HAL_PWREx_DisableLowPowerRunMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1473   .text.HAL_PWREx_DisableLowPowerRunMode:00000000 HAL_PWREx_DisableLowPowerRunMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1512   .text.HAL_PWREx_DisableLowPowerRunMode:00000044 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1517   .text.HAL_PWREx_EnterSTOP0Mode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1523   .text.HAL_PWREx_EnterSTOP0Mode:00000000 HAL_PWREx_EnterSTOP0Mode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1566   .text.HAL_PWREx_EnterSTOP0Mode:00000030 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1570   .text.HAL_PWREx_EnterSTOP1Mode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1576   .text.HAL_PWREx_EnterSTOP1Mode:00000000 HAL_PWREx_EnterSTOP1Mode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1620   .text.HAL_PWREx_EnterSTOP1Mode:00000034 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1624   .text.HAL_PWREx_EnterSTOP2Mode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1630   .text.HAL_PWREx_EnterSTOP2Mode:00000000 HAL_PWREx_EnterSTOP2Mode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1674   .text.HAL_PWREx_EnterSTOP2Mode:00000034 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1678   .text.HAL_PWREx_EnterSHUTDOWNMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1684   .text.HAL_PWREx_EnterSHUTDOWNMode:00000000 HAL_PWREx_EnterSHUTDOWNMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1707   .text.HAL_PWREx_EnterSHUTDOWNMode:0000001c $d
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s 			page 34
+
+
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1711   .text.HAL_PWREx_PVM1Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1717   .text.HAL_PWREx_PVM1Callback:00000000 HAL_PWREx_PVM1Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1724   .text.HAL_PWREx_PVM2Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1730   .text.HAL_PWREx_PVM2Callback:00000000 HAL_PWREx_PVM2Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1737   .text.HAL_PWREx_PVM3Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1743   .text.HAL_PWREx_PVM3Callback:00000000 HAL_PWREx_PVM3Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1750   .text.HAL_PWREx_PVM4Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1756   .text.HAL_PWREx_PVM4Callback:00000000 HAL_PWREx_PVM4Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1763   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1769   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000000 HAL_PWREx_PVD_PVM_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccX0yWbN.s:1832   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000074 $d
+
+UNDEFINED SYMBOLS
+SystemCoreClock
+HAL_PWR_PVDCallback

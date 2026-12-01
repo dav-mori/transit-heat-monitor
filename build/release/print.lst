@@ -1,0 +1,96 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"print.c"
+  16              		.text
+  17              		.section	.text.uart_transmit,"ax",%progbits
+  18              		.align	1
+  19              		.syntax unified
+  20              		.thumb
+  21              		.thumb_func
+  23              	uart_transmit:
+  24              		@ args = 0, pretend = 0, frame = 0
+  25              		@ frame_needed = 0, uses_anonymous_args = 0
+  26 0000 69B1     		cbz	r1, .L4
+  27 0002 38B5     		push	{r3, r4, r5, lr}
+  28 0004 0546     		mov	r5, r0
+  29 0006 0C46     		mov	r4, r1
+  30 0008 0846     		mov	r0, r1
+  31 000a FFF7FEFF 		bl	strlen
+  32 000e 4FF0FF33 		mov	r3, #-1
+  33 0012 82B2     		uxth	r2, r0
+  34 0014 2146     		mov	r1, r4
+  35 0016 2846     		mov	r0, r5
+  36 0018 FFF7FEFF 		bl	HAL_UART_Transmit
+  37 001c 38BD     		pop	{r3, r4, r5, pc}
+  38              	.L4:
+  39 001e 7047     		bx	lr
+  41              		.section	.rodata.print.str1.4,"aMS",%progbits,1
+  42              		.align	2
+  43              	.LC0:
+  44 0000 0D0A00   		.ascii	"\015\012\000"
+  45              		.section	.text.print,"ax",%progbits
+  46              		.align	1
+  47              		.global	print
+  48              		.syntax unified
+  49              		.thumb
+  50              		.thumb_func
+  52              	print:
+  53              		@ args = 0, pretend = 0, frame = 0
+  54              		@ frame_needed = 0, uses_anonymous_args = 0
+  55 0000 79B1     		cbz	r1, .L11
+  56 0002 10B5     		push	{r4, lr}
+  57 0004 12B1     		cbz	r2, .L14
+  58 0006 012A     		cmp	r2, #1
+  59 0008 08D0     		beq	.L15
+  60              	.L7:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s 			page 2
+
+
+  61 000a 10BD     		pop	{r4, pc}
+  62              	.L14:
+  63 000c 0446     		mov	r4, r0
+  64 000e FFF7FEFF 		bl	uart_transmit
+  65 0012 0449     		ldr	r1, .L16
+  66 0014 2046     		mov	r0, r4
+  67 0016 FFF7FEFF 		bl	uart_transmit
+  68 001a F6E7     		b	.L7
+  69              	.L15:
+  70 001c FFF7FEFF 		bl	uart_transmit
+  71 0020 F3E7     		b	.L7
+  72              	.L11:
+  73 0022 7047     		bx	lr
+  74              	.L17:
+  75              		.align	2
+  76              	.L16:
+  77 0024 00000000 		.word	.LC0
+  79              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s 			page 3
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 print.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s:18     .text.uart_transmit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s:23     .text.uart_transmit:00000000 uart_transmit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s:42     .rodata.print.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s:46     .text.print:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s:52     .text.print:00000000 print
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccxTipxT.s:77     .text.print:00000024 $d
+
+UNDEFINED SYMBOLS
+strlen
+HAL_UART_Transmit

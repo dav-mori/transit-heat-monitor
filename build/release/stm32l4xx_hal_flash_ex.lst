@@ -1,0 +1,1304 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"stm32l4xx_hal_flash_ex.c"
+  16              		.text
+  17              		.section	.text.FLASH_MassErase,"ax",%progbits
+  18              		.align	1
+  19              		.syntax unified
+  20              		.thumb
+  21              		.thumb_func
+  23              	FLASH_MassErase:
+  24              		@ args = 0, pretend = 0, frame = 0
+  25              		@ frame_needed = 0, uses_anonymous_args = 0
+  26              		@ link register save eliminated.
+  27 0000 114B     		ldr	r3, .L5
+  28 0002 1B6A     		ldr	r3, [r3, #32]
+  29 0004 13F4800F 		tst	r3, #4194304
+  30 0008 10D0     		beq	.L2
+  31 000a 10F0010F 		tst	r0, #1
+  32 000e 04D0     		beq	.L3
+  33 0010 0D4A     		ldr	r2, .L5
+  34 0012 5369     		ldr	r3, [r2, #20]
+  35 0014 43F00403 		orr	r3, r3, #4
+  36 0018 5361     		str	r3, [r2, #20]
+  37              	.L3:
+  38 001a 10F0020F 		tst	r0, #2
+  39 001e 0CD0     		beq	.L4
+  40 0020 094A     		ldr	r2, .L5
+  41 0022 5369     		ldr	r3, [r2, #20]
+  42 0024 43F40043 		orr	r3, r3, #32768
+  43 0028 5361     		str	r3, [r2, #20]
+  44 002a 06E0     		b	.L4
+  45              	.L2:
+  46 002c 064A     		ldr	r2, .L5
+  47 002e 5369     		ldr	r3, [r2, #20]
+  48 0030 43F40043 		orr	r3, r3, #32768
+  49 0034 43F00403 		orr	r3, r3, #4
+  50 0038 5361     		str	r3, [r2, #20]
+  51              	.L4:
+  52 003a 034A     		ldr	r2, .L5
+  53 003c 5369     		ldr	r3, [r2, #20]
+  54 003e 43F48033 		orr	r3, r3, #65536
+  55 0042 5361     		str	r3, [r2, #20]
+  56 0044 7047     		bx	lr
+  57              	.L6:
+  58 0046 00BF     		.align	2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 2
+
+
+  59              	.L5:
+  60 0048 00200240 		.word	1073881088
+  62              		.section	.text.FLASH_OB_GetWRP,"ax",%progbits
+  63              		.align	1
+  64              		.syntax unified
+  65              		.thumb
+  66              		.thumb_func
+  68              	FLASH_OB_GetWRP:
+  69              		@ args = 0, pretend = 0, frame = 0
+  70              		@ frame_needed = 0, uses_anonymous_args = 0
+  71              		@ link register save eliminated.
+  72 0000 40B9     		cbnz	r0, .L8
+  73 0002 1548     		ldr	r0, .L15
+  74 0004 C36A     		ldr	r3, [r0, #44]
+  75 0006 DBB2     		uxtb	r3, r3
+  76 0008 0B60     		str	r3, [r1]
+  77 000a C36A     		ldr	r3, [r0, #44]
+  78 000c C3F30743 		ubfx	r3, r3, #16, #8
+  79 0010 1360     		str	r3, [r2]
+  80 0012 7047     		bx	lr
+  81              	.L8:
+  82 0014 0128     		cmp	r0, #1
+  83 0016 04D0     		beq	.L12
+  84 0018 0228     		cmp	r0, #2
+  85 001a 0BD0     		beq	.L13
+  86 001c 0428     		cmp	r0, #4
+  87 001e 12D0     		beq	.L14
+  88              	.L7:
+  89 0020 7047     		bx	lr
+  90              	.L12:
+  91 0022 0D48     		ldr	r0, .L15
+  92 0024 036B     		ldr	r3, [r0, #48]
+  93 0026 DBB2     		uxtb	r3, r3
+  94 0028 0B60     		str	r3, [r1]
+  95 002a 036B     		ldr	r3, [r0, #48]
+  96 002c C3F30743 		ubfx	r3, r3, #16, #8
+  97 0030 1360     		str	r3, [r2]
+  98 0032 7047     		bx	lr
+  99              	.L13:
+ 100 0034 0848     		ldr	r0, .L15
+ 101 0036 C36C     		ldr	r3, [r0, #76]
+ 102 0038 DBB2     		uxtb	r3, r3
+ 103 003a 0B60     		str	r3, [r1]
+ 104 003c C36C     		ldr	r3, [r0, #76]
+ 105 003e C3F30743 		ubfx	r3, r3, #16, #8
+ 106 0042 1360     		str	r3, [r2]
+ 107 0044 7047     		bx	lr
+ 108              	.L14:
+ 109 0046 0448     		ldr	r0, .L15
+ 110 0048 036D     		ldr	r3, [r0, #80]
+ 111 004a DBB2     		uxtb	r3, r3
+ 112 004c 0B60     		str	r3, [r1]
+ 113 004e 036D     		ldr	r3, [r0, #80]
+ 114 0050 C3F30743 		ubfx	r3, r3, #16, #8
+ 115 0054 1360     		str	r3, [r2]
+ 116 0056 E3E7     		b	.L7
+ 117              	.L16:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 3
+
+
+ 118              		.align	2
+ 119              	.L15:
+ 120 0058 00200240 		.word	1073881088
+ 122              		.section	.text.FLASH_OB_GetRDP,"ax",%progbits
+ 123              		.align	1
+ 124              		.syntax unified
+ 125              		.thumb
+ 126              		.thumb_func
+ 128              	FLASH_OB_GetRDP:
+ 129              		@ args = 0, pretend = 0, frame = 0
+ 130              		@ frame_needed = 0, uses_anonymous_args = 0
+ 131              		@ link register save eliminated.
+ 132 0000 064B     		ldr	r3, .L21
+ 133 0002 1B6A     		ldr	r3, [r3, #32]
+ 134 0004 DBB2     		uxtb	r3, r3
+ 135 0006 AA2B     		cmp	r3, #170
+ 136 0008 03D0     		beq	.L18
+ 137 000a CC2B     		cmp	r3, #204
+ 138 000c 01D0     		beq	.L18
+ 139 000e BB20     		movs	r0, #187
+ 140 0010 7047     		bx	lr
+ 141              	.L18:
+ 142 0012 024B     		ldr	r3, .L21
+ 143 0014 186A     		ldr	r0, [r3, #32]
+ 144 0016 C0B2     		uxtb	r0, r0
+ 145 0018 7047     		bx	lr
+ 146              	.L22:
+ 147 001a 00BF     		.align	2
+ 148              	.L21:
+ 149 001c 00200240 		.word	1073881088
+ 151              		.section	.text.FLASH_OB_GetUser,"ax",%progbits
+ 152              		.align	1
+ 153              		.syntax unified
+ 154              		.thumb
+ 155              		.thumb_func
+ 157              	FLASH_OB_GetUser:
+ 158              		@ args = 0, pretend = 0, frame = 0
+ 159              		@ frame_needed = 0, uses_anonymous_args = 0
+ 160              		@ link register save eliminated.
+ 161 0000 024B     		ldr	r3, .L24
+ 162 0002 186A     		ldr	r0, [r3, #32]
+ 163 0004 20F0FF00 		bic	r0, r0, #255
+ 164 0008 7047     		bx	lr
+ 165              	.L25:
+ 166 000a 00BF     		.align	2
+ 167              	.L24:
+ 168 000c 00200240 		.word	1073881088
+ 170              		.section	.text.FLASH_OB_GetPCROP,"ax",%progbits
+ 171              		.align	1
+ 172              		.syntax unified
+ 173              		.thumb
+ 174              		.thumb_func
+ 176              	FLASH_OB_GetPCROP:
+ 177              		@ args = 0, pretend = 0, frame = 0
+ 178              		@ frame_needed = 0, uses_anonymous_args = 0
+ 179 0000 10B5     		push	{r4, lr}
+ 180 0002 1446     		mov	r4, r2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 4
+
+
+ 181 0004 4A4B     		ldr	r3, .L39
+ 182 0006 1B68     		ldr	r3, [r3]
+ 183 0008 13F4807F 		tst	r3, #256
+ 184 000c 23D1     		bne	.L27
+ 185 000e 494B     		ldr	r3, .L39+4
+ 186 0010 D3F8E035 		ldr	r3, [r3, #1504]
+ 187 0014 1FFA83FC 		uxth	ip, r3
+ 188 0018 4FF6FF72 		movw	r2, #65535
+ 189 001c 9445     		cmp	ip, r2
+ 190 001e 2BD0     		beq	.L33
+ 191 0020 454A     		ldr	r2, .L39+8
+ 192 0022 02EA432C 		and	ip, r2, r3, lsl #9
+ 193 0026 0CF1006C 		add	ip, ip, #134217728
+ 194 002a 4FF00063 		mov	r3, #134217728
+ 195              	.L28:
+ 196 002e 434A     		ldr	r2, .L39+12
+ 197 0030 126A     		ldr	r2, [r2, #32]
+ 198 0032 12F4800F 		tst	r2, #4194304
+ 199 0036 4FD1     		bne	.L29
+ 200 0038 0368     		ldr	r3, [r0]
+ 201 003a 03F00303 		and	r3, r3, #3
+ 202 003e 012B     		cmp	r3, #1
+ 203 0040 24D0     		beq	.L36
+ 204 0042 022B     		cmp	r3, #2
+ 205 0044 35D0     		beq	.L37
+ 206              	.L31:
+ 207 0046 3D4B     		ldr	r3, .L39+12
+ 208 0048 9A6A     		ldr	r2, [r3, #40]
+ 209 004a 02F00042 		and	r2, r2, #-2147483648
+ 210 004e 0368     		ldr	r3, [r0]
+ 211 0050 1343     		orrs	r3, r3, r2
+ 212 0052 0360     		str	r3, [r0]
+ 213 0054 10BD     		pop	{r4, pc}
+ 214              	.L27:
+ 215 0056 374B     		ldr	r3, .L39+4
+ 216 0058 D3F8E025 		ldr	r2, [r3, #1504]
+ 217 005c 1FFA82FC 		uxth	ip, r2
+ 218 0060 4FF6FF73 		movw	r3, #65535
+ 219 0064 9C45     		cmp	ip, r3
+ 220 0066 0CD0     		beq	.L34
+ 221 0068 334B     		ldr	r3, .L39+8
+ 222 006a 03EA4223 		and	r3, r3, r2, lsl #9
+ 223 006e 03F10063 		add	r3, r3, #134217728
+ 224 0072 4FF0006C 		mov	ip, #134217728
+ 225 0076 DAE7     		b	.L28
+ 226              	.L33:
+ 227 0078 4FF0016C 		mov	ip, #135266304
+ 228 007c 4FF00063 		mov	r3, #134217728
+ 229 0080 D5E7     		b	.L28
+ 230              	.L34:
+ 231 0082 4FF0006C 		mov	ip, #134217728
+ 232 0086 4FF00163 		mov	r3, #135266304
+ 233 008a D0E7     		b	.L28
+ 234              	.L36:
+ 235 008c DFF8ACC0 		ldr	ip, .L39+12
+ 236 0090 DCF82420 		ldr	r2, [ip, #36]
+ 237 0094 2A4B     		ldr	r3, .L39+16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 5
+
+
+ 238 0096 03EA0212 		and	r2, r3, r2, lsl #4
+ 239 009a 02F10062 		add	r2, r2, #134217728
+ 240 009e 0A60     		str	r2, [r1]
+ 241 00a0 DCF82820 		ldr	r2, [ip, #40]
+ 242 00a4 03EA0213 		and	r3, r3, r2, lsl #4
+ 243 00a8 03F10063 		add	r3, r3, #134217728
+ 244 00ac 0F33     		adds	r3, r3, #15
+ 245 00ae 2360     		str	r3, [r4]
+ 246 00b0 C9E7     		b	.L31
+ 247              	.L37:
+ 248 00b2 DFF888C0 		ldr	ip, .L39+12
+ 249 00b6 DCF84420 		ldr	r2, [ip, #68]
+ 250 00ba 214B     		ldr	r3, .L39+16
+ 251 00bc 03EA0212 		and	r2, r3, r2, lsl #4
+ 252 00c0 02F10062 		add	r2, r2, #134217728
+ 253 00c4 0A60     		str	r2, [r1]
+ 254 00c6 DCF84820 		ldr	r2, [ip, #72]
+ 255 00ca 03EA0213 		and	r3, r3, r2, lsl #4
+ 256 00ce 03F10063 		add	r3, r3, #134217728
+ 257 00d2 0F33     		adds	r3, r3, #15
+ 258 00d4 2360     		str	r3, [r4]
+ 259 00d6 B6E7     		b	.L31
+ 260              	.L29:
+ 261 00d8 0268     		ldr	r2, [r0]
+ 262 00da 02F0030E 		and	lr, r2, #3
+ 263 00de BEF1010F 		cmp	lr, #1
+ 264 00e2 13D0     		beq	.L38
+ 265 00e4 BEF1020F 		cmp	lr, #2
+ 266 00e8 ADD1     		bne	.L31
+ 267 00ea DFF850E0 		ldr	lr, .L39+12
+ 268 00ee DEF84420 		ldr	r2, [lr, #68]
+ 269 00f2 144B     		ldr	r3, .L39+20
+ 270 00f4 03EAC202 		and	r2, r3, r2, lsl #3
+ 271 00f8 6244     		add	r2, r2, ip
+ 272 00fa 0A60     		str	r2, [r1]
+ 273 00fc DEF84820 		ldr	r2, [lr, #72]
+ 274 0100 03EAC203 		and	r3, r3, r2, lsl #3
+ 275 0104 6344     		add	r3, r3, ip
+ 276 0106 0733     		adds	r3, r3, #7
+ 277 0108 2360     		str	r3, [r4]
+ 278 010a 9CE7     		b	.L31
+ 279              	.L38:
+ 280 010c DFF82CE0 		ldr	lr, .L39+12
+ 281 0110 DEF824C0 		ldr	ip, [lr, #36]
+ 282 0114 0B4A     		ldr	r2, .L39+20
+ 283 0116 02EACC0C 		and	ip, r2, ip, lsl #3
+ 284 011a 9C44     		add	ip, ip, r3
+ 285 011c C1F800C0 		str	ip, [r1]
+ 286 0120 DEF82810 		ldr	r1, [lr, #40]
+ 287 0124 02EAC102 		and	r2, r2, r1, lsl #3
+ 288 0128 1A44     		add	r2, r2, r3
+ 289 012a 0732     		adds	r2, r2, #7
+ 290 012c 2260     		str	r2, [r4]
+ 291 012e 8AE7     		b	.L31
+ 292              	.L40:
+ 293              		.align	2
+ 294              	.L39:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 6
+
+
+ 295 0130 00000140 		.word	1073807360
+ 296 0134 0070FF1F 		.word	536834048
+ 297 0138 00FEFF01 		.word	33553920
+ 298 013c 00200240 		.word	1073881088
+ 299 0140 F0FF1F00 		.word	2097136
+ 300 0144 F8FF0F00 		.word	1048568
+ 302              		.section	.text.FLASH_OB_WRPConfig,"ax",%progbits
+ 303              		.align	1
+ 304              		.syntax unified
+ 305              		.thumb
+ 306              		.thumb_func
+ 308              	FLASH_OB_WRPConfig:
+ 309              		@ args = 0, pretend = 0, frame = 0
+ 310              		@ frame_needed = 0, uses_anonymous_args = 0
+ 311 0000 70B5     		push	{r4, r5, r6, lr}
+ 312 0002 0446     		mov	r4, r0
+ 313 0004 0E46     		mov	r6, r1
+ 314 0006 1546     		mov	r5, r2
+ 315 0008 4CF25030 		movw	r0, #50000
+ 316 000c FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 317 0010 A8B9     		cbnz	r0, .L42
+ 318 0012 ACB9     		cbnz	r4, .L43
+ 319 0014 1B49     		ldr	r1, .L50
+ 320 0016 CB6A     		ldr	r3, [r1, #44]
+ 321 0018 03F0FF23 		and	r3, r3, #-16711936
+ 322 001c 46EA0542 		orr	r2, r6, r5, lsl #16
+ 323 0020 1A43     		orrs	r2, r2, r3
+ 324 0022 CA62     		str	r2, [r1, #44]
+ 325              	.L44:
+ 326 0024 174C     		ldr	r4, .L50
+ 327 0026 6369     		ldr	r3, [r4, #20]
+ 328 0028 43F40033 		orr	r3, r3, #131072
+ 329 002c 6361     		str	r3, [r4, #20]
+ 330 002e 4CF25030 		movw	r0, #50000
+ 331 0032 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 332 0036 6369     		ldr	r3, [r4, #20]
+ 333 0038 23F40033 		bic	r3, r3, #131072
+ 334 003c 6361     		str	r3, [r4, #20]
+ 335              	.L42:
+ 336 003e 70BD     		pop	{r4, r5, r6, pc}
+ 337              	.L43:
+ 338 0040 012C     		cmp	r4, #1
+ 339 0042 0CD0     		beq	.L48
+ 340 0044 022C     		cmp	r4, #2
+ 341 0046 13D0     		beq	.L49
+ 342 0048 042C     		cmp	r4, #4
+ 343 004a EBD1     		bne	.L44
+ 344 004c 0D4A     		ldr	r2, .L50
+ 345 004e 136D     		ldr	r3, [r2, #80]
+ 346 0050 03F0FF23 		and	r3, r3, #-16711936
+ 347 0054 46EA0541 		orr	r1, r6, r5, lsl #16
+ 348 0058 0B43     		orrs	r3, r3, r1
+ 349 005a 1365     		str	r3, [r2, #80]
+ 350 005c E2E7     		b	.L44
+ 351              	.L48:
+ 352 005e 0949     		ldr	r1, .L50
+ 353 0060 0B6B     		ldr	r3, [r1, #48]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 7
+
+
+ 354 0062 03F0FF23 		and	r3, r3, #-16711936
+ 355 0066 46EA0542 		orr	r2, r6, r5, lsl #16
+ 356 006a 1343     		orrs	r3, r3, r2
+ 357 006c 0B63     		str	r3, [r1, #48]
+ 358 006e D9E7     		b	.L44
+ 359              	.L49:
+ 360 0070 0449     		ldr	r1, .L50
+ 361 0072 CB6C     		ldr	r3, [r1, #76]
+ 362 0074 03F0FF23 		and	r3, r3, #-16711936
+ 363 0078 46EA0542 		orr	r2, r6, r5, lsl #16
+ 364 007c 1343     		orrs	r3, r3, r2
+ 365 007e CB64     		str	r3, [r1, #76]
+ 366 0080 D0E7     		b	.L44
+ 367              	.L51:
+ 368 0082 00BF     		.align	2
+ 369              	.L50:
+ 370 0084 00200240 		.word	1073881088
+ 372              		.section	.text.FLASH_OB_RDPConfig,"ax",%progbits
+ 373              		.align	1
+ 374              		.syntax unified
+ 375              		.thumb
+ 376              		.thumb_func
+ 378              	FLASH_OB_RDPConfig:
+ 379              		@ args = 0, pretend = 0, frame = 0
+ 380              		@ frame_needed = 0, uses_anonymous_args = 0
+ 381 0000 38B5     		push	{r3, r4, r5, lr}
+ 382 0002 0546     		mov	r5, r0
+ 383 0004 4CF25030 		movw	r0, #50000
+ 384 0008 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 385 000c 00B1     		cbz	r0, .L55
+ 386              	.L53:
+ 387 000e 38BD     		pop	{r3, r4, r5, pc}
+ 388              	.L55:
+ 389 0010 094C     		ldr	r4, .L56
+ 390 0012 236A     		ldr	r3, [r4, #32]
+ 391 0014 23F0FF03 		bic	r3, r3, #255
+ 392 0018 2B43     		orrs	r3, r3, r5
+ 393 001a 2362     		str	r3, [r4, #32]
+ 394 001c 6369     		ldr	r3, [r4, #20]
+ 395 001e 43F40033 		orr	r3, r3, #131072
+ 396 0022 6361     		str	r3, [r4, #20]
+ 397 0024 4CF25030 		movw	r0, #50000
+ 398 0028 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 399 002c 6369     		ldr	r3, [r4, #20]
+ 400 002e 23F40033 		bic	r3, r3, #131072
+ 401 0032 6361     		str	r3, [r4, #20]
+ 402 0034 EBE7     		b	.L53
+ 403              	.L57:
+ 404 0036 00BF     		.align	2
+ 405              	.L56:
+ 406 0038 00200240 		.word	1073881088
+ 408              		.section	.text.FLASH_OB_UserConfig,"ax",%progbits
+ 409              		.align	1
+ 410              		.syntax unified
+ 411              		.thumb
+ 412              		.thumb_func
+ 414              	FLASH_OB_UserConfig:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 8
+
+
+ 415              		@ args = 0, pretend = 0, frame = 0
+ 416              		@ frame_needed = 0, uses_anonymous_args = 0
+ 417 0000 38B5     		push	{r3, r4, r5, lr}
+ 418 0002 0446     		mov	r4, r0
+ 419 0004 0D46     		mov	r5, r1
+ 420 0006 4CF25030 		movw	r0, #50000
+ 421 000a FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 422 000e 0028     		cmp	r0, #0
+ 423 0010 40F08A80 		bne	.L59
+ 424 0014 14F00103 		ands	r3, r4, #1
+ 425 0018 00F08780 		beq	.L75
+ 426 001c 05F4E063 		and	r3, r5, #1792
+ 427 0020 4FF4E062 		mov	r2, #1792
+ 428              	.L60:
+ 429 0024 14F0020F 		tst	r4, #2
+ 430 0028 04D0     		beq	.L61
+ 431 002a 05F48051 		and	r1, r5, #4096
+ 432 002e 0B43     		orrs	r3, r3, r1
+ 433 0030 42F48052 		orr	r2, r2, #4096
+ 434              	.L61:
+ 435 0034 14F0040F 		tst	r4, #4
+ 436 0038 04D0     		beq	.L62
+ 437 003a 05F40051 		and	r1, r5, #8192
+ 438 003e 0B43     		orrs	r3, r3, r1
+ 439 0040 42F40052 		orr	r2, r2, #8192
+ 440              	.L62:
+ 441 0044 14F4805F 		tst	r4, #4096
+ 442 0048 04D0     		beq	.L63
+ 443 004a 05F48041 		and	r1, r5, #16384
+ 444 004e 0B43     		orrs	r3, r3, r1
+ 445 0050 42F48042 		orr	r2, r2, #16384
+ 446              	.L63:
+ 447 0054 14F0080F 		tst	r4, #8
+ 448 0058 04D0     		beq	.L64
+ 449 005a 05F48031 		and	r1, r5, #65536
+ 450 005e 0B43     		orrs	r3, r3, r1
+ 451 0060 42F48032 		orr	r2, r2, #65536
+ 452              	.L64:
+ 453 0064 14F0100F 		tst	r4, #16
+ 454 0068 04D0     		beq	.L65
+ 455 006a 05F40031 		and	r1, r5, #131072
+ 456 006e 0B43     		orrs	r3, r3, r1
+ 457 0070 42F40032 		orr	r2, r2, #131072
+ 458              	.L65:
+ 459 0074 14F0200F 		tst	r4, #32
+ 460 0078 04D0     		beq	.L66
+ 461 007a 05F48021 		and	r1, r5, #262144
+ 462 007e 0B43     		orrs	r3, r3, r1
+ 463 0080 42F48022 		orr	r2, r2, #262144
+ 464              	.L66:
+ 465 0084 14F0400F 		tst	r4, #64
+ 466 0088 04D0     		beq	.L67
+ 467 008a 05F40021 		and	r1, r5, #524288
+ 468 008e 0B43     		orrs	r3, r3, r1
+ 469 0090 42F40022 		orr	r2, r2, #524288
+ 470              	.L67:
+ 471 0094 14F0800F 		tst	r4, #128
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 9
+
+
+ 472 0098 04D0     		beq	.L68
+ 473 009a 05F48011 		and	r1, r5, #1048576
+ 474 009e 0B43     		orrs	r3, r3, r1
+ 475 00a0 42F48012 		orr	r2, r2, #1048576
+ 476              	.L68:
+ 477 00a4 14F4807F 		tst	r4, #256
+ 478 00a8 04D0     		beq	.L69
+ 479 00aa 05F40011 		and	r1, r5, #2097152
+ 480 00ae 0B43     		orrs	r3, r3, r1
+ 481 00b0 42F40012 		orr	r2, r2, #2097152
+ 482              	.L69:
+ 483 00b4 14F4007F 		tst	r4, #512
+ 484 00b8 04D0     		beq	.L70
+ 485 00ba 05F40001 		and	r1, r5, #8388608
+ 486 00be 0B43     		orrs	r3, r3, r1
+ 487 00c0 42F40002 		orr	r2, r2, #8388608
+ 488              	.L70:
+ 489 00c4 14F4806F 		tst	r4, #1024
+ 490 00c8 04D0     		beq	.L71
+ 491 00ca 05F08071 		and	r1, r5, #16777216
+ 492 00ce 0B43     		orrs	r3, r3, r1
+ 493 00d0 42F08072 		orr	r2, r2, #16777216
+ 494              	.L71:
+ 495 00d4 14F4006F 		tst	r4, #2048
+ 496 00d8 04D0     		beq	.L72
+ 497 00da 05F00071 		and	r1, r5, #33554432
+ 498 00de 0B43     		orrs	r3, r3, r1
+ 499 00e0 42F00072 		orr	r2, r2, #33554432
+ 500              	.L72:
+ 501 00e4 14F4005F 		tst	r4, #8192
+ 502 00e8 04D0     		beq	.L73
+ 503 00ea 05F08061 		and	r1, r5, #67108864
+ 504 00ee 0B43     		orrs	r3, r3, r1
+ 505 00f0 42F08062 		orr	r2, r2, #67108864
+ 506              	.L73:
+ 507 00f4 14F4804F 		tst	r4, #16384
+ 508 00f8 04D0     		beq	.L74
+ 509 00fa 05F00065 		and	r5, r5, #134217728
+ 510 00fe 2B43     		orrs	r3, r3, r5
+ 511 0100 42F00062 		orr	r2, r2, #134217728
+ 512              	.L74:
+ 513 0104 0A4C     		ldr	r4, .L77
+ 514 0106 216A     		ldr	r1, [r4, #32]
+ 515 0108 21EA0202 		bic	r2, r1, r2
+ 516 010c 1343     		orrs	r3, r3, r2
+ 517 010e 2362     		str	r3, [r4, #32]
+ 518 0110 6369     		ldr	r3, [r4, #20]
+ 519 0112 43F40033 		orr	r3, r3, #131072
+ 520 0116 6361     		str	r3, [r4, #20]
+ 521 0118 4CF25030 		movw	r0, #50000
+ 522 011c FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 523 0120 6369     		ldr	r3, [r4, #20]
+ 524 0122 23F40033 		bic	r3, r3, #131072
+ 525 0126 6361     		str	r3, [r4, #20]
+ 526              	.L59:
+ 527 0128 38BD     		pop	{r3, r4, r5, pc}
+ 528              	.L75:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 10
+
+
+ 529 012a 1A46     		mov	r2, r3
+ 530 012c 7AE7     		b	.L60
+ 531              	.L78:
+ 532 012e 00BF     		.align	2
+ 533              	.L77:
+ 534 0130 00200240 		.word	1073881088
+ 536              		.section	.text.FLASH_OB_PCROPConfig,"ax",%progbits
+ 537              		.align	1
+ 538              		.syntax unified
+ 539              		.thumb
+ 540              		.thumb_func
+ 542              	FLASH_OB_PCROPConfig:
+ 543              		@ args = 0, pretend = 0, frame = 0
+ 544              		@ frame_needed = 0, uses_anonymous_args = 0
+ 545 0000 70B5     		push	{r4, r5, r6, lr}
+ 546 0002 0546     		mov	r5, r0
+ 547 0004 0E46     		mov	r6, r1
+ 548 0006 1446     		mov	r4, r2
+ 549 0008 4CF25030 		movw	r0, #50000
+ 550 000c FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 551 0010 0028     		cmp	r0, #0
+ 552 0012 32D1     		bne	.L80
+ 553 0014 4B4B     		ldr	r3, .L93
+ 554 0016 1B68     		ldr	r3, [r3]
+ 555 0018 13F4807F 		tst	r3, #256
+ 556 001c 2ED1     		bne	.L81
+ 557 001e 4A4B     		ldr	r3, .L93+4
+ 558 0020 D3F8E035 		ldr	r3, [r3, #1504]
+ 559 0024 99B2     		uxth	r1, r3
+ 560 0026 4FF6FF72 		movw	r2, #65535
+ 561 002a 9142     		cmp	r1, r2
+ 562 002c 36D0     		beq	.L87
+ 563 002e 474A     		ldr	r2, .L93+8
+ 564 0030 02EA4322 		and	r2, r2, r3, lsl #9
+ 565 0034 02F10062 		add	r2, r2, #134217728
+ 566 0038 4FF00063 		mov	r3, #134217728
+ 567              	.L82:
+ 568 003c 4449     		ldr	r1, .L93+12
+ 569 003e 096A     		ldr	r1, [r1, #32]
+ 570 0040 11F4800F 		tst	r1, #4194304
+ 571 0044 58D1     		bne	.L83
+ 572 0046 05F00303 		and	r3, r5, #3
+ 573 004a 012B     		cmp	r3, #1
+ 574 004c 30D0     		beq	.L90
+ 575 004e 022B     		cmp	r3, #2
+ 576 0050 40D0     		beq	.L91
+ 577              	.L85:
+ 578 0052 3F4C     		ldr	r4, .L93+12
+ 579 0054 A36A     		ldr	r3, [r4, #40]
+ 580 0056 23F00043 		bic	r3, r3, #-2147483648
+ 581 005a 05F00042 		and	r2, r5, #-2147483648
+ 582 005e 1343     		orrs	r3, r3, r2
+ 583 0060 A362     		str	r3, [r4, #40]
+ 584 0062 6369     		ldr	r3, [r4, #20]
+ 585 0064 43F40033 		orr	r3, r3, #131072
+ 586 0068 6361     		str	r3, [r4, #20]
+ 587 006a 4CF25030 		movw	r0, #50000
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 11
+
+
+ 588 006e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 589 0072 6369     		ldr	r3, [r4, #20]
+ 590 0074 23F40033 		bic	r3, r3, #131072
+ 591 0078 6361     		str	r3, [r4, #20]
+ 592              	.L80:
+ 593 007a 70BD     		pop	{r4, r5, r6, pc}
+ 594              	.L81:
+ 595 007c 324B     		ldr	r3, .L93+4
+ 596 007e D3F8E025 		ldr	r2, [r3, #1504]
+ 597 0082 91B2     		uxth	r1, r2
+ 598 0084 4FF6FF73 		movw	r3, #65535
+ 599 0088 9942     		cmp	r1, r3
+ 600 008a 0CD0     		beq	.L88
+ 601 008c 2F4B     		ldr	r3, .L93+8
+ 602 008e 03EA4223 		and	r3, r3, r2, lsl #9
+ 603 0092 03F10063 		add	r3, r3, #134217728
+ 604 0096 4FF00062 		mov	r2, #134217728
+ 605 009a CFE7     		b	.L82
+ 606              	.L87:
+ 607 009c 4FF00162 		mov	r2, #135266304
+ 608 00a0 4FF00063 		mov	r3, #134217728
+ 609 00a4 CAE7     		b	.L82
+ 610              	.L88:
+ 611 00a6 4FF00062 		mov	r2, #134217728
+ 612 00aa 4FF00163 		mov	r3, #135266304
+ 613 00ae C5E7     		b	.L82
+ 614              	.L90:
+ 615 00b0 06F17841 		add	r1, r6, #-134217728
+ 616 00b4 2648     		ldr	r0, .L93+12
+ 617 00b6 436A     		ldr	r3, [r0, #36]
+ 618 00b8 6FF31003 		bfc	r3, #0, #17
+ 619 00bc 43EA1113 		orr	r3, r3, r1, lsr #4
+ 620 00c0 4362     		str	r3, [r0, #36]
+ 621 00c2 04F17842 		add	r2, r4, #-134217728
+ 622 00c6 836A     		ldr	r3, [r0, #40]
+ 623 00c8 6FF31003 		bfc	r3, #0, #17
+ 624 00cc 43EA1213 		orr	r3, r3, r2, lsr #4
+ 625 00d0 8362     		str	r3, [r0, #40]
+ 626 00d2 BEE7     		b	.L85
+ 627              	.L91:
+ 628 00d4 06F17841 		add	r1, r6, #-134217728
+ 629 00d8 1D48     		ldr	r0, .L93+12
+ 630 00da 436C     		ldr	r3, [r0, #68]
+ 631 00dc 6FF31003 		bfc	r3, #0, #17
+ 632 00e0 43EA1113 		orr	r3, r3, r1, lsr #4
+ 633 00e4 4364     		str	r3, [r0, #68]
+ 634 00e6 04F17842 		add	r2, r4, #-134217728
+ 635 00ea 836C     		ldr	r3, [r0, #72]
+ 636 00ec 6FF31003 		bfc	r3, #0, #17
+ 637 00f0 43EA1213 		orr	r3, r3, r2, lsr #4
+ 638 00f4 8364     		str	r3, [r0, #72]
+ 639 00f6 ACE7     		b	.L85
+ 640              	.L83:
+ 641 00f8 05F00301 		and	r1, r5, #3
+ 642 00fc 0129     		cmp	r1, #1
+ 643 00fe 11D0     		beq	.L92
+ 644 0100 0229     		cmp	r1, #2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 12
+
+
+ 645 0102 A6D1     		bne	.L85
+ 646 0104 B11A     		subs	r1, r6, r2
+ 647 0106 1248     		ldr	r0, .L93+12
+ 648 0108 436C     		ldr	r3, [r0, #68]
+ 649 010a 6FF31003 		bfc	r3, #0, #17
+ 650 010e 43EAD103 		orr	r3, r3, r1, lsr #3
+ 651 0112 4364     		str	r3, [r0, #68]
+ 652 0114 A21A     		subs	r2, r4, r2
+ 653 0116 836C     		ldr	r3, [r0, #72]
+ 654 0118 6FF31003 		bfc	r3, #0, #17
+ 655 011c 43EAD203 		orr	r3, r3, r2, lsr #3
+ 656 0120 8364     		str	r3, [r0, #72]
+ 657 0122 96E7     		b	.L85
+ 658              	.L92:
+ 659 0124 F11A     		subs	r1, r6, r3
+ 660 0126 0A48     		ldr	r0, .L93+12
+ 661 0128 426A     		ldr	r2, [r0, #36]
+ 662 012a 6FF31002 		bfc	r2, #0, #17
+ 663 012e 42EAD102 		orr	r2, r2, r1, lsr #3
+ 664 0132 4262     		str	r2, [r0, #36]
+ 665 0134 E31A     		subs	r3, r4, r3
+ 666 0136 826A     		ldr	r2, [r0, #40]
+ 667 0138 6FF31002 		bfc	r2, #0, #17
+ 668 013c 42EAD303 		orr	r3, r2, r3, lsr #3
+ 669 0140 8362     		str	r3, [r0, #40]
+ 670 0142 86E7     		b	.L85
+ 671              	.L94:
+ 672              		.align	2
+ 673              	.L93:
+ 674 0144 00000140 		.word	1073807360
+ 675 0148 0070FF1F 		.word	536834048
+ 676 014c 00FEFF01 		.word	33553920
+ 677 0150 00200240 		.word	1073881088
+ 679              		.section	.text.HAL_FLASHEx_OBProgram,"ax",%progbits
+ 680              		.align	1
+ 681              		.global	HAL_FLASHEx_OBProgram
+ 682              		.syntax unified
+ 683              		.thumb
+ 684              		.thumb_func
+ 686              	HAL_FLASHEx_OBProgram:
+ 687              		@ args = 0, pretend = 0, frame = 0
+ 688              		@ frame_needed = 0, uses_anonymous_args = 0
+ 689 0000 38B5     		push	{r3, r4, r5, lr}
+ 690 0002 264B     		ldr	r3, .L112
+ 691 0004 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 692 0006 012B     		cmp	r3, #1
+ 693 0008 44D0     		beq	.L101
+ 694 000a 0446     		mov	r4, r0
+ 695 000c 234B     		ldr	r3, .L112
+ 696 000e 0122     		movs	r2, #1
+ 697 0010 1A70     		strb	r2, [r3]
+ 698 0012 0022     		movs	r2, #0
+ 699 0014 5A60     		str	r2, [r3, #4]
+ 700 0016 0368     		ldr	r3, [r0]
+ 701 0018 13F0010F 		tst	r3, #1
+ 702 001c 16D1     		bne	.L108
+ 703 001e 0023     		movs	r3, #0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 13
+
+
+ 704 0020 1D46     		mov	r5, r3
+ 705              	.L97:
+ 706 0022 2368     		ldr	r3, [r4]
+ 707 0024 13F0020F 		tst	r3, #2
+ 708 0028 1BD1     		bne	.L109
+ 709              	.L98:
+ 710 002a 2368     		ldr	r3, [r4]
+ 711 002c 13F0040F 		tst	r3, #4
+ 712 0030 1FD1     		bne	.L110
+ 713              	.L99:
+ 714 0032 2368     		ldr	r3, [r4]
+ 715 0034 13F0080F 		tst	r3, #8
+ 716 0038 03D0     		beq	.L100
+ 717 003a 216A     		ldr	r1, [r4, #32]
+ 718 003c 626A     		ldr	r2, [r4, #36]
+ 719 003e 9142     		cmp	r1, r2
+ 720 0040 20D1     		bne	.L111
+ 721              	.L100:
+ 722 0042 164B     		ldr	r3, .L112
+ 723 0044 0022     		movs	r2, #0
+ 724 0046 1A70     		strb	r2, [r3]
+ 725              	.L96:
+ 726 0048 2846     		mov	r0, r5
+ 727 004a 38BD     		pop	{r3, r4, r5, pc}
+ 728              	.L108:
+ 729 004c C268     		ldr	r2, [r0, #12]
+ 730 004e 8168     		ldr	r1, [r0, #8]
+ 731 0050 4068     		ldr	r0, [r0, #4]
+ 732 0052 FFF7FEFF 		bl	FLASH_OB_WRPConfig
+ 733 0056 0546     		mov	r5, r0
+ 734 0058 0028     		cmp	r0, #0
+ 735 005a E2D0     		beq	.L97
+ 736 005c 0123     		movs	r3, #1
+ 737 005e 1D46     		mov	r5, r3
+ 738 0060 DFE7     		b	.L97
+ 739              	.L109:
+ 740 0062 2069     		ldr	r0, [r4, #16]
+ 741 0064 FFF7FEFF 		bl	FLASH_OB_RDPConfig
+ 742 0068 0028     		cmp	r0, #0
+ 743 006a DED0     		beq	.L98
+ 744 006c 0123     		movs	r3, #1
+ 745 006e 1D46     		mov	r5, r3
+ 746 0070 DBE7     		b	.L98
+ 747              	.L110:
+ 748 0072 A169     		ldr	r1, [r4, #24]
+ 749 0074 6069     		ldr	r0, [r4, #20]
+ 750 0076 FFF7FEFF 		bl	FLASH_OB_UserConfig
+ 751 007a 0028     		cmp	r0, #0
+ 752 007c D9D0     		beq	.L99
+ 753 007e 0123     		movs	r3, #1
+ 754 0080 1D46     		mov	r5, r3
+ 755 0082 D6E7     		b	.L99
+ 756              	.L111:
+ 757 0084 E069     		ldr	r0, [r4, #28]
+ 758 0086 FFF7FEFF 		bl	FLASH_OB_PCROPConfig
+ 759 008a 0028     		cmp	r0, #0
+ 760 008c D9D0     		beq	.L100
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 14
+
+
+ 761 008e 0123     		movs	r3, #1
+ 762 0090 1D46     		mov	r5, r3
+ 763 0092 D6E7     		b	.L100
+ 764              	.L101:
+ 765 0094 0223     		movs	r3, #2
+ 766 0096 1D46     		mov	r5, r3
+ 767 0098 D6E7     		b	.L96
+ 768              	.L113:
+ 769 009a 00BF     		.align	2
+ 770              	.L112:
+ 771 009c 00000000 		.word	pFlash
+ 773              		.section	.text.HAL_FLASHEx_OBGetConfig,"ax",%progbits
+ 774              		.align	1
+ 775              		.global	HAL_FLASHEx_OBGetConfig
+ 776              		.syntax unified
+ 777              		.thumb
+ 778              		.thumb_func
+ 780              	HAL_FLASHEx_OBGetConfig:
+ 781              		@ args = 0, pretend = 0, frame = 0
+ 782              		@ frame_needed = 0, uses_anonymous_args = 0
+ 783 0000 10B5     		push	{r4, lr}
+ 784 0002 0446     		mov	r4, r0
+ 785 0004 0623     		movs	r3, #6
+ 786 0006 0360     		str	r3, [r0]
+ 787 0008 4068     		ldr	r0, [r0, #4]
+ 788 000a 0228     		cmp	r0, #2
+ 789 000c 01D9     		bls	.L115
+ 790 000e 0428     		cmp	r0, #4
+ 791 0010 07D1     		bne	.L116
+ 792              	.L115:
+ 793 0012 2246     		mov	r2, r4
+ 794 0014 0723     		movs	r3, #7
+ 795 0016 42F80C3B 		str	r3, [r2], #12
+ 796 001a 04F10801 		add	r1, r4, #8
+ 797 001e FFF7FEFF 		bl	FLASH_OB_GetWRP
+ 798              	.L116:
+ 799 0022 FFF7FEFF 		bl	FLASH_OB_GetRDP
+ 800 0026 2061     		str	r0, [r4, #16]
+ 801 0028 FFF7FEFF 		bl	FLASH_OB_GetUser
+ 802 002c A061     		str	r0, [r4, #24]
+ 803 002e E369     		ldr	r3, [r4, #28]
+ 804 0030 013B     		subs	r3, r3, #1
+ 805 0032 012B     		cmp	r3, #1
+ 806 0034 00D9     		bls	.L119
+ 807              	.L114:
+ 808 0036 10BD     		pop	{r4, pc}
+ 809              	.L119:
+ 810 0038 2368     		ldr	r3, [r4]
+ 811 003a 43F00803 		orr	r3, r3, #8
+ 812 003e 2246     		mov	r2, r4
+ 813 0040 42F8243B 		str	r3, [r2], #36
+ 814 0044 04F12001 		add	r1, r4, #32
+ 815 0048 04F11C00 		add	r0, r4, #28
+ 816 004c FFF7FEFF 		bl	FLASH_OB_GetPCROP
+ 817 0050 F1E7     		b	.L114
+ 819              		.section	.text.HAL_FLASHEx_ConfigLVEPin,"ax",%progbits
+ 820              		.align	1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 15
+
+
+ 821              		.global	HAL_FLASHEx_ConfigLVEPin
+ 822              		.syntax unified
+ 823              		.thumb
+ 824              		.thumb_func
+ 826              	HAL_FLASHEx_ConfigLVEPin:
+ 827              		@ args = 0, pretend = 0, frame = 0
+ 828              		@ frame_needed = 0, uses_anonymous_args = 0
+ 829 0000 38B5     		push	{r3, r4, r5, lr}
+ 830 0002 174B     		ldr	r3, .L129
+ 831 0004 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 832 0006 012B     		cmp	r3, #1
+ 833 0008 27D0     		beq	.L123
+ 834 000a 0546     		mov	r5, r0
+ 835 000c 144B     		ldr	r3, .L129
+ 836 000e 0122     		movs	r2, #1
+ 837 0010 1A70     		strb	r2, [r3]
+ 838 0012 4CF25030 		movw	r0, #50000
+ 839 0016 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 840 001a 0446     		mov	r4, r0
+ 841 001c 20B1     		cbz	r0, .L127
+ 842              	.L122:
+ 843 001e 104B     		ldr	r3, .L129
+ 844 0020 0022     		movs	r2, #0
+ 845 0022 1A70     		strb	r2, [r3]
+ 846              	.L121:
+ 847 0024 2046     		mov	r0, r4
+ 848 0026 38BD     		pop	{r3, r4, r5, pc}
+ 849              	.L127:
+ 850 0028 FFF7FEFF 		bl	HAL_PWREx_GetVoltageRange
+ 851 002c B0F5806F 		cmp	r0, #1024
+ 852 0030 02D0     		beq	.L128
+ 853 0032 0123     		movs	r3, #1
+ 854 0034 1C46     		mov	r4, r3
+ 855 0036 F2E7     		b	.L122
+ 856              	.L128:
+ 857 0038 0A4A     		ldr	r2, .L129+4
+ 858 003a D2F83031 		ldr	r3, [r2, #304]
+ 859 003e 23F00103 		bic	r3, r3, #1
+ 860 0042 2B43     		orrs	r3, r3, r5
+ 861 0044 C2F83031 		str	r3, [r2, #304]
+ 862 0048 D2F83031 		ldr	r3, [r2, #304]
+ 863 004c 03F00103 		and	r3, r3, #1
+ 864 0050 AB42     		cmp	r3, r5
+ 865 0052 E4D0     		beq	.L122
+ 866 0054 0123     		movs	r3, #1
+ 867 0056 1C46     		mov	r4, r3
+ 868 0058 E1E7     		b	.L122
+ 869              	.L123:
+ 870 005a 0223     		movs	r3, #2
+ 871 005c 1C46     		mov	r4, r3
+ 872 005e E1E7     		b	.L121
+ 873              	.L130:
+ 874              		.align	2
+ 875              	.L129:
+ 876 0060 00000000 		.word	pFlash
+ 877 0064 00200240 		.word	1073881088
+ 879              		.section	.text.FLASH_PageErase,"ax",%progbits
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 16
+
+
+ 880              		.align	1
+ 881              		.global	FLASH_PageErase
+ 882              		.syntax unified
+ 883              		.thumb
+ 884              		.thumb_func
+ 886              	FLASH_PageErase:
+ 887              		@ args = 0, pretend = 0, frame = 0
+ 888              		@ frame_needed = 0, uses_anonymous_args = 0
+ 889              		@ link register save eliminated.
+ 890 0000 154B     		ldr	r3, .L135
+ 891 0002 1B6A     		ldr	r3, [r3, #32]
+ 892 0004 13F4800F 		tst	r3, #4194304
+ 893 0008 16D1     		bne	.L132
+ 894 000a 134A     		ldr	r2, .L135
+ 895 000c 5369     		ldr	r3, [r2, #20]
+ 896 000e 23F40063 		bic	r3, r3, #2048
+ 897 0012 5361     		str	r3, [r2, #20]
+ 898              	.L133:
+ 899 0014 104B     		ldr	r3, .L135
+ 900 0016 5A69     		ldr	r2, [r3, #20]
+ 901 0018 22F4FF62 		bic	r2, r2, #2040
+ 902 001c C000     		lsls	r0, r0, #3
+ 903 001e 00F4FF60 		and	r0, r0, #2040
+ 904 0022 0243     		orrs	r2, r2, r0
+ 905 0024 5A61     		str	r2, [r3, #20]
+ 906 0026 5A69     		ldr	r2, [r3, #20]
+ 907 0028 42F00202 		orr	r2, r2, #2
+ 908 002c 5A61     		str	r2, [r3, #20]
+ 909 002e 5A69     		ldr	r2, [r3, #20]
+ 910 0030 42F48032 		orr	r2, r2, #65536
+ 911 0034 5A61     		str	r2, [r3, #20]
+ 912 0036 7047     		bx	lr
+ 913              	.L132:
+ 914 0038 11F0010F 		tst	r1, #1
+ 915 003c 05D0     		beq	.L134
+ 916 003e 064A     		ldr	r2, .L135
+ 917 0040 5369     		ldr	r3, [r2, #20]
+ 918 0042 23F40063 		bic	r3, r3, #2048
+ 919 0046 5361     		str	r3, [r2, #20]
+ 920 0048 E4E7     		b	.L133
+ 921              	.L134:
+ 922 004a 034A     		ldr	r2, .L135
+ 923 004c 5369     		ldr	r3, [r2, #20]
+ 924 004e 43F40063 		orr	r3, r3, #2048
+ 925 0052 5361     		str	r3, [r2, #20]
+ 926 0054 DEE7     		b	.L133
+ 927              	.L136:
+ 928 0056 00BF     		.align	2
+ 929              	.L135:
+ 930 0058 00200240 		.word	1073881088
+ 932              		.section	.text.HAL_FLASHEx_Erase_IT,"ax",%progbits
+ 933              		.align	1
+ 934              		.global	HAL_FLASHEx_Erase_IT
+ 935              		.syntax unified
+ 936              		.thumb
+ 937              		.thumb_func
+ 939              	HAL_FLASHEx_Erase_IT:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 17
+
+
+ 940              		@ args = 0, pretend = 0, frame = 0
+ 941              		@ frame_needed = 0, uses_anonymous_args = 0
+ 942 0000 08B5     		push	{r3, lr}
+ 943 0002 294B     		ldr	r3, .L147
+ 944 0004 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 945 0006 012B     		cmp	r3, #1
+ 946 0008 4CD0     		beq	.L144
+ 947 000a 274B     		ldr	r3, .L147
+ 948 000c 0122     		movs	r2, #1
+ 949 000e 1A70     		strb	r2, [r3]
+ 950 0010 0022     		movs	r2, #0
+ 951 0012 5A60     		str	r2, [r3, #4]
+ 952 0014 254B     		ldr	r3, .L147+4
+ 953 0016 1B68     		ldr	r3, [r3]
+ 954 0018 13F4007F 		tst	r3, #512
+ 955 001c 28D0     		beq	.L139
+ 956 001e 234B     		ldr	r3, .L147+4
+ 957 0020 1B68     		ldr	r3, [r3]
+ 958 0022 13F4806F 		tst	r3, #1024
+ 959 0026 1FD0     		beq	.L140
+ 960 0028 204A     		ldr	r2, .L147+4
+ 961 002a 1368     		ldr	r3, [r2]
+ 962 002c 23F48063 		bic	r3, r3, #1024
+ 963 0030 1360     		str	r3, [r2]
+ 964 0032 1D4B     		ldr	r3, .L147
+ 965 0034 0322     		movs	r2, #3
+ 966 0036 1A77     		strb	r2, [r3, #28]
+ 967              	.L141:
+ 968 0038 1C4A     		ldr	r2, .L147+4
+ 969 003a 5369     		ldr	r3, [r2, #20]
+ 970 003c 43F04073 		orr	r3, r3, #50331648
+ 971 0040 5361     		str	r3, [r2, #20]
+ 972 0042 4268     		ldr	r2, [r0, #4]
+ 973 0044 184B     		ldr	r3, .L147
+ 974 0046 1A61     		str	r2, [r3, #16]
+ 975 0048 0368     		ldr	r3, [r0]
+ 976 004a 012B     		cmp	r3, #1
+ 977 004c 22D0     		beq	.L146
+ 978 004e 164B     		ldr	r3, .L147
+ 979 0050 0122     		movs	r2, #1
+ 980 0052 1A72     		strb	r2, [r3, #8]
+ 981 0054 C268     		ldr	r2, [r0, #12]
+ 982 0056 9A61     		str	r2, [r3, #24]
+ 983 0058 8268     		ldr	r2, [r0, #8]
+ 984 005a 5A61     		str	r2, [r3, #20]
+ 985 005c 4168     		ldr	r1, [r0, #4]
+ 986 005e 8068     		ldr	r0, [r0, #8]
+ 987 0060 FFF7FEFF 		bl	FLASH_PageErase
+ 988 0064 0020     		movs	r0, #0
+ 989              	.L138:
+ 990 0066 08BD     		pop	{r3, pc}
+ 991              	.L140:
+ 992 0068 0F4B     		ldr	r3, .L147
+ 993 006a 0122     		movs	r2, #1
+ 994 006c 1A77     		strb	r2, [r3, #28]
+ 995 006e E3E7     		b	.L141
+ 996              	.L139:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 18
+
+
+ 997 0070 0E4B     		ldr	r3, .L147+4
+ 998 0072 1B68     		ldr	r3, [r3]
+ 999 0074 13F4806F 		tst	r3, #1024
+ 1000 0078 08D0     		beq	.L142
+ 1001 007a 0C4A     		ldr	r2, .L147+4
+ 1002 007c 1368     		ldr	r3, [r2]
+ 1003 007e 23F48063 		bic	r3, r3, #1024
+ 1004 0082 1360     		str	r3, [r2]
+ 1005 0084 084B     		ldr	r3, .L147
+ 1006 0086 0222     		movs	r2, #2
+ 1007 0088 1A77     		strb	r2, [r3, #28]
+ 1008 008a D5E7     		b	.L141
+ 1009              	.L142:
+ 1010 008c 064B     		ldr	r3, .L147
+ 1011 008e 0022     		movs	r2, #0
+ 1012 0090 1A77     		strb	r2, [r3, #28]
+ 1013 0092 D1E7     		b	.L141
+ 1014              	.L146:
+ 1015 0094 044B     		ldr	r3, .L147
+ 1016 0096 0222     		movs	r2, #2
+ 1017 0098 1A72     		strb	r2, [r3, #8]
+ 1018 009a 4068     		ldr	r0, [r0, #4]
+ 1019 009c FFF7FEFF 		bl	FLASH_MassErase
+ 1020 00a0 0020     		movs	r0, #0
+ 1021 00a2 E0E7     		b	.L138
+ 1022              	.L144:
+ 1023 00a4 0220     		movs	r0, #2
+ 1024 00a6 DEE7     		b	.L138
+ 1025              	.L148:
+ 1026              		.align	2
+ 1027              	.L147:
+ 1028 00a8 00000000 		.word	pFlash
+ 1029 00ac 00200240 		.word	1073881088
+ 1031              		.section	.text.FLASH_FlushCaches,"ax",%progbits
+ 1032              		.align	1
+ 1033              		.global	FLASH_FlushCaches
+ 1034              		.syntax unified
+ 1035              		.thumb
+ 1036              		.thumb_func
+ 1038              	FLASH_FlushCaches:
+ 1039              		@ args = 0, pretend = 0, frame = 0
+ 1040              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1041              		@ link register save eliminated.
+ 1042 0000 164B     		ldr	r3, .L154
+ 1043 0002 1A7F     		ldrb	r2, [r3, #28]	@ zero_extendqisi2
+ 1044 0004 D3B2     		uxtb	r3, r2
+ 1045 0006 012A     		cmp	r2, #1
+ 1046 0008 01D0     		beq	.L150
+ 1047 000a 032B     		cmp	r3, #3
+ 1048 000c 10D1     		bne	.L151
+ 1049              	.L150:
+ 1050 000e 144A     		ldr	r2, .L154+4
+ 1051 0010 1168     		ldr	r1, [r2]
+ 1052 0012 21F40071 		bic	r1, r1, #512
+ 1053 0016 1160     		str	r1, [r2]
+ 1054 0018 1168     		ldr	r1, [r2]
+ 1055 001a 41F40061 		orr	r1, r1, #2048
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 19
+
+
+ 1056 001e 1160     		str	r1, [r2]
+ 1057 0020 1168     		ldr	r1, [r2]
+ 1058 0022 21F40061 		bic	r1, r1, #2048
+ 1059 0026 1160     		str	r1, [r2]
+ 1060 0028 1168     		ldr	r1, [r2]
+ 1061 002a 41F40071 		orr	r1, r1, #512
+ 1062 002e 1160     		str	r1, [r2]
+ 1063              	.L151:
+ 1064 0030 023B     		subs	r3, r3, #2
+ 1065 0032 DBB2     		uxtb	r3, r3
+ 1066 0034 012B     		cmp	r3, #1
+ 1067 0036 03D9     		bls	.L153
+ 1068              	.L152:
+ 1069 0038 084B     		ldr	r3, .L154
+ 1070 003a 0022     		movs	r2, #0
+ 1071 003c 1A77     		strb	r2, [r3, #28]
+ 1072 003e 7047     		bx	lr
+ 1073              	.L153:
+ 1074 0040 074B     		ldr	r3, .L154+4
+ 1075 0042 1A68     		ldr	r2, [r3]
+ 1076 0044 42F48052 		orr	r2, r2, #4096
+ 1077 0048 1A60     		str	r2, [r3]
+ 1078 004a 1A68     		ldr	r2, [r3]
+ 1079 004c 22F48052 		bic	r2, r2, #4096
+ 1080 0050 1A60     		str	r2, [r3]
+ 1081 0052 1A68     		ldr	r2, [r3]
+ 1082 0054 42F48062 		orr	r2, r2, #1024
+ 1083 0058 1A60     		str	r2, [r3]
+ 1084 005a EDE7     		b	.L152
+ 1085              	.L155:
+ 1086              		.align	2
+ 1087              	.L154:
+ 1088 005c 00000000 		.word	pFlash
+ 1089 0060 00200240 		.word	1073881088
+ 1091              		.section	.text.HAL_FLASHEx_Erase,"ax",%progbits
+ 1092              		.align	1
+ 1093              		.global	HAL_FLASHEx_Erase
+ 1094              		.syntax unified
+ 1095              		.thumb
+ 1096              		.thumb_func
+ 1098              	HAL_FLASHEx_Erase:
+ 1099              		@ args = 0, pretend = 0, frame = 0
+ 1100              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1101 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
+ 1102 0002 3A4B     		ldr	r3, .L172
+ 1103 0004 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 1104 0006 012B     		cmp	r3, #1
+ 1105 0008 6CD0     		beq	.L168
+ 1106 000a 0446     		mov	r4, r0
+ 1107 000c 0F46     		mov	r7, r1
+ 1108 000e 374B     		ldr	r3, .L172
+ 1109 0010 0122     		movs	r2, #1
+ 1110 0012 1A70     		strb	r2, [r3]
+ 1111 0014 4CF25030 		movw	r0, #50000
+ 1112 0018 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 1113 001c 0646     		mov	r6, r0
+ 1114 001e 0028     		cmp	r0, #0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 20
+
+
+ 1115 0020 5BD1     		bne	.L158
+ 1116 0022 324B     		ldr	r3, .L172
+ 1117 0024 5860     		str	r0, [r3, #4]
+ 1118 0026 324B     		ldr	r3, .L172+4
+ 1119 0028 1B68     		ldr	r3, [r3]
+ 1120 002a 13F4007F 		tst	r3, #512
+ 1121 002e 2FD0     		beq	.L159
+ 1122 0030 2F4B     		ldr	r3, .L172+4
+ 1123 0032 1B68     		ldr	r3, [r3]
+ 1124 0034 13F4806F 		tst	r3, #1024
+ 1125 0038 26D0     		beq	.L160
+ 1126 003a 2D4A     		ldr	r2, .L172+4
+ 1127 003c 1368     		ldr	r3, [r2]
+ 1128 003e 23F48063 		bic	r3, r3, #1024
+ 1129 0042 1360     		str	r3, [r2]
+ 1130 0044 294B     		ldr	r3, .L172
+ 1131 0046 0322     		movs	r2, #3
+ 1132 0048 1A77     		strb	r2, [r3, #28]
+ 1133              	.L161:
+ 1134 004a 2368     		ldr	r3, [r4]
+ 1135 004c 012B     		cmp	r3, #1
+ 1136 004e 31D0     		beq	.L170
+ 1137 0050 4FF0FF33 		mov	r3, #-1
+ 1138 0054 3B60     		str	r3, [r7]
+ 1139 0056 A568     		ldr	r5, [r4, #8]
+ 1140              	.L165:
+ 1141 0058 A368     		ldr	r3, [r4, #8]
+ 1142 005a E268     		ldr	r2, [r4, #12]
+ 1143 005c 1344     		add	r3, r3, r2
+ 1144 005e AB42     		cmp	r3, r5
+ 1145 0060 39D9     		bls	.L164
+ 1146 0062 6168     		ldr	r1, [r4, #4]
+ 1147 0064 2846     		mov	r0, r5
+ 1148 0066 FFF7FEFF 		bl	FLASH_PageErase
+ 1149 006a 4CF25030 		movw	r0, #50000
+ 1150 006e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 1151 0072 1F4A     		ldr	r2, .L172+4
+ 1152 0074 5369     		ldr	r3, [r2, #20]
+ 1153 0076 23F4FF63 		bic	r3, r3, #2040
+ 1154 007a 23F00203 		bic	r3, r3, #2
+ 1155 007e 5361     		str	r3, [r2, #20]
+ 1156 0080 0646     		mov	r6, r0
+ 1157 0082 38BB     		cbnz	r0, .L171
+ 1158 0084 0135     		adds	r5, r5, #1
+ 1159 0086 E7E7     		b	.L165
+ 1160              	.L160:
+ 1161 0088 184B     		ldr	r3, .L172
+ 1162 008a 0122     		movs	r2, #1
+ 1163 008c 1A77     		strb	r2, [r3, #28]
+ 1164 008e DCE7     		b	.L161
+ 1165              	.L159:
+ 1166 0090 174B     		ldr	r3, .L172+4
+ 1167 0092 1B68     		ldr	r3, [r3]
+ 1168 0094 13F4806F 		tst	r3, #1024
+ 1169 0098 08D0     		beq	.L162
+ 1170 009a 154A     		ldr	r2, .L172+4
+ 1171 009c 1368     		ldr	r3, [r2]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 21
+
+
+ 1172 009e 23F48063 		bic	r3, r3, #1024
+ 1173 00a2 1360     		str	r3, [r2]
+ 1174 00a4 114B     		ldr	r3, .L172
+ 1175 00a6 0222     		movs	r2, #2
+ 1176 00a8 1A77     		strb	r2, [r3, #28]
+ 1177 00aa CEE7     		b	.L161
+ 1178              	.L162:
+ 1179 00ac 0F4B     		ldr	r3, .L172
+ 1180 00ae 0022     		movs	r2, #0
+ 1181 00b0 1A77     		strb	r2, [r3, #28]
+ 1182 00b2 CAE7     		b	.L161
+ 1183              	.L170:
+ 1184 00b4 6068     		ldr	r0, [r4, #4]
+ 1185 00b6 FFF7FEFF 		bl	FLASH_MassErase
+ 1186 00ba 4CF25030 		movw	r0, #50000
+ 1187 00be FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 1188 00c2 0646     		mov	r6, r0
+ 1189 00c4 0A4A     		ldr	r2, .L172+4
+ 1190 00c6 5369     		ldr	r3, [r2, #20]
+ 1191 00c8 23F40043 		bic	r3, r3, #32768
+ 1192 00cc 23F00403 		bic	r3, r3, #4
+ 1193 00d0 5361     		str	r3, [r2, #20]
+ 1194 00d2 00E0     		b	.L164
+ 1195              	.L171:
+ 1196 00d4 3D60     		str	r5, [r7]
+ 1197              	.L164:
+ 1198 00d6 FFF7FEFF 		bl	FLASH_FlushCaches
+ 1199              	.L158:
+ 1200 00da 044B     		ldr	r3, .L172
+ 1201 00dc 0022     		movs	r2, #0
+ 1202 00de 1A70     		strb	r2, [r3]
+ 1203              	.L157:
+ 1204 00e0 3046     		mov	r0, r6
+ 1205 00e2 F8BD     		pop	{r3, r4, r5, r6, r7, pc}
+ 1206              	.L168:
+ 1207 00e4 0223     		movs	r3, #2
+ 1208 00e6 1E46     		mov	r6, r3
+ 1209 00e8 FAE7     		b	.L157
+ 1210              	.L173:
+ 1211 00ea 00BF     		.align	2
+ 1212              	.L172:
+ 1213 00ec 00000000 		.word	pFlash
+ 1214 00f0 00200240 		.word	1073881088
+ 1216              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s 			page 22
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32l4xx_hal_flash_ex.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:18     .text.FLASH_MassErase:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:23     .text.FLASH_MassErase:00000000 FLASH_MassErase
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:60     .text.FLASH_MassErase:00000048 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:63     .text.FLASH_OB_GetWRP:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:68     .text.FLASH_OB_GetWRP:00000000 FLASH_OB_GetWRP
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:120    .text.FLASH_OB_GetWRP:00000058 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:123    .text.FLASH_OB_GetRDP:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:128    .text.FLASH_OB_GetRDP:00000000 FLASH_OB_GetRDP
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:149    .text.FLASH_OB_GetRDP:0000001c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:152    .text.FLASH_OB_GetUser:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:157    .text.FLASH_OB_GetUser:00000000 FLASH_OB_GetUser
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:168    .text.FLASH_OB_GetUser:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:171    .text.FLASH_OB_GetPCROP:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:176    .text.FLASH_OB_GetPCROP:00000000 FLASH_OB_GetPCROP
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:295    .text.FLASH_OB_GetPCROP:00000130 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:303    .text.FLASH_OB_WRPConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:308    .text.FLASH_OB_WRPConfig:00000000 FLASH_OB_WRPConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:370    .text.FLASH_OB_WRPConfig:00000084 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:373    .text.FLASH_OB_RDPConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:378    .text.FLASH_OB_RDPConfig:00000000 FLASH_OB_RDPConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:406    .text.FLASH_OB_RDPConfig:00000038 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:409    .text.FLASH_OB_UserConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:414    .text.FLASH_OB_UserConfig:00000000 FLASH_OB_UserConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:534    .text.FLASH_OB_UserConfig:00000130 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:537    .text.FLASH_OB_PCROPConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:542    .text.FLASH_OB_PCROPConfig:00000000 FLASH_OB_PCROPConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:674    .text.FLASH_OB_PCROPConfig:00000144 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:680    .text.HAL_FLASHEx_OBProgram:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:686    .text.HAL_FLASHEx_OBProgram:00000000 HAL_FLASHEx_OBProgram
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:771    .text.HAL_FLASHEx_OBProgram:0000009c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:774    .text.HAL_FLASHEx_OBGetConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:780    .text.HAL_FLASHEx_OBGetConfig:00000000 HAL_FLASHEx_OBGetConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:820    .text.HAL_FLASHEx_ConfigLVEPin:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:826    .text.HAL_FLASHEx_ConfigLVEPin:00000000 HAL_FLASHEx_ConfigLVEPin
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:876    .text.HAL_FLASHEx_ConfigLVEPin:00000060 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:880    .text.FLASH_PageErase:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:886    .text.FLASH_PageErase:00000000 FLASH_PageErase
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:930    .text.FLASH_PageErase:00000058 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:933    .text.HAL_FLASHEx_Erase_IT:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:939    .text.HAL_FLASHEx_Erase_IT:00000000 HAL_FLASHEx_Erase_IT
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:1028   .text.HAL_FLASHEx_Erase_IT:000000a8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:1032   .text.FLASH_FlushCaches:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:1038   .text.FLASH_FlushCaches:00000000 FLASH_FlushCaches
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:1088   .text.FLASH_FlushCaches:0000005c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:1092   .text.HAL_FLASHEx_Erase:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:1098   .text.HAL_FLASHEx_Erase:00000000 HAL_FLASHEx_Erase
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMmr86o.s:1213   .text.HAL_FLASHEx_Erase:000000ec $d
+
+UNDEFINED SYMBOLS
+FLASH_WaitForLastOperation
+pFlash
+HAL_PWREx_GetVoltageRange
