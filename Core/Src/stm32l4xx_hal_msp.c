@@ -187,11 +187,10 @@ void HAL_UART_MspInit(UART_HandleTypeDef* huart)
     __HAL_RCC_GPIOG_CLK_ENABLE();
     HAL_PWREx_EnableVddIO2();
     /**LPUART1 GPIO Configuration
-    PG5     ------> LPUART1_CTS
     PG7     ------> LPUART1_TX
     PG8     ------> LPUART1_RX
     */
-    GPIO_InitStruct.Pin = GPIO_PIN_5|GPIO_PIN_7|GPIO_PIN_8;
+    GPIO_InitStruct.Pin = GPIO_PIN_7|GPIO_PIN_8;
     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
     GPIO_InitStruct.Pull = GPIO_NOPULL;
     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
@@ -223,11 +222,10 @@ void HAL_UART_MspDeInit(UART_HandleTypeDef* huart)
     __HAL_RCC_LPUART1_CLK_DISABLE();
 
     /**LPUART1 GPIO Configuration
-    PG5     ------> LPUART1_CTS
     PG7     ------> LPUART1_TX
     PG8     ------> LPUART1_RX
     */
-    HAL_GPIO_DeInit(GPIOG, GPIO_PIN_5|GPIO_PIN_7|GPIO_PIN_8);
+    HAL_GPIO_DeInit(GPIOG, GPIO_PIN_7|GPIO_PIN_8);
 
     /* USER CODE BEGIN LPUART1_MspDeInit 1 */
 

@@ -19,10 +19,10 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "cmsis_os.h"
-#include "print.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "print.h"
 
 /* USER CODE END Includes */
 
@@ -166,19 +166,7 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    const char msg[] = "hello world\r\n";
-
-    const uint8_t p_data_uart[] = {
-	  			  'A', 'D', 'C', ' ', 'V', 'a', 'l', 'u', 'e', ':', ' ',
-	  			  '0', '0',
-	  			  '0', '0', '\r', '\n'
-	  	  };
-
-
-	  HAL_UART_Transmit(&hlpuart1, p_data_uart, 17, 10);
-
-    // HAL_UART_Transmit(&hlpuart1, (uint8_t *)msg, sizeof(msg) - 1, HAL_MAX_DELAY);
-    // osDelay(1000);
+    print(&hlpuart1, "hello world", NEW_LINE);
 
     HAL_GPIO_TogglePin(GPIOB, 128);
 
@@ -304,7 +292,7 @@ static void MX_LPUART1_UART_Init(void)
   hlpuart1.Init.StopBits = UART_STOPBITS_1;
   hlpuart1.Init.Parity = UART_PARITY_NONE;
   hlpuart1.Init.Mode = UART_MODE_TX_RX;
-  hlpuart1.Init.HwFlowCtl = UART_HWCONTROL_CTS;
+  hlpuart1.Init.HwFlowCtl = UART_HWCONTROL_NONE;
   hlpuart1.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
   hlpuart1.Init.ClockPrescaler = UART_PRESCALER_DIV1;
   hlpuart1.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
