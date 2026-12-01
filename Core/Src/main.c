@@ -19,7 +19,6 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "cmsis_os.h"
-
 #include "print.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -125,7 +124,7 @@ int main(void)
   /* USER CODE END 2 */
 
   /* Init scheduler */
-  osKernelInitialize();
+  // osKernelInitialize();
 
   /* USER CODE BEGIN RTOS_MUTEX */
   /* add mutexes, ... */
@@ -159,7 +158,7 @@ int main(void)
   /* USER CODE END RTOS_EVENTS */
 
   /* Start scheduler */
-  osKernelStart();
+  // osKernelStart();
 
   /* We should never get here as control is now taken by the scheduler */
 
@@ -167,11 +166,27 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    /* USER CODE END WHILE */
-	  print(&hlpuart1, "hello world", NEW_LINE);
-	  delay(1000);
+    const char msg[] = "hello world\r\n";
 
-    /* USER CODE BEGIN 3 */
+    const uint8_t p_data_uart[] = {
+	  			  'A', 'D', 'C', ' ', 'V', 'a', 'l', 'u', 'e', ':', ' ',
+	  			  '0', '0',
+	  			  '0', '0', '\r', '\n'
+	  	  };
+
+
+	  HAL_UART_Transmit(&hlpuart1, p_data_uart, 17, 10);
+
+    // HAL_UART_Transmit(&hlpuart1, (uint8_t *)msg, sizeof(msg) - 1, HAL_MAX_DELAY);
+    // osDelay(1000);
+
+    HAL_GPIO_TogglePin(GPIOB, 128);
+
+    #define BIG_NUMBER 1000000
+	  
+    for (volatile int i = 0; i < BIG_NUMBER; i++) {
+      i++;
+    }
   }
   /* USER CODE END 3 */
 }
@@ -439,6 +454,9 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOG_CLK_ENABLE();
   HAL_PWREx_EnableVddIO2();
 
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_7, GPIO_PIN_RESET);
+
   /*Configure GPIO pins : PE2 PE3 */
   GPIO_InitStruct.Pin = GPIO_PIN_2|GPIO_PIN_3;
   GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
@@ -627,6 +645,13 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Alternate = GPIO_AF6_SPI3;
   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
 
+  /*Configure GPIO pin : PB7 */
+  GPIO_InitStruct.Pin = GPIO_PIN_7;
+  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+
   /*Configure GPIO pin : PE0 */
   GPIO_InitStruct.Pin = GPIO_PIN_0;
   GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
@@ -654,10 +679,18 @@ static void MX_GPIO_Init(void)
 void start_task_1(void *argument)
 {
   /* USER CODE BEGIN 5 */
+  const char msg[] = "hello world\r\n";
+
   /* Infinite loop */
   for(;;)
   {
-    osDelay(1);
+    // print(&hlpuart1, "hello world", NEW_LINE);
+
+    // HAL_GPIO_TogglePin(GPIOB, 128);
+	  // osDelay(1000);
+
+    // HAL_UART_Transmit(&hlpuart1, (uint8_t *)msg, sizeof(msg) - 1, HAL_MAX_DELAY);
+    osDelay(1000);
   }
   /* USER CODE END 5 */
 }
@@ -672,10 +705,16 @@ void start_task_1(void *argument)
 void start_task_2(void *argument)
 {
   /* USER CODE BEGIN start_task_2 */
+  const char msg[] = "hello world\r\n";
+
   /* Infinite loop */
   for(;;)
   {
-    osDelay(1);
+    // print(&hlpuart1, "hello world", NEW_LINE);
+
+    // HAL_GPIO_TogglePin(GPIOB, 128);
+    HAL_UART_Transmit(&hlpuart1, (uint8_t *)msg, sizeof(msg) - 1, HAL_MAX_DELAY);
+    osDelay(1000);
   }
   /* USER CODE END start_task_2 */
 }

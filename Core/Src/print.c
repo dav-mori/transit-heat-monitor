@@ -1,6 +1,14 @@
 #include "print.h"
 
-void print(UART_HandleTypeDef *hlpuart1, const char* str, PRINT_ENDING ending) {
+static void uart_transmit(UART_HandleTypeDef *hlpuart1, const char* str) {
+    if (str == NULL) {
+        return;
+    }   
+
+    HAL_UART_Transmit(hlpuart1, (uint8_t*)str, (uint16_t) strlen(str), HAL_MAX_DELAY);
+}
+
+void print(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending) {
     if (str == NULL) {
         return;
     }
@@ -15,10 +23,3 @@ void print(UART_HandleTypeDef *hlpuart1, const char* str, PRINT_ENDING ending) {
     }
 }
 
-static void uart_transmit(UART_HandleTypeDef *hlpuart1, const char* str) {
-    if (str == NULL) {
-        return;
-    }
-
-    HAL_UART_Transmit(&hlpuart1, (uint8_t*)str, strlen(str), HAL_MAX_DELAY);
-}

@@ -1,0 +1,208 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"print.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "Core/Src/print.c"
+  20              		.section	.text.uart_transmit,"ax",%progbits
+  21              		.align	1
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	uart_transmit:
+  27              	.LVL0:
+  28              	.LFB296:
+   1:Core/Src/print.c **** #include "print.h"
+   2:Core/Src/print.c **** 
+   3:Core/Src/print.c **** static void uart_transmit(UART_HandleTypeDef *hlpuart1, const char* str) {
+  29              		.loc 1 3 74 view -0
+  30              		.cfi_startproc
+  31              		@ args = 0, pretend = 0, frame = 0
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+   4:Core/Src/print.c ****     if (str == NULL) {
+  33              		.loc 1 4 5 view .LVU1
+  34              		.loc 1 4 8 is_stmt 0 view .LVU2
+  35 0000 69B1     		cbz	r1, .L4
+   3:Core/Src/print.c ****     if (str == NULL) {
+  36              		.loc 1 3 74 view .LVU3
+  37 0002 38B5     		push	{r3, r4, r5, lr}
+  38              		.cfi_def_cfa_offset 16
+  39              		.cfi_offset 3, -16
+  40              		.cfi_offset 4, -12
+  41              		.cfi_offset 5, -8
+  42              		.cfi_offset 14, -4
+  43 0004 0546     		mov	r5, r0
+  44 0006 0C46     		mov	r4, r1
+   5:Core/Src/print.c ****         return;
+   6:Core/Src/print.c ****     }   
+   7:Core/Src/print.c **** 
+   8:Core/Src/print.c ****     HAL_UART_Transmit(hlpuart1, (uint8_t*)str, (uint16_t) strlen(str), HAL_MAX_DELAY);
+  45              		.loc 1 8 5 is_stmt 1 view .LVU4
+  46              		.loc 1 8 59 is_stmt 0 view .LVU5
+  47 0008 0846     		mov	r0, r1
+  48              	.LVL1:
+  49              		.loc 1 8 59 view .LVU6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s 			page 2
+
+
+  50 000a FFF7FEFF 		bl	strlen
+  51              	.LVL2:
+  52              		.loc 1 8 5 discriminator 1 view .LVU7
+  53 000e 4FF0FF33 		mov	r3, #-1
+  54 0012 82B2     		uxth	r2, r0
+  55 0014 2146     		mov	r1, r4
+  56 0016 2846     		mov	r0, r5
+  57 0018 FFF7FEFF 		bl	HAL_UART_Transmit
+  58              	.LVL3:
+   9:Core/Src/print.c **** }
+  59              		.loc 1 9 1 view .LVU8
+  60 001c 38BD     		pop	{r3, r4, r5, pc}
+  61              	.LVL4:
+  62              	.L4:
+  63              		.cfi_def_cfa_offset 0
+  64              		.cfi_restore 3
+  65              		.cfi_restore 4
+  66              		.cfi_restore 5
+  67              		.cfi_restore 14
+  68              		.loc 1 9 1 view .LVU9
+  69 001e 7047     		bx	lr
+  70              		.cfi_endproc
+  71              	.LFE296:
+  73              		.section	.rodata.print.str1.4,"aMS",%progbits,1
+  74              		.align	2
+  75              	.LC0:
+  76 0000 0D0A00   		.ascii	"\015\012\000"
+  77              		.section	.text.print,"ax",%progbits
+  78              		.align	1
+  79              		.global	print
+  80              		.syntax unified
+  81              		.thumb
+  82              		.thumb_func
+  84              	print:
+  85              	.LVL5:
+  86              	.LFB297:
+  10:Core/Src/print.c **** 
+  11:Core/Src/print.c **** void print(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending) {
+  87              		.loc 1 11 82 is_stmt 1 view -0
+  88              		.cfi_startproc
+  89              		@ args = 0, pretend = 0, frame = 0
+  90              		@ frame_needed = 0, uses_anonymous_args = 0
+  12:Core/Src/print.c ****     if (str == NULL) {
+  91              		.loc 1 12 5 view .LVU11
+  92              		.loc 1 12 8 is_stmt 0 view .LVU12
+  93 0000 79B1     		cbz	r1, .L11
+  11:Core/Src/print.c ****     if (str == NULL) {
+  94              		.loc 1 11 82 view .LVU13
+  95 0002 10B5     		push	{r4, lr}
+  96              		.cfi_def_cfa_offset 8
+  97              		.cfi_offset 4, -8
+  98              		.cfi_offset 14, -4
+  13:Core/Src/print.c ****         return;
+  14:Core/Src/print.c ****     }
+  15:Core/Src/print.c **** 
+  16:Core/Src/print.c ****     if (ending == NEW_LINE) {
+  99              		.loc 1 16 5 is_stmt 1 view .LVU14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s 			page 3
+
+
+ 100              		.loc 1 16 8 is_stmt 0 view .LVU15
+ 101 0004 12B1     		cbz	r2, .L14
+  17:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+  18:Core/Src/print.c ****         uart_transmit(hlpuart1, "\r\n");
+  19:Core/Src/print.c ****     }
+  20:Core/Src/print.c ****     
+  21:Core/Src/print.c ****     else if (ending == NO_NEW_LINE) {
+ 102              		.loc 1 21 10 is_stmt 1 view .LVU16
+ 103              		.loc 1 21 13 is_stmt 0 view .LVU17
+ 104 0006 012A     		cmp	r2, #1
+ 105 0008 08D0     		beq	.L15
+ 106              	.LVL6:
+ 107              	.L7:
+  22:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+  23:Core/Src/print.c ****     }
+  24:Core/Src/print.c **** }
+ 108              		.loc 1 24 1 view .LVU18
+ 109 000a 10BD     		pop	{r4, pc}
+ 110              	.LVL7:
+ 111              	.L14:
+  17:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 112              		.loc 1 17 9 is_stmt 1 view .LVU19
+ 113 000c 0446     		mov	r4, r0
+ 114 000e FFF7FEFF 		bl	uart_transmit
+ 115              	.LVL8:
+  18:Core/Src/print.c ****     }
+ 116              		.loc 1 18 9 view .LVU20
+ 117 0012 0449     		ldr	r1, .L16
+ 118 0014 2046     		mov	r0, r4
+ 119 0016 FFF7FEFF 		bl	uart_transmit
+ 120              	.LVL9:
+ 121 001a F6E7     		b	.L7
+ 122              	.LVL10:
+ 123              	.L15:
+  22:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 124              		.loc 1 22 9 view .LVU21
+ 125 001c FFF7FEFF 		bl	uart_transmit
+ 126              	.LVL11:
+  22:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 127              		.loc 1 22 9 is_stmt 0 view .LVU22
+ 128 0020 F3E7     		b	.L7
+ 129              	.LVL12:
+ 130              	.L11:
+ 131              		.cfi_def_cfa_offset 0
+ 132              		.cfi_restore 4
+ 133              		.cfi_restore 14
+  22:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 134              		.loc 1 22 9 view .LVU23
+ 135 0022 7047     		bx	lr
+ 136              	.L17:
+ 137              		.align	2
+ 138              	.L16:
+ 139 0024 00000000 		.word	.LC0
+ 140              		.cfi_endproc
+ 141              	.LFE297:
+ 143              		.text
+ 144              	.Letext0:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s 			page 4
+
+
+ 145              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 146              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 147              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
+ 148              		.file 5 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/includ
+ 149              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h"
+ 150              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
+ 151              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h"
+ 152              		.file 9 "Core/Inc/print.h"
+ 153              		.file 10 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/string.h"
+ 154              		.file 11 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s 			page 5
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 print.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s:21     .text.uart_transmit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s:26     .text.uart_transmit:00000000 uart_transmit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s:74     .rodata.print.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s:78     .text.print:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s:84     .text.print:00000000 print
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccsFXmlP.s:139    .text.print:00000024 $d
+
+UNDEFINED SYMBOLS
+strlen
+HAL_UART_Transmit

@@ -4,11 +4,14 @@
 #include "stm32l4xx_hal.h"
 #include "stdint.h"
 
-void print(UART_HandleTypeDef *hlpuart1, const char* str, PRINT_ENDING ending);
+#include <stdio.h>
+#include <string.h>
 
 typedef enum {
     NEW_LINE,
     NO_NEW_LINE,
-} PRINT_ENDING;
+} print_ending_e;
+
+void print(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending);
 
 #endif
