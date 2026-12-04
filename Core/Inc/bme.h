@@ -4,8 +4,11 @@
 #include "stm32l4xx_hal.h"
 #include "stdint.h"
 
-#define BME_CHIP    (0x76)
-#define BYTE        (8)
+#include <stdlib.h>
+
+#define BME_CHIP                    (0x76)
+#define BYTE                        (8)
+#define CHIP_ID_VERIFICATION_VALUE  (0x61)
 
 typedef enum {
     SELECT_MODE = 0x75,
@@ -67,18 +70,6 @@ typedef struct {
     uint8_t amb_temp;
 } settings_s;
 
-static const settings_s QUICK_START_FORCED = {
-    .mode = FORCED,
-    .humid_os = QUICK_START_FORCED_HUMID_OS,
-    .temp_pressure_os = QUICK_START_FORCED_TEMP_PRESSURE_OS,
-    .gas_wait = QUICK_START_FORCED_GAS_WAIT,
-    .gas_heat = QUICK_START_FORCED_GAS_HEAT,
-    .nb_conv = QUICK_START_FORCED_NB_CONV,
-    .run_gas = RUN_GAS,
-    .target_temp = 300,
-    .amb_temp = 25
-};
-
 static const reg_config_s QUICK_START_FORCED_HUMID_OS = {
     .reg = HUMID_OVERSAMPLING_CONTROL,
     .start_bit = 0,
@@ -117,13 +108,6 @@ static const reg_config_s QUICK_START_FORCED_NB_CONV = {
     .data = 0x0
 };
 
-static const reg_config_s QUICK_START_FORCED_NB_CONV = {
-    .reg = CTRL_GAS_1,
-    .start_bit = 0, 
-    .end_bit = 3,
-    .data = 0x0
-};
-
 static const reg_config_s RUN_GAS = {
     .reg = CTRL_GAS_1,
     .start_bit = 5, 
@@ -132,5 +116,17 @@ static const reg_config_s RUN_GAS = {
 };
 
 bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings);
+
+static const settings_s QUICK_START_FORCED = {
+    .mode = FORCED,
+    .humid_os = QUICK_START_FORCED_HUMID_OS,
+    .temp_pressure_os = QUICK_START_FORCED_TEMP_PRESSURE_OS,
+    .gas_wait = QUICK_START_FORCED_GAS_WAIT,
+    .gas_heat = QUICK_START_FORCED_GAS_HEAT,
+    .nb_conv = QUICK_START_FORCED_NB_CONV,
+    .run_gas = RUN_GAS,
+    .target_temp = 300,
+    .amb_temp = 25
+};
 
 #endif

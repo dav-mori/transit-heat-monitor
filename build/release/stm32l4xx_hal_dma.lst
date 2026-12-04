@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
   56 003e 0368     		ldr	r3, [r0]
   57 0040 D960     		str	r1, [r3, #12]
   58 0042 F9E7     		b	.L1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 2
 
 
   60              		.section	.text.DMA_CalcDMAMUXChannelBaseAndMask,"ax",%progbits
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  116              		.thumb
  117              		.thumb_func
  119              	DMA_CalcDMAMUXRequestGenBaseAndMask:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 3
 
 
  120              		@ args = 0, pretend = 0, frame = 0
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  176 0034 0A68     		ldr	r2, [r1]
  177 0036 A368     		ldr	r3, [r4, #8]
  178 0038 E068     		ldr	r0, [r4, #12]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 4
 
 
  179 003a 0343     		orrs	r3, r3, r0
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  233 00a8 DBE7     		b	.L19
  234              	.L28:
  235 00aa 2046     		mov	r0, r4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 5
 
 
  236 00ac FFF7FEFF 		bl	DMA_CalcDMAMUXRequestGenBaseAndMask
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  292 0034 03F01C02 		and	r2, r3, #28
  293 0038 216C     		ldr	r1, [r4, #64]
  294 003a 0123     		movs	r3, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 6
 
 
  295 003c 9340     		lsls	r3, r3, r2
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  349 00a8 CDCCCCCC 		.word	-858993459
  350 00ac 00000240 		.word	1073872896
  351 00b0 F8FBFDBF 		.word	-1073873928
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 7
 
 
  352 00b4 00040240 		.word	1073873920
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  410              		@ args = 0, pretend = 0, frame = 0
  411              		@ frame_needed = 0, uses_anonymous_args = 0
  412 0000 10B5     		push	{r4, lr}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 8
 
 
  413 0002 0446     		mov	r4, r0
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  467              	.L53:
  468 0082 2268     		ldr	r2, [r4]
  469 0084 1368     		ldr	r3, [r2]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 9
 
 
  470 0086 23F00403 		bic	r3, r3, #4
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  526 004e 5A6D     		ldr	r2, [r3, #84]
  527 0050 32B1     		cbz	r2, .L63
  528 0052 1168     		ldr	r1, [r2]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 10
 
 
  529 0054 21F48071 		bic	r1, r1, #256
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  585 0044 436D     		ldr	r3, [r0, #84]
  586 0046 33B1     		cbz	r3, .L68
  587 0048 1A68     		ldr	r2, [r3]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 11
 
 
  588 004a 22F48072 		bic	r2, r2, #256
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  644              	.L79:
  645 003e 226C     		ldr	r2, [r4, #64]
  646 0040 1368     		ldr	r3, [r2]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 12
 
 
  647 0042 3342     		tst	r3, r6
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  701 00be 1A68     		ldr	r2, [r3]
  702 00c0 42F48072 		orr	r2, r2, #256
  703 00c4 1A60     		str	r2, [r3]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 13
 
 
  704 00c6 A36D     		ldr	r3, [r4, #88]
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  760 0014 0422     		movs	r2, #4
  761 0016 9A40     		lsls	r2, r2, r3
  762 0018 0A42     		tst	r2, r1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 14
 
 
  763 001a 18D0     		beq	.L90
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  817 009c D6E7     		b	.L89
  818              	.L95:
  819 009e 436C     		ldr	r3, [r0, #68]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 15
 
 
  820 00a0 03F01C02 		and	r2, r3, #28
@@ -898,7 +898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  876 0014 5FFA8CF0 		uxtb	r0, ip
  877 0018 BCF1010F 		cmp	ip, #1
  878 001c 04D0     		beq	.L110
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 16
 
 
  879 001e 0120     		movs	r0, #1
@@ -958,7 +958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  935 001c 0022     		movs	r2, #0
  936 001e 83F82420 		strb	r2, [r3, #36]
  937 0022 7047     		bx	lr
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 17
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 17
 
 
  938              	.L122:
@@ -1018,53 +1018,53 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 1
  996              	HAL_DMA_GetError:
  997              		@ args = 0, pretend = 0, frame = 0
  998              		@ frame_needed = 0, uses_anonymous_args = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 18
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 18
 
 
  999              		@ link register save eliminated.
  1000 0000 C06B     		ldr	r0, [r0, #60]
  1001 0002 7047     		bx	lr
  1003              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s 			page 19
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s 			page 19
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_dma.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:18     .text.DMA_SetConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:23     .text.DMA_SetConfig:00000000 DMA_SetConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:61     .text.DMA_CalcDMAMUXChannelBaseAndMask:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:66     .text.DMA_CalcDMAMUXChannelBaseAndMask:00000000 DMA_CalcDMAMUXChannelBaseAndMask
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:108    .text.DMA_CalcDMAMUXChannelBaseAndMask:00000054 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:114    .text.DMA_CalcDMAMUXRequestGenBaseAndMask:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:119    .text.DMA_CalcDMAMUXRequestGenBaseAndMask:00000000 DMA_CalcDMAMUXRequestGenBaseAndMask
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:139    .text.DMA_CalcDMAMUXRequestGenBaseAndMask:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:143    .text.HAL_DMA_Init:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:149    .text.HAL_DMA_Init:00000000 HAL_DMA_Init
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:250    .text.HAL_DMA_Init:000000c4 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:258    .text.HAL_DMA_DeInit:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:264    .text.HAL_DMA_DeInit:00000000 HAL_DMA_DeInit
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:347    .text.HAL_DMA_DeInit:000000a0 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:355    .text.HAL_DMA_Start:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:361    .text.HAL_DMA_Start:00000000 HAL_DMA_Start
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:403    .text.HAL_DMA_Start_IT:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:409    .text.HAL_DMA_Start_IT:00000000 HAL_DMA_Start_IT
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:482    .text.HAL_DMA_Abort:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:488    .text.HAL_DMA_Abort:00000000 HAL_DMA_Abort
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:545    .text.HAL_DMA_Abort_IT:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:551    .text.HAL_DMA_Abort_IT:00000000 HAL_DMA_Abort_IT
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:608    .text.HAL_DMA_PollForTransfer:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:614    .text.HAL_DMA_PollForTransfer:00000000 HAL_DMA_PollForTransfer
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:744    .text.HAL_DMA_IRQHandler:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:750    .text.HAL_DMA_IRQHandler:00000000 HAL_DMA_IRQHandler
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:854    .text.HAL_DMA_IRQHandler:000000f0 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:859    .text.HAL_DMA_RegisterCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:865    .text.HAL_DMA_RegisterCallback:00000000 HAL_DMA_RegisterCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:913    .text.HAL_DMA_UnRegisterCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:919    .text.HAL_DMA_UnRegisterCallback:00000000 HAL_DMA_UnRegisterCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:976    .text.HAL_DMA_GetState:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:982    .text.HAL_DMA_GetState:00000000 HAL_DMA_GetState
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:990    .text.HAL_DMA_GetError:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYNABEL.s:996    .text.HAL_DMA_GetError:00000000 HAL_DMA_GetError
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:18     .text.DMA_SetConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:23     .text.DMA_SetConfig:00000000 DMA_SetConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:61     .text.DMA_CalcDMAMUXChannelBaseAndMask:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:66     .text.DMA_CalcDMAMUXChannelBaseAndMask:00000000 DMA_CalcDMAMUXChannelBaseAndMask
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:108    .text.DMA_CalcDMAMUXChannelBaseAndMask:00000054 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:114    .text.DMA_CalcDMAMUXRequestGenBaseAndMask:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:119    .text.DMA_CalcDMAMUXRequestGenBaseAndMask:00000000 DMA_CalcDMAMUXRequestGenBaseAndMask
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:139    .text.DMA_CalcDMAMUXRequestGenBaseAndMask:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:143    .text.HAL_DMA_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:149    .text.HAL_DMA_Init:00000000 HAL_DMA_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:250    .text.HAL_DMA_Init:000000c4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:258    .text.HAL_DMA_DeInit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:264    .text.HAL_DMA_DeInit:00000000 HAL_DMA_DeInit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:347    .text.HAL_DMA_DeInit:000000a0 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:355    .text.HAL_DMA_Start:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:361    .text.HAL_DMA_Start:00000000 HAL_DMA_Start
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:403    .text.HAL_DMA_Start_IT:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:409    .text.HAL_DMA_Start_IT:00000000 HAL_DMA_Start_IT
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:482    .text.HAL_DMA_Abort:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:488    .text.HAL_DMA_Abort:00000000 HAL_DMA_Abort
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:545    .text.HAL_DMA_Abort_IT:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:551    .text.HAL_DMA_Abort_IT:00000000 HAL_DMA_Abort_IT
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:608    .text.HAL_DMA_PollForTransfer:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:614    .text.HAL_DMA_PollForTransfer:00000000 HAL_DMA_PollForTransfer
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:744    .text.HAL_DMA_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:750    .text.HAL_DMA_IRQHandler:00000000 HAL_DMA_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:854    .text.HAL_DMA_IRQHandler:000000f0 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:859    .text.HAL_DMA_RegisterCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:865    .text.HAL_DMA_RegisterCallback:00000000 HAL_DMA_RegisterCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:913    .text.HAL_DMA_UnRegisterCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:919    .text.HAL_DMA_UnRegisterCallback:00000000 HAL_DMA_UnRegisterCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:976    .text.HAL_DMA_GetState:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:982    .text.HAL_DMA_GetState:00000000 HAL_DMA_GetState
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:990    .text.HAL_DMA_GetError:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvgEbAV.s:996    .text.HAL_DMA_GetError:00000000 HAL_DMA_GetError
 
 UNDEFINED SYMBOLS
 HAL_GetTick

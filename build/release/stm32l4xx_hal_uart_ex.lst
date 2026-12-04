@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
   58 0006 A0F86A30 		strh	r3, [r0, #106]	@ movhi
   59 000a A0F86830 		strh	r3, [r0, #104]	@ movhi
   60 000e 7047     		bx	lr
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 2
 
 
   61              	.L4:
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  117 002a FFF7FEFF 		bl	UART_SetConfig
  118 002e 0128     		cmp	r0, #1
  119 0030 1BD0     		beq	.L12
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 3
 
 
  120 0032 2268     		ldr	r2, [r4]
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  178              		@ frame_needed = 0, uses_anonymous_args = 0
  179              		@ link register save eliminated.
  180 0000 7047     		bx	lr
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 4
 
 
  182              		.section	.text.HAL_UARTEx_TxFifoEmptyCallback,"ax",%progbits
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  241 0002 84B0     		sub	sp, sp, #16
  242 0004 04AB     		add	r3, sp, #16
  243 0006 03E90600 		stmdb	r3, {r1, r2}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 5
 
 
  244 000a 90F88430 		ldrb	r3, [r0, #132]	@ zero_extendqisi2
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  299              		.align	1
  300              		.global	HAL_UARTEx_EnableStopMode
  301              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 6
 
 
  302              		.thumb
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  359              	@ 0 "" 2
  360              		.thumb
  361              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 7
 
 
  362 0014 23F00203 		bic	r3, r3, #2
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  419              		.global	HAL_UARTEx_DisableFifoMode
  420              		.syntax unified
  421              		.thumb
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 8
 
 
  422              		.thumb_func
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  479 0026 9368     		ldr	r3, [r2, #8]
  480 0028 23F06043 		bic	r3, r3, #-536870912
  481 002c 1943     		orrs	r1, r1, r3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 9
 
 
  482 002e 9160     		str	r1, [r2, #8]
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  539              		.align	1
  540              		.global	HAL_UARTEx_ReceiveToIdle
  541              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 10
 
 
  542              		.thumb
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  597 0076 A4F86020 		strh	r2, [r4, #96]	@ movhi
  598 007a 05E0     		b	.L70
  599              	.L71:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 11
 
 
  600 007c B3F1805F 		cmp	r3, #268435456
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  654 00e8 9BB2     		uxth	r3, r3
  655 00ea 013B     		subs	r3, r3, #1
  656 00ec 9BB2     		uxth	r3, r3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 12
 
 
  657 00ee A4F85E30 		strh	r3, [r4, #94]	@ movhi
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  711              	.L67:
  712 0164 02B0     		add	sp, sp, #8
  713              		@ sp needed
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 13
 
 
  714 0166 BDE8F087 		pop	{r4, r5, r6, r7, r8, r9, r10, pc}
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  770 0040 F6D1     		bne	.L101
  771 0042 0846     		mov	r0, r1
  772 0044 E5E7     		b	.L99
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 14
 
 
  773              	.L102:
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  829              	@ 0 "" 2
  830              		.thumb
  831              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 15
 
 
  832 0042 0029     		cmp	r1, #0
@@ -873,52 +873,52 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 1
  867 0000 01010103 		.ascii	"\001\001\001\003\007\001\000\000"
  867      07010000 
  868              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s 			page 16
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_uart_ex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:18     .text.UARTEx_Wakeup_AddressConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:23     .text.UARTEx_Wakeup_AddressConfig:00000000 UARTEx_Wakeup_AddressConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:47     .text.UARTEx_SetNbDataToProcess:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:52     .text.UARTEx_SetNbDataToProcess:00000000 UARTEx_SetNbDataToProcess
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:84     .text.UARTEx_SetNbDataToProcess:0000004c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:866    .rodata.numerator.1:00000000 numerator.1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:860    .rodata.denominator.0:00000000 denominator.0
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:88     .text.HAL_RS485Ex_Init:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:94     .text.HAL_RS485Ex_Init:00000000 HAL_RS485Ex_Init
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:157    .text.HAL_UARTEx_WakeupCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:163    .text.HAL_UARTEx_WakeupCallback:00000000 HAL_UARTEx_WakeupCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:170    .text.HAL_UARTEx_RxFifoFullCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:176    .text.HAL_UARTEx_RxFifoFullCallback:00000000 HAL_UARTEx_RxFifoFullCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:183    .text.HAL_UARTEx_TxFifoEmptyCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:189    .text.HAL_UARTEx_TxFifoEmptyCallback:00000000 HAL_UARTEx_TxFifoEmptyCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:196    .text.HAL_MultiProcessorEx_AddressLength_Set:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:202    .text.HAL_MultiProcessorEx_AddressLength_Set:00000000 HAL_MultiProcessorEx_AddressLength_Set
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:231    .text.HAL_UARTEx_StopModeWakeUpSourceConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:237    .text.HAL_UARTEx_StopModeWakeUpSourceConfig:00000000 HAL_UARTEx_StopModeWakeUpSourceConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:299    .text.HAL_UARTEx_EnableStopMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:305    .text.HAL_UARTEx_EnableStopMode:00000000 HAL_UARTEx_EnableStopMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:339    .text.HAL_UARTEx_DisableStopMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:345    .text.HAL_UARTEx_DisableStopMode:00000000 HAL_UARTEx_DisableStopMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:379    .text.HAL_UARTEx_EnableFifoMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:385    .text.HAL_UARTEx_EnableFifoMode:00000000 HAL_UARTEx_EnableFifoMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:418    .text.HAL_UARTEx_DisableFifoMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:424    .text.HAL_UARTEx_DisableFifoMode:00000000 HAL_UARTEx_DisableFifoMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:455    .text.HAL_UARTEx_SetTxFifoThreshold:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:461    .text.HAL_UARTEx_SetTxFifoThreshold:00000000 HAL_UARTEx_SetTxFifoThreshold
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:497    .text.HAL_UARTEx_SetRxFifoThreshold:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:503    .text.HAL_UARTEx_SetRxFifoThreshold:00000000 HAL_UARTEx_SetRxFifoThreshold
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:539    .text.HAL_UARTEx_ReceiveToIdle:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:545    .text.HAL_UARTEx_ReceiveToIdle:00000000 HAL_UARTEx_ReceiveToIdle
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:720    .text.HAL_UARTEx_ReceiveToIdle_IT:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:726    .text.HAL_UARTEx_ReceiveToIdle_IT:00000000 HAL_UARTEx_ReceiveToIdle_IT
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:781    .text.HAL_UARTEx_ReceiveToIdle_DMA:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:787    .text.HAL_UARTEx_ReceiveToIdle_DMA:00000000 HAL_UARTEx_ReceiveToIdle_DMA
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:843    .text.HAL_UARTEx_GetRxEventType:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:849    .text.HAL_UARTEx_GetRxEventType:00000000 HAL_UARTEx_GetRxEventType
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:857    .rodata.denominator.0:00000000 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKpWmPN.s:863    .rodata.numerator.1:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:18     .text.UARTEx_Wakeup_AddressConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:23     .text.UARTEx_Wakeup_AddressConfig:00000000 UARTEx_Wakeup_AddressConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:47     .text.UARTEx_SetNbDataToProcess:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:52     .text.UARTEx_SetNbDataToProcess:00000000 UARTEx_SetNbDataToProcess
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:84     .text.UARTEx_SetNbDataToProcess:0000004c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:866    .rodata.numerator.1:00000000 numerator.1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:860    .rodata.denominator.0:00000000 denominator.0
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:88     .text.HAL_RS485Ex_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:94     .text.HAL_RS485Ex_Init:00000000 HAL_RS485Ex_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:157    .text.HAL_UARTEx_WakeupCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:163    .text.HAL_UARTEx_WakeupCallback:00000000 HAL_UARTEx_WakeupCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:170    .text.HAL_UARTEx_RxFifoFullCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:176    .text.HAL_UARTEx_RxFifoFullCallback:00000000 HAL_UARTEx_RxFifoFullCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:183    .text.HAL_UARTEx_TxFifoEmptyCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:189    .text.HAL_UARTEx_TxFifoEmptyCallback:00000000 HAL_UARTEx_TxFifoEmptyCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:196    .text.HAL_MultiProcessorEx_AddressLength_Set:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:202    .text.HAL_MultiProcessorEx_AddressLength_Set:00000000 HAL_MultiProcessorEx_AddressLength_Set
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:231    .text.HAL_UARTEx_StopModeWakeUpSourceConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:237    .text.HAL_UARTEx_StopModeWakeUpSourceConfig:00000000 HAL_UARTEx_StopModeWakeUpSourceConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:299    .text.HAL_UARTEx_EnableStopMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:305    .text.HAL_UARTEx_EnableStopMode:00000000 HAL_UARTEx_EnableStopMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:339    .text.HAL_UARTEx_DisableStopMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:345    .text.HAL_UARTEx_DisableStopMode:00000000 HAL_UARTEx_DisableStopMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:379    .text.HAL_UARTEx_EnableFifoMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:385    .text.HAL_UARTEx_EnableFifoMode:00000000 HAL_UARTEx_EnableFifoMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:418    .text.HAL_UARTEx_DisableFifoMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:424    .text.HAL_UARTEx_DisableFifoMode:00000000 HAL_UARTEx_DisableFifoMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:455    .text.HAL_UARTEx_SetTxFifoThreshold:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:461    .text.HAL_UARTEx_SetTxFifoThreshold:00000000 HAL_UARTEx_SetTxFifoThreshold
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:497    .text.HAL_UARTEx_SetRxFifoThreshold:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:503    .text.HAL_UARTEx_SetRxFifoThreshold:00000000 HAL_UARTEx_SetRxFifoThreshold
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:539    .text.HAL_UARTEx_ReceiveToIdle:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:545    .text.HAL_UARTEx_ReceiveToIdle:00000000 HAL_UARTEx_ReceiveToIdle
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:720    .text.HAL_UARTEx_ReceiveToIdle_IT:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:726    .text.HAL_UARTEx_ReceiveToIdle_IT:00000000 HAL_UARTEx_ReceiveToIdle_IT
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:781    .text.HAL_UARTEx_ReceiveToIdle_DMA:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:787    .text.HAL_UARTEx_ReceiveToIdle_DMA:00000000 HAL_UARTEx_ReceiveToIdle_DMA
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:843    .text.HAL_UARTEx_GetRxEventType:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:849    .text.HAL_UARTEx_GetRxEventType:00000000 HAL_UARTEx_GetRxEventType
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:857    .rodata.denominator.0:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6o2AQk.s:863    .rodata.numerator.1:00000000 $d
 
 UNDEFINED SYMBOLS
 UART_SetConfig

@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 1
   56 0046 83F84120 		strb	r2, [r3, #65]
   57 004a 0020     		movs	r0, #0
   58 004c 83F84000 		strb	r0, [r3, #64]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s 			page 2
 
 
   59 0050 7047     		bx	lr
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 1
  116              		.global	HAL_I2CEx_EnableWakeUp
  117              		.syntax unified
  118              		.thumb
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s 			page 3
 
 
  119              		.thumb_func
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 1
  176 000e 012A     		cmp	r2, #1
  177 0010 1DD0     		beq	.L16
  178 0012 0122     		movs	r2, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s 			page 4
 
 
  179 0014 80F84020 		strb	r2, [r0, #64]
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 1
  235              	.L19:
  236 0024 00100240 		.word	1073876992
  237 0028 00000140 		.word	1073807360
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s 			page 5
 
 
  239              		.section	.text.HAL_I2CEx_DisableFastModePlus,"ax",%progbits
@@ -273,24 +273,24 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 1
  269 0024 00100240 		.word	1073876992
  270 0028 00000140 		.word	1073807360
  272              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s 			page 6
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_i2c_ex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:18     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:24     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 HAL_I2CEx_ConfigAnalogFilter
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:68     .text.HAL_I2CEx_ConfigDigitalFilter:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:74     .text.HAL_I2CEx_ConfigDigitalFilter:00000000 HAL_I2CEx_ConfigDigitalFilter
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:115    .text.HAL_I2CEx_EnableWakeUp:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:121    .text.HAL_I2CEx_EnableWakeUp:00000000 HAL_I2CEx_EnableWakeUp
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:161    .text.HAL_I2CEx_DisableWakeUp:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:167    .text.HAL_I2CEx_DisableWakeUp:00000000 HAL_I2CEx_DisableWakeUp
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:207    .text.HAL_I2CEx_EnableFastModePlus:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:213    .text.HAL_I2CEx_EnableFastModePlus:00000000 HAL_I2CEx_EnableFastModePlus
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:236    .text.HAL_I2CEx_EnableFastModePlus:00000024 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:240    .text.HAL_I2CEx_DisableFastModePlus:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:246    .text.HAL_I2CEx_DisableFastModePlus:00000000 HAL_I2CEx_DisableFastModePlus
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDoOpBb.s:269    .text.HAL_I2CEx_DisableFastModePlus:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:18     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:24     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 HAL_I2CEx_ConfigAnalogFilter
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:68     .text.HAL_I2CEx_ConfigDigitalFilter:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:74     .text.HAL_I2CEx_ConfigDigitalFilter:00000000 HAL_I2CEx_ConfigDigitalFilter
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:115    .text.HAL_I2CEx_EnableWakeUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:121    .text.HAL_I2CEx_EnableWakeUp:00000000 HAL_I2CEx_EnableWakeUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:161    .text.HAL_I2CEx_DisableWakeUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:167    .text.HAL_I2CEx_DisableWakeUp:00000000 HAL_I2CEx_DisableWakeUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:207    .text.HAL_I2CEx_EnableFastModePlus:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:213    .text.HAL_I2CEx_EnableFastModePlus:00000000 HAL_I2CEx_EnableFastModePlus
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:236    .text.HAL_I2CEx_EnableFastModePlus:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:240    .text.HAL_I2CEx_DisableFastModePlus:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:246    .text.HAL_I2CEx_DisableFastModePlus:00000000 HAL_I2CEx_DisableFastModePlus
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc8VtGxc.s:269    .text.HAL_I2CEx_DisableFastModePlus:00000024 $d
 
 NO UNDEFINED SYMBOLS

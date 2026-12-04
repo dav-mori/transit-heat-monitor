@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s 			page 1
   60              	vListInsertEnd:
   61              		@ args = 0, pretend = 0, frame = 0
   62              		@ frame_needed = 0, uses_anonymous_args = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s 			page 2
 
 
   63              		@ link register save eliminated.
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s 			page 1
  120              		.thumb
  121              		.thumb_func
  123              	uxListRemove:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s 			page 3
 
 
  124              		@ args = 0, pretend = 0, frame = 0
@@ -146,20 +146,20 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s 			page 1
  146 0022 5A60     		str	r2, [r3, #4]
  147 0024 F5E7     		b	.L11
  149              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s 			page 4
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 list.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:18     .text.vListInitialise:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:24     .text.vListInitialise:00000000 vListInitialise
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:39     .text.vListInitialiseItem:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:45     .text.vListInitialiseItem:00000000 vListInitialiseItem
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:54     .text.vListInsertEnd:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:60     .text.vListInsertEnd:00000000 vListInsertEnd
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:77     .text.vListInsert:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:83     .text.vListInsert:00000000 vListInsert
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:117    .text.uxListRemove:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMjbaY2.s:123    .text.uxListRemove:00000000 uxListRemove
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:18     .text.vListInitialise:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:24     .text.vListInitialise:00000000 vListInitialise
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:39     .text.vListInitialiseItem:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:45     .text.vListInitialiseItem:00000000 vListInitialiseItem
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:54     .text.vListInsertEnd:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:60     .text.vListInsertEnd:00000000 vListInsertEnd
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:77     .text.vListInsert:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:83     .text.vListInsert:00000000 vListInsert
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:117    .text.uxListRemove:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctEOYiH.s:123    .text.uxListRemove:00000000 uxListRemove
 
 NO UNDEFINED SYMBOLS

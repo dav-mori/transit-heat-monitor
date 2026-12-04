@@ -1,0 +1,326 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"bme.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "Core/Src/bme.c"
+  20              		.section	.text.i2c_read,"ax",%progbits
+  21              		.align	1
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	i2c_read:
+  27              	.LVL0:
+  28              	.LFB293:
+   1:Core/Src/bme.c **** #include "bme.h"
+   2:Core/Src/bme.c **** 
+   3:Core/Src/bme.c **** #define RES_HEAT_RANGE_OFFSET (4)
+   4:Core/Src/bme.c **** #define RES_HEAT_RANGE_BITMASK (3U << RES_HEAT_RANGE_OFFSET)
+   5:Core/Src/bme.c **** 
+   6:Core/Src/bme.c **** static void i2c_read(I2C_HandleTypeDef *hi2c1, bme_register_e bme_reg, uint8_t* data, uint16_t len)
+  29              		.loc 1 6 101 view -0
+  30              		.cfi_startproc
+  31              		@ args = 0, pretend = 0, frame = 0
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+  33              		.loc 1 6 101 is_stmt 0 view .LVU1
+  34 0000 00B5     		push	{lr}
+  35              		.cfi_def_cfa_offset 4
+  36              		.cfi_offset 14, -4
+  37 0002 85B0     		sub	sp, sp, #20
+  38              		.cfi_def_cfa_offset 24
+   7:Core/Src/bme.c ****     HAL_I2C_Mem_Read(hi2c1, (uint16_t)(BME_CHIP << 1U), (uint16_t)(bme_reg), I2C_MEMADD_SIZE_8BIT, 
+  39              		.loc 1 7 5 is_stmt 1 view .LVU2
+  40 0004 4FF0FF3C 		mov	ip, #-1
+  41 0008 CDF808C0 		str	ip, [sp, #8]
+  42 000c 0193     		str	r3, [sp, #4]
+  43 000e 0092     		str	r2, [sp]
+  44 0010 0123     		movs	r3, #1
+  45              	.LVL1:
+  46              		.loc 1 7 5 is_stmt 0 view .LVU3
+  47 0012 0A46     		mov	r2, r1
+  48              	.LVL2:
+  49              		.loc 1 7 5 view .LVU4
+  50 0014 EC21     		movs	r1, #236
+  51              	.LVL3:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s 			page 2
+
+
+  52              		.loc 1 7 5 view .LVU5
+  53 0016 FFF7FEFF 		bl	HAL_I2C_Mem_Read
+  54              	.LVL4:
+   8:Core/Src/bme.c **** }
+  55              		.loc 1 8 1 view .LVU6
+  56 001a 05B0     		add	sp, sp, #20
+  57              		.cfi_def_cfa_offset 4
+  58              		@ sp needed
+  59 001c 00BD     		pop	{pc}
+  60              		.cfi_endproc
+  61              	.LFE293:
+  63              		.section	.text.bme_init,"ax",%progbits
+  64              		.align	1
+  65              		.global	bme_init
+  66              		.syntax unified
+  67              		.thumb
+  68              		.thumb_func
+  70              	bme_init:
+  71              	.LVL5:
+  72              	.LFB302:
+   9:Core/Src/bme.c **** 
+  10:Core/Src/bme.c **** static void i2c_write(I2C_HandleTypeDef *hi2c1, bme_register_e bme_reg, uint8_t* data, uint16_t len
+  11:Core/Src/bme.c ****     HAL_I2C_Mem_Write(hi2c1, (uint16_t)(BME_CHIP << 1U), (uint16_t)(bme_reg), I2C_MEMADD_SIZE_8BIT,
+  12:Core/Src/bme.c **** }
+  13:Core/Src/bme.c **** 
+  14:Core/Src/bme.c **** static uint8_t get_par_g1(I2C_HandleTypeDef *hi2c1) {
+  15:Core/Src/bme.c ****     uint8_t* data = malloc(1);
+  16:Core/Src/bme.c ****     i2c_read(hi2c1, 0xED, data, 1);
+  17:Core/Src/bme.c ****     uint8_t par_g1 = *data;
+  18:Core/Src/bme.c ****     free(data);
+  19:Core/Src/bme.c ****     
+  20:Core/Src/bme.c ****     return par_g1;
+  21:Core/Src/bme.c **** }
+  22:Core/Src/bme.c **** 
+  23:Core/Src/bme.c **** static uint16_t get_par_g2(I2C_HandleTypeDef *hi2c1) {
+  24:Core/Src/bme.c ****     uint8_t* left_data = malloc(1);
+  25:Core/Src/bme.c ****     i2c_read(hi2c1, 0xEB, left_data, 1);
+  26:Core/Src/bme.c ****     uint8_t data_msb = *left_data;
+  27:Core/Src/bme.c ****     free(left_data);
+  28:Core/Src/bme.c **** 
+  29:Core/Src/bme.c ****     uint8_t* right_data = malloc(1);
+  30:Core/Src/bme.c ****     i2c_read(hi2c1, 0xEC, right_data, 1);
+  31:Core/Src/bme.c ****     uint8_t data_lsb = *right_data;
+  32:Core/Src/bme.c ****     free(right_data);
+  33:Core/Src/bme.c ****     
+  34:Core/Src/bme.c ****     uint16_t combined_data = (data_msb << BYTE) | data_lsb;
+  35:Core/Src/bme.c ****     return combined_data;
+  36:Core/Src/bme.c **** }
+  37:Core/Src/bme.c **** 
+  38:Core/Src/bme.c **** static int8_t get_par_g3(I2C_HandleTypeDef *hi2c1) {
+  39:Core/Src/bme.c ****     uint8_t* data = malloc(1);
+  40:Core/Src/bme.c ****     i2c_read(hi2c1, 0xEE, data, 1);
+  41:Core/Src/bme.c ****     uint8_t par_g3 = *data;
+  42:Core/Src/bme.c ****     free(data);
+  43:Core/Src/bme.c **** 
+  44:Core/Src/bme.c ****     return (int8_t)(par_g3);
+  45:Core/Src/bme.c **** }
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s 			page 3
+
+
+  46:Core/Src/bme.c **** 
+  47:Core/Src/bme.c **** static uint8_t get_res_heat_range(I2C_HandleTypeDef *hi2c1) {
+  48:Core/Src/bme.c ****     uint8_t* data = malloc(1);
+  49:Core/Src/bme.c ****     i2c_read(hi2c1, 0x02, data, 1);
+  50:Core/Src/bme.c ****     uint8_t res_heat_range = *data;
+  51:Core/Src/bme.c ****     free(data);
+  52:Core/Src/bme.c **** 
+  53:Core/Src/bme.c ****     res_heat_range = (uint8_t)((res_heat_range & RES_HEAT_RANGE_BITMASK) >> RES_HEAT_RANGE_OFFSET);
+  54:Core/Src/bme.c ****     return res_heat_range;
+  55:Core/Src/bme.c **** }
+  56:Core/Src/bme.c **** 
+  57:Core/Src/bme.c **** static int8_t get_res_heat_value(I2C_HandleTypeDef *hi2c1) {
+  58:Core/Src/bme.c ****     uint8_t* data = malloc(1);
+  59:Core/Src/bme.c ****     i2c_read(hi2c1, 0x00, data, 1);
+  60:Core/Src/bme.c ****     int8_t res_heat_value = *data;
+  61:Core/Src/bme.c ****     free(data);
+  62:Core/Src/bme.c **** 
+  63:Core/Src/bme.c ****     return (int8_t)(res_heat_value);
+  64:Core/Src/bme.c **** }
+  65:Core/Src/bme.c **** 
+  66:Core/Src/bme.c **** 
+  67:Core/Src/bme.c **** static void configure_reg(I2C_HandleTypeDef *hi2c1, uint8_t data, bme_register_e bme_reg, uint8_t b
+  68:Core/Src/bme.c ****     uint8_t* reg_segment = malloc(1);
+  69:Core/Src/bme.c ****     i2c_read(hi2c1, bme_reg, reg_segment, 1);
+  70:Core/Src/bme.c ****     uint8_t reg_edit = *reg_segment;
+  71:Core/Src/bme.c ****     free(reg_segment);
+  72:Core/Src/bme.c **** 
+  73:Core/Src/bme.c ****     // create the bitmask
+  74:Core/Src/bme.c ****     uint8_t reg_bitmask = 0;
+  75:Core/Src/bme.c **** 
+  76:Core/Src/bme.c ****     for (size_t shift = bit_end; shift >= bit_start; shift--) {
+  77:Core/Src/bme.c ****         reg_bitmask |= (1U << shift);
+  78:Core/Src/bme.c ****     }
+  79:Core/Src/bme.c **** 
+  80:Core/Src/bme.c ****     reg_edit &= ~(reg_bitmask);
+  81:Core/Src/bme.c ****     reg_edit |= (data << bit_start);
+  82:Core/Src/bme.c **** 
+  83:Core/Src/bme.c ****     i2c_write(hi2c1, bme_reg, &reg_edit, 1);
+  84:Core/Src/bme.c **** }
+  85:Core/Src/bme.c **** 
+  86:Core/Src/bme.c **** static uint8_t calculate_res_heat(I2C_HandleTypeDef *hi2c1, uint16_t target_temp, uint8_t amb_temp)
+  87:Core/Src/bme.c ****     int var1, var2, var3, var4, var5;
+  88:Core/Src/bme.c ****     uint8_t res_heat_x;
+  89:Core/Src/bme.c ****     uint32_t res_heat_x100;
+  90:Core/Src/bme.c **** 
+  91:Core/Src/bme.c ****     uint8_t par_g1 = get_par_g1(hi2c1);
+  92:Core/Src/bme.c ****     uint16_t par_g2 = get_par_g2(hi2c1);
+  93:Core/Src/bme.c ****     int8_t par_g3 = get_par_g3(hi2c1);
+  94:Core/Src/bme.c ****     uint8_t res_heat_range = get_res_heat_range(hi2c1);
+  95:Core/Src/bme.c ****     int8_t res_heat_val = get_res_heat_value(hi2c1);
+  96:Core/Src/bme.c **** 
+  97:Core/Src/bme.c ****     var1 = (((int32_t)amb_temp * par_g3) / 10) << 8;
+  98:Core/Src/bme.c ****     var2 = (par_g1 + 784) * (((((par_g2 + 154009) * target_temp * 5) / 100) + 3276800) / 10);
+  99:Core/Src/bme.c ****     var3 = var1 + (var2 >> 1);
+ 100:Core/Src/bme.c ****     var4 = (var3 / (res_heat_range + 4));
+ 101:Core/Src/bme.c ****     var5 = (131 * res_heat_val) + 65536;
+ 102:Core/Src/bme.c ****     res_heat_x100 = (int32_t)(((var4 / var5) - 250) * 34);
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s 			page 4
+
+
+ 103:Core/Src/bme.c ****     res_heat_x = (uint8_t)((res_heat_x100 + 50) / 100);
+ 104:Core/Src/bme.c **** 
+ 105:Core/Src/bme.c ****     return res_heat_x;
+ 106:Core/Src/bme.c **** }
+ 107:Core/Src/bme.c **** 
+ 108:Core/Src/bme.c **** bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings) {
+  73              		.loc 1 108 62 is_stmt 1 view -0
+  74              		.cfi_startproc
+  75              		@ args = 36, pretend = 16, frame = 0
+  76              		@ frame_needed = 0, uses_anonymous_args = 0
+  77              		.loc 1 108 62 is_stmt 0 view .LVU8
+  78 0000 84B0     		sub	sp, sp, #16
+  79              		.cfi_def_cfa_offset 16
+  80 0002 38B5     		push	{r3, r4, r5, lr}
+  81              		.cfi_def_cfa_offset 32
+  82              		.cfi_offset 3, -32
+  83              		.cfi_offset 4, -28
+  84              		.cfi_offset 5, -24
+  85              		.cfi_offset 14, -20
+  86 0004 0546     		mov	r5, r0
+  87 0006 05A8     		add	r0, sp, #20
+  88              	.LVL6:
+  89              		.loc 1 108 62 view .LVU9
+  90 0008 80E80E00 		stm	r0, {r1, r2, r3}
+ 109:Core/Src/bme.c ****     // read the chip ID register
+ 110:Core/Src/bme.c ****     uint8_t* data = malloc(1);
+  91              		.loc 1 110 5 is_stmt 1 view .LVU10
+  92              		.loc 1 110 21 is_stmt 0 view .LVU11
+  93 000c 0120     		movs	r0, #1
+  94 000e FFF7FEFF 		bl	malloc
+  95              	.LVL7:
+  96 0012 0446     		mov	r4, r0
+  97              	.LVL8:
+ 111:Core/Src/bme.c ****     i2c_read(hi2c1, CHIP_ID, data, I2C_MEMADD_SIZE_8BIT);
+  98              		.loc 1 111 5 is_stmt 1 view .LVU12
+  99 0014 0123     		movs	r3, #1
+ 100 0016 0246     		mov	r2, r0
+ 101 0018 D021     		movs	r1, #208
+ 102 001a 2846     		mov	r0, r5
+ 103              	.LVL9:
+ 104              		.loc 1 111 5 is_stmt 0 view .LVU13
+ 105 001c FFF7FEFF 		bl	i2c_read
+ 106              	.LVL10:
+ 112:Core/Src/bme.c ****     if (*data != CHIP_ID_VERIFICATION_VALUE) {
+ 107              		.loc 1 112 5 is_stmt 1 view .LVU14
+ 108              		.loc 1 112 9 is_stmt 0 view .LVU15
+ 109 0020 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
+ 110              		.loc 1 112 8 view .LVU16
+ 111 0022 612B     		cmp	r3, #97
+ 112 0024 04D1     		bne	.L5
+ 113:Core/Src/bme.c ****         return false;
+ 114:Core/Src/bme.c ****     }
+ 115:Core/Src/bme.c **** 
+ 116:Core/Src/bme.c ****     // // get settings data
+ 117:Core/Src/bme.c ****     // uint8_t amb_temp = settings.amb_temp;
+ 118:Core/Src/bme.c ****     // uint8_t target_temp = settings.target_temp;
+ 119:Core/Src/bme.c ****     // reg_config_s humid_os = settings.humid_os;
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s 			page 5
+
+
+ 120:Core/Src/bme.c ****     // reg_config_s temp_pressure_os = settings.temp_pressure_os;
+ 121:Core/Src/bme.c ****     // reg_config_s gas_wait = settings.gas_wait;
+ 122:Core/Src/bme.c ****     // reg_config_s gas_heat = settings.gas_heat;
+ 123:Core/Src/bme.c ****     // reg_config_s nb_conv = settings.nb_conv;
+ 124:Core/Src/bme.c ****     // reg_config_s run_gas = settings.run_gas;
+ 125:Core/Src/bme.c **** 
+ 126:Core/Src/bme.c ****     // // configure temperature, pressure, and humidity oversampling settings
+ 127:Core/Src/bme.c **** 
+ 128:Core/Src/bme.c ****     // /* HUMID RMW */
+ 129:Core/Src/bme.c ****     // configure_reg(hi2c1, humid_os.data, humid_os.reg, humid_os.start_bit, humid_os.end_bit);
+ 130:Core/Src/bme.c **** 
+ 131:Core/Src/bme.c ****     // /* TEMP PRESSURE RMW */
+ 132:Core/Src/bme.c ****     // configure_reg(hi2c1, temp_pressure_os.data, temp_pressure_os.reg, temp_pressure_os.start_bit
+ 133:Core/Src/bme.c **** 
+ 134:Core/Src/bme.c ****     // /* GAS WAIT 0 */ // Note that in the future, this could be expanded to parallel mode, which 
+ 135:Core/Src/bme.c ****     // configure_reg(hi2c1, gas_wait.data, gas_wait.reg, gas_wait.start_bit, gas_wait.end_bit);
+ 136:Core/Src/bme.c **** 
+ 137:Core/Src/bme.c ****     // /* RES HEAT 0 */ // Similar potential as GAS WAIT 0
+ 138:Core/Src/bme.c ****     // uint8_t res_heat = calculate_res_heat(hi2c1, target_temp, amb_temp);
+ 139:Core/Src/bme.c ****     // gas_heat.data = res_heat;
+ 140:Core/Src/bme.c **** 
+ 141:Core/Src/bme.c ****     // configure_reg(hi2c1, gas_heat.data, gas_heat.reg, gas_heat.start_bit, gas_heat.end_bit);
+ 142:Core/Src/bme.c **** 
+ 143:Core/Src/bme.c ****     // /* NB_CONV */
+ 144:Core/Src/bme.c ****     // configure_reg(hi2c1, nb_conv.data, nb_conv.reg, nb_conv.start_bit, nb_conv.end_bit);
+ 145:Core/Src/bme.c **** 
+ 146:Core/Src/bme.c ****     // /* RUN GAS */
+ 147:Core/Src/bme.c ****     // configure_reg(hi2c1, run_gas.data, run_gas.reg, run_gas.start_bit, run_gas.end_bit);
+ 148:Core/Src/bme.c **** 
+ 149:Core/Src/bme.c ****     return true;
+ 113              		.loc 1 149 12 view .LVU17
+ 114 0026 0120     		movs	r0, #1
+ 115              	.L4:
+ 150:Core/Src/bme.c **** }...
+ 116              		.loc 1 150 1 view .LVU18
+ 117 0028 BDE83840 		pop	{r3, r4, r5, lr}
+ 118              		.cfi_remember_state
+ 119              		.cfi_restore 14
+ 120              		.cfi_restore 5
+ 121              		.cfi_restore 4
+ 122              		.cfi_restore 3
+ 123              		.cfi_def_cfa_offset 16
+ 124              	.LVL11:
+ 125              		.loc 1 150 1 view .LVU19
+ 126 002c 04B0     		add	sp, sp, #16
+ 127              		.cfi_def_cfa_offset 0
+ 128 002e 7047     		bx	lr
+ 129              	.LVL12:
+ 130              	.L5:
+ 131              		.cfi_restore_state
+ 113:Core/Src/bme.c ****         return false;
+ 132              		.loc 1 113 16 view .LVU20
+ 133 0030 0020     		movs	r0, #0
+ 134 0032 F9E7     		b	.L4
+ 135              		.cfi_endproc
+ 136              	.LFE302:
+ 138              		.text
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s 			page 6
+
+
+ 139              	.Letext0:
+ 140              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 141              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 142              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
+ 143              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h"
+ 144              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
+ 145              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h"
+ 146              		.file 8 "Core/Inc/bme.h"
+ 147              		.file 9 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ 148              		.file 10 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s 			page 7
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 bme.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s:21     .text.i2c_read:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s:26     .text.i2c_read:00000000 i2c_read
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s:64     .text.bme_init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cctNJNCb.s:70     .text.bme_init:00000000 bme_init
+
+UNDEFINED SYMBOLS
+HAL_I2C_Mem_Read
+malloc

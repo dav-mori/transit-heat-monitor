@@ -23,6 +23,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "print.h"
+#include "bme.h"
 
 /* USER CODE END Includes */
 
@@ -124,7 +125,7 @@ int main(void)
   /* USER CODE END 2 */
 
   /* Init scheduler */
-  osKernelInitialize();
+  // osKernelInitialize();
 
   /* USER CODE BEGIN RTOS_MUTEX */
   /* add mutexes, ... */
@@ -158,7 +159,7 @@ int main(void)
   /* USER CODE END RTOS_EVENTS */
 
   /* Start scheduler */
-  osKernelStart();
+  // osKernelStart();
 
   /* We should never get here as control is now taken by the scheduler */
 
@@ -166,7 +167,14 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    
+    if (bme_init(&hi2c1, QUICK_START_FORCED)) {
+      HAL_GPIO_TogglePin(GPIOB, 128);
+      #define BIG_NUMBER 1000000
+      
+      for (volatile int i = 0; i < BIG_NUMBER; i++) {
+        i++;
+      }
+    }
   }
   /* USER CODE END 3 */
 }
