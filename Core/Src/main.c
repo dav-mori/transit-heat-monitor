@@ -167,14 +167,16 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    if (bme_init(&hi2c1, QUICK_START_FORCED)) {
-      HAL_GPIO_TogglePin(GPIOB, 128);
-      #define BIG_NUMBER 1000000
+    bme_init(&hi2c1, QUICK_START_FORCED);
+
+    // if (bme_init(&hi2c1, QUICK_START_FORCED)) {
+    //   HAL_GPIO_TogglePin(GPIOB, 128);
+    //   #define BIG_NUMBER 1000000
       
-      for (volatile int i = 0; i < BIG_NUMBER; i++) {
-        i++;
-      }
-    }
+    //   for (volatile int i = 0; i < BIG_NUMBER; i++) {
+    //     i++;
+    //   }
+    // }
   }
   /* USER CODE END 3 */
 }

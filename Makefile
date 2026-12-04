@@ -75,6 +75,7 @@ Core/Src/sysmem.c \
 Core/Src/syscalls.c \
 Core/Src/print.c \ 
 Core/Src/bme.c \
+Core/Src/common.c \
 
 # ASM sources
 ASM_SOURCES =  \

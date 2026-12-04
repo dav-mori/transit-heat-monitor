@@ -1,0 +1,86 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPSq5CE.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"common.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "Core/Src/common.c"
+  20              		.section	.text.make_mask_u8,"ax",%progbits
+  21              		.align	1
+  22              		.global	make_mask_u8
+  23              		.syntax unified
+  24              		.thumb
+  25              		.thumb_func
+  27              	make_mask_u8:
+  28              	.LVL0:
+  29              	.LFB0:
+   1:Core/Src/common.c **** #include "common.h"
+   2:Core/Src/common.c **** 
+   3:Core/Src/common.c **** /* Note that this function was AI generated. Initially, I tried to create my own mask function, but
+   4:Core/Src/common.c **** uint8_t make_mask_u8(unsigned bit_start, unsigned bit_end) {
+  30              		.loc 1 4 60 view -0
+  31              		.cfi_startproc
+  32              		@ args = 0, pretend = 0, frame = 0
+  33              		@ frame_needed = 0, uses_anonymous_args = 0
+  34              		@ link register save eliminated.
+   5:Core/Src/common.c ****     unsigned width = bit_end - bit_start + 1U;
+  35              		.loc 1 5 5 view .LVU1
+  36              		.loc 1 5 30 is_stmt 0 view .LVU2
+  37 0000 091A     		subs	r1, r1, r0
+  38              	.LVL1:
+  39              		.loc 1 5 14 view .LVU3
+  40 0002 0131     		adds	r1, r1, #1
+  41              	.LVL2:
+   6:Core/Src/common.c ****     uint8_t mask_in_lsb = (uint8_t)((1U << width) - 1U);
+  42              		.loc 1 6 5 is_stmt 1 view .LVU4
+  43              		.loc 1 6 41 is_stmt 0 view .LVU5
+  44 0004 0123     		movs	r3, #1
+  45 0006 8B40     		lsls	r3, r3, r1
+  46              		.loc 1 6 27 view .LVU6
+  47 0008 DBB2     		uxtb	r3, r3
+  48              		.loc 1 6 13 view .LVU7
+  49 000a 013B     		subs	r3, r3, #1
+  50 000c DBB2     		uxtb	r3, r3
+  51              	.LVL3:
+   7:Core/Src/common.c ****     return (uint8_t)(mask_in_lsb << bit_start);
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPSq5CE.s 			page 2
+
+
+  52              		.loc 1 7 5 is_stmt 1 view .LVU8
+  53              		.loc 1 7 34 is_stmt 0 view .LVU9
+  54 000e 03FA00F0 		lsl	r0, r3, r0
+  55              	.LVL4:
+   8:Core/Src/common.c **** }...
+  56              		.loc 1 8 1 view .LVU10
+  57 0012 C0B2     		uxtb	r0, r0
+  58 0014 7047     		bx	lr
+  59              		.cfi_endproc
+  60              	.LFE0:
+  62              		.text
+  63              	.Letext0:
+  64              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+  65              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPSq5CE.s 			page 3
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 common.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPSq5CE.s:21     .text.make_mask_u8:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPSq5CE.s:27     .text.make_mask_u8:00000000 make_mask_u8
+
+NO UNDEFINED SYMBOLS

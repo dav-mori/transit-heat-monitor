@@ -76,6 +76,7 @@ endif
 # C sources
 C_SOURCES =  \
 Core/Src/bme.c \
+Core/Src/common.c \
 Core/Src/freertos.c \
 Core/Src/main.c \
 Core/Src/print.c \

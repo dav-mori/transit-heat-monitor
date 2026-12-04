@@ -1,4 +1,5 @@
 #include "bme.h"
+#include "common.h"
 
 #define RES_HEAT_RANGE_OFFSET (4)
 #define RES_HEAT_RANGE_BITMASK (3U << RES_HEAT_RANGE_OFFSET)
@@ -71,12 +72,7 @@ static void configure_reg(I2C_HandleTypeDef *hi2c1, uint8_t data, bme_register_e
     free(reg_segment);
 
     // create the bitmask
-    uint8_t reg_bitmask = 0;
-
-    for (size_t shift = bit_end; shift >= bit_start; shift--) {
-        reg_bitmask |= (1U << shift);
-    }
-
+    uint8_t reg_bitmask = make_mask_u8(bit_start, bit_end);
     reg_edit &= ~(reg_bitmask);
     reg_edit |= (data << bit_start);
 
@@ -113,38 +109,38 @@ bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings) {
         return false;
     }
 
-    // // get settings data
-    // uint8_t amb_temp = settings.amb_temp;
-    // uint8_t target_temp = settings.target_temp;
-    // reg_config_s humid_os = settings.humid_os;
-    // reg_config_s temp_pressure_os = settings.temp_pressure_os;
-    // reg_config_s gas_wait = settings.gas_wait;
-    // reg_config_s gas_heat = settings.gas_heat;
-    // reg_config_s nb_conv = settings.nb_conv;
-    // reg_config_s run_gas = settings.run_gas;
+    // get settings data
+    uint8_t amb_temp = settings.amb_temp;
+    uint8_t target_temp = settings.target_temp;
+    reg_config_s humid_os = settings.humid_os;
+    reg_config_s temp_pressure_os = settings.temp_pressure_os;
+    reg_config_s gas_wait = settings.gas_wait;
+    reg_config_s gas_heat = settings.gas_heat;
+    reg_config_s nb_conv = settings.nb_conv;
+    reg_config_s run_gas = settings.run_gas;
 
-    // // configure temperature, pressure, and humidity oversampling settings
+    // configure temperature, pressure, and humidity oversampling settings
 
     // /* HUMID RMW */
-    // configure_reg(hi2c1, humid_os.data, humid_os.reg, humid_os.start_bit, humid_os.end_bit);
+    configure_reg(hi2c1, humid_os.data, humid_os.reg, humid_os.start_bit, humid_os.end_bit);
 
-    // /* TEMP PRESSURE RMW */
-    // configure_reg(hi2c1, temp_pressure_os.data, temp_pressure_os.reg, temp_pressure_os.start_bit, temp_pressure_os.end_bit);
+    /* TEMP PRESSURE RMW */
+    configure_reg(hi2c1, temp_pressure_os.data, temp_pressure_os.reg, temp_pressure_os.start_bit, temp_pressure_os.end_bit);
 
-    // /* GAS WAIT 0 */ // Note that in the future, this could be expanded to parallel mode, which means using more registers and changing this struct
-    // configure_reg(hi2c1, gas_wait.data, gas_wait.reg, gas_wait.start_bit, gas_wait.end_bit);
+    /* GAS WAIT 0 */ // Note that in the future, this could be expanded to parallel mode, which means using more registers and changing this struct
+    configure_reg(hi2c1, gas_wait.data, gas_wait.reg, gas_wait.start_bit, gas_wait.end_bit);
 
-    // /* RES HEAT 0 */ // Similar potential as GAS WAIT 0
-    // uint8_t res_heat = calculate_res_heat(hi2c1, target_temp, amb_temp);
-    // gas_heat.data = res_heat;
+    /* RES HEAT 0 */ // Similar potential as GAS WAIT 0
+    uint8_t res_heat = calculate_res_heat(hi2c1, target_temp, amb_temp);
+    gas_heat.data = res_heat;
 
-    // configure_reg(hi2c1, gas_heat.data, gas_heat.reg, gas_heat.start_bit, gas_heat.end_bit);
+    configure_reg(hi2c1, gas_heat.data, gas_heat.reg, gas_heat.start_bit, gas_heat.end_bit);
 
-    // /* NB_CONV */
-    // configure_reg(hi2c1, nb_conv.data, nb_conv.reg, nb_conv.start_bit, nb_conv.end_bit);
+    /* NB_CONV */
+    configure_reg(hi2c1, nb_conv.data, nb_conv.reg, nb_conv.start_bit, nb_conv.end_bit);
 
-    // /* RUN GAS */
-    // configure_reg(hi2c1, run_gas.data, run_gas.reg, run_gas.start_bit, run_gas.end_bit);
+    /* RUN GAS */
+    configure_reg(hi2c1, run_gas.data, run_gas.reg, run_gas.start_bit, run_gas.end_bit);
 
     return true;
 }
