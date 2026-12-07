@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 1
   46              		.loc 1 9 59 is_stmt 0 view .LVU5
   47 0008 0846     		mov	r0, r1
   48              	.LVL1:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 2
 
 
   49              		.loc 1 9 59 view .LVU6
@@ -85,327 +85,502 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 1
   69 001e 7047     		bx	lr
   70              		.cfi_endproc
   71              	.LFE296:
-  73              		.section	.rodata.print.str1.4,"aMS",%progbits,1
-  74              		.align	2
-  75              	.LC0:
-  76 0000 0D0A00   		.ascii	"\015\012\000"
-  77              		.section	.text.print,"ax",%progbits
-  78              		.align	1
-  79              		.global	print
-  80              		.syntax unified
-  81              		.thumb
-  82              		.thumb_func
-  84              	print:
-  85              	.LVL5:
-  86              	.LFB297:
+  73              		.section	.text.get_digit,"ax",%progbits
+  74              		.align	1
+  75              		.syntax unified
+  76              		.thumb
+  77              		.thumb_func
+  79              	get_digit:
+  80              	.LVL5:
+  81              	.LFB298:
   11:Core/Src/print.c **** 
   12:Core/Src/print.c **** void print(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending) {
-  87              		.loc 1 12 82 is_stmt 1 view -0
-  88              		.cfi_startproc
-  89              		@ args = 0, pretend = 0, frame = 0
-  90              		@ frame_needed = 0, uses_anonymous_args = 0
   13:Core/Src/print.c **** 
   14:Core/Src/print.c ****     if (str == NULL) {
-  91              		.loc 1 14 5 view .LVU11
-  92              		.loc 1 14 8 is_stmt 0 view .LVU12
-  93 0000 79B1     		cbz	r1, .L11
-  12:Core/Src/print.c **** 
-  94              		.loc 1 12 82 view .LVU13
-  95 0002 10B5     		push	{r4, lr}
-  96              		.cfi_def_cfa_offset 8
-  97              		.cfi_offset 4, -8
-  98              		.cfi_offset 14, -4
   15:Core/Src/print.c ****         return;
   16:Core/Src/print.c ****     }
   17:Core/Src/print.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 3
-
-
   18:Core/Src/print.c ****     if (ending == NEW_LINE) {
-  99              		.loc 1 18 5 is_stmt 1 view .LVU14
- 100              		.loc 1 18 8 is_stmt 0 view .LVU15
- 101 0004 12B1     		cbz	r2, .L14
   19:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
   20:Core/Src/print.c ****         uart_transmit(hlpuart1, "\r\n");
   21:Core/Src/print.c ****     }
   22:Core/Src/print.c ****     
   23:Core/Src/print.c ****     else if (ending == NO_NEW_LINE) {
- 102              		.loc 1 23 10 is_stmt 1 view .LVU16
- 103              		.loc 1 23 13 is_stmt 0 view .LVU17
- 104 0006 012A     		cmp	r2, #1
- 105 0008 08D0     		beq	.L15
- 106              	.LVL6:
- 107              	.L7:
   24:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
   25:Core/Src/print.c ****     }
   26:Core/Src/print.c **** }
- 108              		.loc 1 26 1 view .LVU18
- 109 000a 10BD     		pop	{r4, pc}
- 110              	.LVL7:
- 111              	.L14:
-  19:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
- 112              		.loc 1 19 9 is_stmt 1 view .LVU19
- 113 000c 0446     		mov	r4, r0
- 114 000e FFF7FEFF 		bl	uart_transmit
- 115              	.LVL8:
-  20:Core/Src/print.c ****     }
- 116              		.loc 1 20 9 view .LVU20
- 117 0012 0449     		ldr	r1, .L16
- 118 0014 2046     		mov	r0, r4
- 119 0016 FFF7FEFF 		bl	uart_transmit
- 120              	.LVL9:
- 121 001a F6E7     		b	.L7
- 122              	.LVL10:
- 123              	.L15:
-  24:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
- 124              		.loc 1 24 9 view .LVU21
- 125 001c FFF7FEFF 		bl	uart_transmit
- 126              	.LVL11:
-  24:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
- 127              		.loc 1 24 9 is_stmt 0 view .LVU22
- 128 0020 F3E7     		b	.L7
- 129              	.LVL12:
- 130              	.L11:
- 131              		.cfi_def_cfa_offset 0
- 132              		.cfi_restore 4
- 133              		.cfi_restore 14
-  24:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
- 134              		.loc 1 24 9 view .LVU23
- 135 0022 7047     		bx	lr
- 136              	.L17:
- 137              		.align	2
- 138              	.L16:
- 139 0024 00000000 		.word	.LC0
- 140              		.cfi_endproc
- 141              	.LFE297:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 4
-
-
- 143              		.section	.text.print_data,"ax",%progbits
- 144              		.align	1
- 145              		.global	print_data
- 146              		.syntax unified
- 147              		.thumb
- 148              		.thumb_func
- 150              	print_data:
- 151              	.LVL13:
- 152              	.LFB298:
   27:Core/Src/print.c **** 
-  28:Core/Src/print.c **** void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint8_t data)
- 153              		.loc 1 28 101 is_stmt 1 view -0
- 154              		.cfi_startproc
- 155              		@ args = 0, pretend = 0, frame = 0
- 156              		@ frame_needed = 0, uses_anonymous_args = 0
+  28:Core/Src/print.c **** /*
   29:Core/Src/print.c **** 
-  30:Core/Src/print.c **** #define ONE_BYTE_BASE_10_LEN 3
+  30:Core/Src/print.c **** get_digit gives the base 10 digit for some binary number. 
   31:Core/Src/print.c **** 
-  32:Core/Src/print.c ****     if (str == NULL) {
- 157              		.loc 1 32 5 view .LVU25
- 158              		.loc 1 32 8 is_stmt 0 view .LVU26
- 159 0000 0029     		cmp	r1, #0
- 160 0002 42D0     		beq	.L23
-  28:Core/Src/print.c **** 
- 161              		.loc 1 28 101 view .LVU27
- 162 0004 2DE9F041 		push	{r4, r5, r6, r7, r8, lr}
- 163              		.cfi_def_cfa_offset 24
- 164              		.cfi_offset 4, -24
- 165              		.cfi_offset 5, -20
- 166              		.cfi_offset 6, -16
- 167              		.cfi_offset 7, -12
- 168              		.cfi_offset 8, -8
- 169              		.cfi_offset 14, -4
- 170 0008 0746     		mov	r7, r0
- 171 000a 1646     		mov	r6, r2
- 172 000c 1C46     		mov	r4, r3
- 173 000e 8846     		mov	r8, r1
-  33:Core/Src/print.c ****         return;
-  34:Core/Src/print.c ****     }
-  35:Core/Src/print.c **** 
-  36:Core/Src/print.c ****     char* data_str = malloc(ONE_BYTE_BASE_10_LEN); 
- 174              		.loc 1 36 5 is_stmt 1 view .LVU28
- 175              		.loc 1 36 22 is_stmt 0 view .LVU29
- 176 0010 0320     		movs	r0, #3
- 177              	.LVL14:
- 178              		.loc 1 36 22 view .LVU30
- 179 0012 FFF7FEFF 		bl	malloc
- 180              	.LVL15:
- 181              		.loc 1 36 22 view .LVU31
- 182 0016 0546     		mov	r5, r0
- 183              	.LVL16:
-  37:Core/Src/print.c **** 
-  38:Core/Src/print.c ****     char first_digit = (data / 100) + '0';
- 184              		.loc 1 38 5 is_stmt 1 view .LVU32
- 185              		.loc 1 38 37 is_stmt 0 view .LVU33
- 186 0018 1C4A     		ldr	r2, .L28
- 187 001a A2FB0432 		umull	r3, r2, r2, r4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 5
+  32:Core/Src/print.c **** For example, if I want digit_index 0 from 0b10001000, which is 136 in decimal, I should get back 6.
+  33:Core/Src/print.c **** 
+  34:Core/Src/print.c **** */
+  35:Core/Src/print.c **** static char get_digit(uint32_t data, uint8_t digit_index) {
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 3
 
 
- 188 001e 5209     		lsrs	r2, r2, #5
- 189              		.loc 1 38 10 view .LVU34
- 190 0020 3032     		adds	r2, r2, #48
- 191              	.LVL17:
-  39:Core/Src/print.c ****     char second_digit = ((data / 10) % 10) + '0';
- 192              		.loc 1 39 5 is_stmt 1 view .LVU35
- 193              		.loc 1 39 44 is_stmt 0 view .LVU36
- 194 0022 1B49     		ldr	r1, .L28+4
- 195 0024 A1FB0403 		umull	r0, r3, r1, r4
- 196              	.LVL18:
- 197              		.loc 1 39 44 view .LVU37
- 198 0028 D808     		lsrs	r0, r3, #3
- 199 002a A1FB00C1 		umull	ip, r1, r1, r0
- 200 002e C908     		lsrs	r1, r1, #3
- 201 0030 01EB8101 		add	r1, r1, r1, lsl #2
- 202 0034 A0EB4103 		sub	r3, r0, r1, lsl #1
- 203 0038 DBB2     		uxtb	r3, r3
- 204              		.loc 1 39 10 view .LVU38
- 205 003a 3033     		adds	r3, r3, #48
- 206              	.LVL19:
-  40:Core/Src/print.c ****     char third_digit = (data % 10) + '0';
- 207              		.loc 1 40 5 is_stmt 1 view .LVU39
- 208              		.loc 1 40 36 is_stmt 0 view .LVU40
- 209 003c 00EB8000 		add	r0, r0, r0, lsl #2
- 210 0040 A4EB4004 		sub	r4, r4, r0, lsl #1
- 211              	.LVL20:
- 212              		.loc 1 40 36 view .LVU41
- 213 0044 E4B2     		uxtb	r4, r4
- 214              		.loc 1 40 10 view .LVU42
- 215 0046 3034     		adds	r4, r4, #48
- 216              	.LVL21:
+  82              		.loc 1 35 59 is_stmt 1 view -0
+  83              		.cfi_startproc
+  84              		@ args = 0, pretend = 0, frame = 0
+  85              		@ frame_needed = 0, uses_anonymous_args = 0
+  86              		.loc 1 35 59 is_stmt 0 view .LVU11
+  87 0000 10B5     		push	{r4, lr}
+  88              		.cfi_def_cfa_offset 8
+  89              		.cfi_offset 4, -8
+  90              		.cfi_offset 14, -4
+  91 0002 0446     		mov	r4, r0
+  36:Core/Src/print.c ****     // char first_digit = (data / 100) + '0'; --> (data / (10^2)) % 10 + '0'
+  37:Core/Src/print.c ****     // char second_digit = ((data / 10) % 10) + '0'; --> (data / (10^1)) % 10 + '0'
+  38:Core/Src/print.c ****     // char third_digit = (data % 10) + '0'; --> (data / (10^0)) % 10
+  39:Core/Src/print.c **** 
+  40:Core/Src/print.c ****     // I asked AI for help looking into how the pow() function works. My UART wasn't working. 
   41:Core/Src/print.c **** 
-  42:Core/Src/print.c ****     data_str[0] = first_digit;
- 217              		.loc 1 42 5 is_stmt 1 view .LVU43
- 218              		.loc 1 42 17 is_stmt 0 view .LVU44
- 219 0048 2A70     		strb	r2, [r5]
-  43:Core/Src/print.c ****     data_str[1] = second_digit;
- 220              		.loc 1 43 5 is_stmt 1 view .LVU45
- 221              		.loc 1 43 17 is_stmt 0 view .LVU46
- 222 004a 6B70     		strb	r3, [r5, #1]
-  44:Core/Src/print.c ****     data_str[2] = third_digit;
- 223              		.loc 1 44 5 is_stmt 1 view .LVU47
- 224              		.loc 1 44 17 is_stmt 0 view .LVU48
- 225 004c AC70     		strb	r4, [r5, #2]
+  42:Core/Src/print.c ****     return (char)(((data / (uint32_t)(pow(10.0, (double)digit_index) + 0.5)) % 10) + '0');
+  92              		.loc 1 42 5 is_stmt 1 view .LVU12
+  93              		.loc 1 42 39 is_stmt 0 view .LVU13
+  94 0004 0846     		mov	r0, r1
+  95              	.LVL6:
+  96              		.loc 1 42 39 view .LVU14
+  97 0006 FFF7FEFF 		bl	__aeabi_ui2d
+  98              	.LVL7:
+  99              		.loc 1 42 39 view .LVU15
+ 100 000a 41EC110B 		vmov	d1, r0, r1
+ 101 000e 9FED0E0B 		vldr.64	d0, .L9
+ 102 0012 FFF7FEFF 		bl	pow
+ 103              	.LVL8:
+ 104 0016 51EC100B 		vmov	r0, r1, d0
+ 105              		.loc 1 42 70 discriminator 1 view .LVU16
+ 106 001a 0022     		movs	r2, #0
+ 107 001c 0C4B     		ldr	r3, .L9+8
+ 108 001e FFF7FEFF 		bl	__aeabi_dadd
+ 109              	.LVL9:
+ 110              		.loc 1 42 28 discriminator 1 view .LVU17
+ 111 0022 FFF7FEFF 		bl	__aeabi_d2uiz
+ 112              	.LVL10:
+ 113              		.loc 1 42 26 discriminator 1 view .LVU18
+ 114 0026 B4FBF0F0 		udiv	r0, r4, r0
+ 115              		.loc 1 42 78 discriminator 1 view .LVU19
+ 116 002a 0A4B     		ldr	r3, .L9+12
+ 117 002c A3FB0023 		umull	r2, r3, r3, r0
+ 118 0030 DB08     		lsrs	r3, r3, #3
+ 119 0032 03EB8303 		add	r3, r3, r3, lsl #2
+ 120 0036 A0EB4303 		sub	r3, r0, r3, lsl #1
+ 121              		.loc 1 42 12 discriminator 1 view .LVU20
+ 122 003a 03F13000 		add	r0, r3, #48
+  43:Core/Src/print.c **** }
+ 123              		.loc 1 43 1 view .LVU21
+ 124 003e C0B2     		uxtb	r0, r0
+ 125 0040 10BD     		pop	{r4, pc}
+ 126              	.LVL11:
+ 127              	.L10:
+ 128              		.loc 1 43 1 view .LVU22
+ 129 0042 00BFAFF3 		.align	3
+ 129      0080
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 4
+
+
+ 130              	.L9:
+ 131 0048 00000000 		.word	0
+ 132 004c 00002440 		.word	1076101120
+ 133 0050 0000E03F 		.word	1071644672
+ 134 0054 CDCCCCCC 		.word	-858993459
+ 135              		.cfi_endproc
+ 136              	.LFE298:
+ 138              		.section	.rodata.print.str1.4,"aMS",%progbits,1
+ 139              		.align	2
+ 140              	.LC0:
+ 141 0000 0D0A00   		.ascii	"\015\012\000"
+ 142              		.section	.text.print,"ax",%progbits
+ 143              		.align	1
+ 144              		.global	print
+ 145              		.syntax unified
+ 146              		.thumb
+ 147              		.thumb_func
+ 149              	print:
+ 150              	.LVL12:
+ 151              	.LFB297:
+  12:Core/Src/print.c **** 
+ 152              		.loc 1 12 82 is_stmt 1 view -0
+ 153              		.cfi_startproc
+ 154              		@ args = 0, pretend = 0, frame = 0
+ 155              		@ frame_needed = 0, uses_anonymous_args = 0
+  14:Core/Src/print.c ****         return;
+ 156              		.loc 1 14 5 view .LVU24
+  14:Core/Src/print.c ****         return;
+ 157              		.loc 1 14 8 is_stmt 0 view .LVU25
+ 158 0000 79B1     		cbz	r1, .L15
+  12:Core/Src/print.c **** 
+ 159              		.loc 1 12 82 view .LVU26
+ 160 0002 10B5     		push	{r4, lr}
+ 161              		.cfi_def_cfa_offset 8
+ 162              		.cfi_offset 4, -8
+ 163              		.cfi_offset 14, -4
+  18:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 164              		.loc 1 18 5 is_stmt 1 view .LVU27
+  18:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 165              		.loc 1 18 8 is_stmt 0 view .LVU28
+ 166 0004 12B1     		cbz	r2, .L18
+  23:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 167              		.loc 1 23 10 is_stmt 1 view .LVU29
+  23:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
+ 168              		.loc 1 23 13 is_stmt 0 view .LVU30
+ 169 0006 012A     		cmp	r2, #1
+ 170 0008 08D0     		beq	.L19
+ 171              	.LVL13:
+ 172              	.L11:
+  26:Core/Src/print.c **** 
+ 173              		.loc 1 26 1 view .LVU31
+ 174 000a 10BD     		pop	{r4, pc}
+ 175              	.LVL14:
+ 176              	.L18:
+  19:Core/Src/print.c ****         uart_transmit(hlpuart1, "\r\n");
+ 177              		.loc 1 19 9 is_stmt 1 view .LVU32
+ 178 000c 0446     		mov	r4, r0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 5
+
+
+ 179 000e FFF7FEFF 		bl	uart_transmit
+ 180              	.LVL15:
+  20:Core/Src/print.c ****     }
+ 181              		.loc 1 20 9 view .LVU33
+ 182 0012 0449     		ldr	r1, .L20
+ 183 0014 2046     		mov	r0, r4
+ 184 0016 FFF7FEFF 		bl	uart_transmit
+ 185              	.LVL16:
+ 186 001a F6E7     		b	.L11
+ 187              	.LVL17:
+ 188              	.L19:
+  24:Core/Src/print.c ****     }
+ 189              		.loc 1 24 9 view .LVU34
+ 190 001c FFF7FEFF 		bl	uart_transmit
+ 191              	.LVL18:
+  24:Core/Src/print.c ****     }
+ 192              		.loc 1 24 9 is_stmt 0 view .LVU35
+ 193 0020 F3E7     		b	.L11
+ 194              	.LVL19:
+ 195              	.L15:
+ 196              		.cfi_def_cfa_offset 0
+ 197              		.cfi_restore 4
+ 198              		.cfi_restore 14
+  24:Core/Src/print.c ****     }
+ 199              		.loc 1 24 9 view .LVU36
+ 200 0022 7047     		bx	lr
+ 201              	.L21:
+ 202              		.align	2
+ 203              	.L20:
+ 204 0024 00000000 		.word	.LC0
+ 205              		.cfi_endproc
+ 206              	.LFE297:
+ 208              		.section	.text.print_data,"ax",%progbits
+ 209              		.align	1
+ 210              		.global	print_data
+ 211              		.syntax unified
+ 212              		.thumb
+ 213              		.thumb_func
+ 215              	print_data:
+ 216              	.LVL20:
+ 217              	.LFB299:
+  44:Core/Src/print.c **** 
+  45:Core/Src/print.c **** void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data
+ 218              		.loc 1 45 121 is_stmt 1 view -0
+ 219              		.cfi_startproc
+ 220              		@ args = 4, pretend = 0, frame = 16
+ 221              		@ frame_needed = 0, uses_anonymous_args = 0
+  46:Core/Src/print.c **** 
+  47:Core/Src/print.c **** #define ONE_BYTE_BASE_10_LEN        (3)
+  48:Core/Src/print.c **** #define TWO_BYTE_BASE_10_LEN        (5)
+  49:Core/Src/print.c **** #define THREE_BYTE_BASE_10_LEN      (8)
+  50:Core/Src/print.c **** #define FOUR_BYTE_BASE_10_LEN       (10)
+  51:Core/Src/print.c **** 
+  52:Core/Src/print.c ****     if (str == NULL) {
+ 222              		.loc 1 52 5 view .LVU38
+ 223              		.loc 1 52 8 is_stmt 0 view .LVU39
+ 224 0000 B9B1     		cbz	r1, .L36
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 6
+
+
   45:Core/Src/print.c **** 
-  46:Core/Src/print.c ****     if (ending == NEW_LINE) {
- 226              		.loc 1 46 5 is_stmt 1 view .LVU49
- 227              		.loc 1 46 8 is_stmt 0 view .LVU50
- 228 004e 36B1     		cbz	r6, .L26
-  47:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
-  48:Core/Src/print.c ****         uart_transmit(hlpuart1, (const char*) data_str);
-  49:Core/Src/print.c ****         uart_transmit(hlpuart1, "\r\n");
-  50:Core/Src/print.c ****     }
-  51:Core/Src/print.c ****     
-  52:Core/Src/print.c ****     else if (ending == NO_NEW_LINE) {
- 229              		.loc 1 52 10 is_stmt 1 view .LVU51
- 230              		.loc 1 52 13 is_stmt 0 view .LVU52
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 6
-
-
- 231 0050 012E     		cmp	r6, #1
- 232 0052 11D0     		beq	.L27
- 233              	.LVL22:
- 234              	.L21:
-  53:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
-  54:Core/Src/print.c ****         uart_transmit(hlpuart1, (const char*) data_str);
-  55:Core/Src/print.c ****     }
-  56:Core/Src/print.c **** 
-  57:Core/Src/print.c ****     free(data_str);
- 235              		.loc 1 57 5 is_stmt 1 view .LVU53
- 236 0054 2846     		mov	r0, r5
- 237 0056 FFF7FEFF 		bl	free
- 238              	.LVL23:
-  58:Core/Src/print.c **** }
- 239              		.loc 1 58 1 is_stmt 0 view .LVU54
- 240 005a BDE8F081 		pop	{r4, r5, r6, r7, r8, pc}
- 241              	.LVL24:
- 242              	.L26:
-  47:Core/Src/print.c ****         uart_transmit(hlpuart1, str);
- 243              		.loc 1 47 9 is_stmt 1 view .LVU55
- 244 005e 4146     		mov	r1, r8
- 245 0060 3846     		mov	r0, r7
- 246 0062 FFF7FEFF 		bl	uart_transmit
- 247              	.LVL25:
-  48:Core/Src/print.c ****         uart_transmit(hlpuart1, "\r\n");
- 248              		.loc 1 48 9 view .LVU56
- 249 0066 2946     		mov	r1, r5
- 250 0068 3846     		mov	r0, r7
- 251 006a FFF7FEFF 		bl	uart_transmit
- 252              	.LVL26:
-  49:Core/Src/print.c ****     }
- 253              		.loc 1 49 9 view .LVU57
- 254 006e 0949     		ldr	r1, .L28+8
- 255 0070 3846     		mov	r0, r7
- 256 0072 FFF7FEFF 		bl	uart_transmit
- 257              	.LVL27:
- 258 0076 EDE7     		b	.L21
- 259              	.LVL28:
- 260              	.L27:
-  53:Core/Src/print.c ****         uart_transmit(hlpuart1, (const char*) data_str);
- 261              		.loc 1 53 9 view .LVU58
- 262 0078 4146     		mov	r1, r8
- 263 007a 3846     		mov	r0, r7
- 264 007c FFF7FEFF 		bl	uart_transmit
- 265              	.LVL29:
+ 225              		.loc 1 45 121 view .LVU40
+ 226 0002 2DE9F043 		push	{r4, r5, r6, r7, r8, r9, lr}
+ 227              		.cfi_def_cfa_offset 28
+ 228              		.cfi_offset 4, -28
+ 229              		.cfi_offset 5, -24
+ 230              		.cfi_offset 6, -20
+ 231              		.cfi_offset 7, -16
+ 232              		.cfi_offset 8, -12
+ 233              		.cfi_offset 9, -8
+ 234              		.cfi_offset 14, -4
+ 235 0006 85B0     		sub	sp, sp, #20
+ 236              		.cfi_def_cfa_offset 48
+ 237 0008 0746     		mov	r7, r0
+ 238 000a 9146     		mov	r9, r2
+ 239 000c 1E46     		mov	r6, r3
+ 240 000e 8846     		mov	r8, r1
+ 241              	.LBB2:
+  53:Core/Src/print.c ****         return;
   54:Core/Src/print.c ****     }
- 266              		.loc 1 54 9 view .LVU59
- 267 0080 2946     		mov	r1, r5
- 268 0082 3846     		mov	r0, r7
- 269 0084 FFF7FEFF 		bl	uart_transmit
- 270              	.LVL30:
- 271 0088 E4E7     		b	.L21
- 272              	.LVL31:
- 273              	.L23:
- 274              		.cfi_def_cfa_offset 0
- 275              		.cfi_restore 4
- 276              		.cfi_restore 5
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 7
+  55:Core/Src/print.c **** 
+  56:Core/Src/print.c ****     // Code became very repetitive with digits, so asked AI and it suggested to use array, so going
+  57:Core/Src/print.c ****     char digits[10];
+  58:Core/Src/print.c **** 
+  59:Core/Src/print.c ****     for (int8_t i = 0; i < sizeof(digits); i++) {
+ 242              		.loc 1 59 17 view .LVU41
+ 243 0010 0025     		movs	r5, #0
+ 244              	.LVL21:
+ 245              	.L23:
+ 246              		.loc 1 59 26 is_stmt 1 discriminator 1 view .LVU42
+ 247 0012 ECB2     		uxtb	r4, r5
+ 248 0014 092C     		cmp	r4, #9
+ 249 0016 0DD8     		bhi	.L37
+  60:Core/Src/print.c ****         digits[i] = get_digit(data, i);
+ 250              		.loc 1 60 9 view .LVU43
+ 251              		.loc 1 60 21 is_stmt 0 view .LVU44
+ 252 0018 2146     		mov	r1, r4
+ 253 001a 3046     		mov	r0, r6
+ 254 001c FFF7FEFF 		bl	get_digit
+ 255              	.LVL22:
+ 256              		.loc 1 60 19 discriminator 1 view .LVU45
+ 257 0020 05F11003 		add	r3, r5, #16
+ 258 0024 0DEB0305 		add	r5, sp, r3
+ 259              	.LVL23:
+ 260              		.loc 1 60 19 discriminator 1 view .LVU46
+ 261 0028 05F80C0C 		strb	r0, [r5, #-12]
+  59:Core/Src/print.c ****         digits[i] = get_digit(data, i);
+ 262              		.loc 1 59 45 is_stmt 1 discriminator 3 view .LVU47
+ 263 002c 0134     		adds	r4, r4, #1
+ 264 002e 65B2     		sxtb	r5, r4
+ 265              	.LVL24:
+  59:Core/Src/print.c ****         digits[i] = get_digit(data, i);
+ 266              		.loc 1 59 45 is_stmt 0 discriminator 3 view .LVU48
+ 267 0030 EFE7     		b	.L23
+ 268              	.LVL25:
+ 269              	.L36:
+ 270              		.cfi_def_cfa_offset 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 7
 
 
- 277              		.cfi_restore 6
- 278              		.cfi_restore 7
- 279              		.cfi_restore 8
- 280              		.cfi_restore 14
-  54:Core/Src/print.c ****     }
- 281              		.loc 1 54 9 is_stmt 0 view .LVU60
- 282 008a 7047     		bx	lr
- 283              	.L29:
- 284              		.align	2
- 285              	.L28:
- 286 008c 1F85EB51 		.word	1374389535
- 287 0090 CDCCCCCC 		.word	-858993459
- 288 0094 00000000 		.word	.LC0
- 289              		.cfi_endproc
- 290              	.LFE298:
- 292              		.text
- 293              	.Letext0:
- 294              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
- 295              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
- 296              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
- 297              		.file 5 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/includ
- 298              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h"
- 299              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
- 300              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h"
- 301              		.file 9 "Core/Inc/print.h"
- 302              		.file 10 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
- 303              		.file 11 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/string.h"
- 304              		.file 12 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s 			page 8
+ 271              		.cfi_restore 4
+ 272              		.cfi_restore 5
+ 273              		.cfi_restore 6
+ 274              		.cfi_restore 7
+ 275              		.cfi_restore 8
+ 276              		.cfi_restore 9
+ 277              		.cfi_restore 14
+  59:Core/Src/print.c ****         digits[i] = get_digit(data, i);
+ 278              		.loc 1 59 45 discriminator 3 view .LVU49
+ 279              	.LBE2:
+ 280 0032 7047     		bx	lr
+ 281              	.LVL26:
+ 282              	.L37:
+ 283              		.cfi_def_cfa_offset 48
+ 284              		.cfi_offset 4, -28
+ 285              		.cfi_offset 5, -24
+ 286              		.cfi_offset 6, -20
+ 287              		.cfi_offset 7, -16
+ 288              		.cfi_offset 8, -12
+ 289              		.cfi_offset 9, -8
+ 290              		.cfi_offset 14, -4
+ 291              	.LBB3:
+  61:Core/Src/print.c ****     }
+  62:Core/Src/print.c **** 
+  63:Core/Src/print.c ****     for (int8_t i = 0; i < sizeof(digits); i++) {
+ 292              		.loc 1 63 17 view .LVU50
+ 293 0034 0023     		movs	r3, #0
+ 294              	.L26:
+ 295              	.LVL27:
+ 296              		.loc 1 63 26 is_stmt 1 discriminator 1 view .LVU51
+ 297 0036 DAB2     		uxtb	r2, r3
+ 298 0038 092A     		cmp	r2, #9
+ 299 003a 0ED8     		bhi	.L27
+  64:Core/Src/print.c ****         if (digits[i] == '0') {
+ 300              		.loc 1 64 9 view .LVU52
+ 301              		.loc 1 64 19 is_stmt 0 view .LVU53
+ 302 003c 03F11001 		add	r1, r3, #16
+ 303 0040 6944     		add	r1, sp, r1
+ 304 0042 11F80C1C 		ldrb	r1, [r1, #-12]	@ zero_extendqisi2
+ 305              		.loc 1 64 12 view .LVU54
+ 306 0046 3029     		cmp	r1, #48
+ 307 0048 07D1     		bne	.L27
+  65:Core/Src/print.c ****             digits[i] = ' ';
+ 308              		.loc 1 65 13 is_stmt 1 view .LVU55
+ 309              		.loc 1 65 23 is_stmt 0 view .LVU56
+ 310 004a 1033     		adds	r3, r3, #16
+ 311              	.LVL28:
+ 312              		.loc 1 65 23 view .LVU57
+ 313 004c 6B44     		add	r3, sp, r3
+ 314              	.LVL29:
+ 315              		.loc 1 65 23 view .LVU58
+ 316 004e 2021     		movs	r1, #32
+ 317 0050 03F80C1C 		strb	r1, [r3, #-12]
+  63:Core/Src/print.c ****         if (digits[i] == '0') {
+ 318              		.loc 1 63 45 is_stmt 1 discriminator 2 view .LVU59
+ 319 0054 0132     		adds	r2, r2, #1
+ 320              	.LVL30:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 8
+
+
+  63:Core/Src/print.c ****         if (digits[i] == '0') {
+ 321              		.loc 1 63 45 is_stmt 0 discriminator 2 view .LVU60
+ 322 0056 53B2     		sxtb	r3, r2
+ 323 0058 EDE7     		b	.L26
+ 324              	.LVL31:
+ 325              	.L27:
+  63:Core/Src/print.c ****         if (digits[i] == '0') {
+ 326              		.loc 1 63 45 discriminator 2 view .LVU61
+ 327              	.LBE3:
+  66:Core/Src/print.c ****         }
+  67:Core/Src/print.c ****         else {
+  68:Core/Src/print.c ****             break;
+  69:Core/Src/print.c ****         }
+  70:Core/Src/print.c ****     }
+  71:Core/Src/print.c **** 
+  72:Core/Src/print.c ****     char* data_str = malloc(ONE_BYTE_BASE_10_LEN); 
+ 328              		.loc 1 72 5 is_stmt 1 view .LVU62
+ 329              		.loc 1 72 22 is_stmt 0 view .LVU63
+ 330 005a 0320     		movs	r0, #3
+ 331 005c FFF7FEFF 		bl	malloc
+ 332              	.LVL32:
+ 333              		.loc 1 72 22 view .LVU64
+ 334 0060 0446     		mov	r4, r0
+ 335              	.LVL33:
+  73:Core/Src/print.c **** 
+  74:Core/Src/print.c ****     for (size_t i = 0; i < ONE_BYTE_BASE_10_LEN; i++) {
+ 336              		.loc 1 74 5 is_stmt 1 view .LVU65
+ 337              	.LBB4:
+ 338              		.loc 1 74 10 view .LVU66
+ 339              		.loc 1 74 17 is_stmt 0 view .LVU67
+ 340 0062 0023     		movs	r3, #0
+ 341              		.loc 1 74 5 view .LVU68
+ 342 0064 06E0     		b	.L29
+ 343              	.LVL34:
+ 344              	.L30:
+  75:Core/Src/print.c ****         data_str[i] = digits[i];
+ 345              		.loc 1 75 9 is_stmt 1 view .LVU69
+ 346              		.loc 1 75 29 is_stmt 0 view .LVU70
+ 347 0066 03F11002 		add	r2, r3, #16
+ 348 006a 6A44     		add	r2, sp, r2
+ 349 006c 12F80C2C 		ldrb	r2, [r2, #-12]	@ zero_extendqisi2
+ 350              		.loc 1 75 21 view .LVU71
+ 351 0070 E254     		strb	r2, [r4, r3]
+  74:Core/Src/print.c ****         data_str[i] = digits[i];
+ 352              		.loc 1 74 51 is_stmt 1 discriminator 3 view .LVU72
+ 353 0072 0133     		adds	r3, r3, #1
+ 354              	.LVL35:
+ 355              	.L29:
+  74:Core/Src/print.c ****         data_str[i] = digits[i];
+ 356              		.loc 1 74 26 discriminator 1 view .LVU73
+ 357 0074 022B     		cmp	r3, #2
+ 358 0076 F6D9     		bls	.L30
+ 359              	.LBE4:
+  76:Core/Src/print.c ****     }   
+  77:Core/Src/print.c **** 
+  78:Core/Src/print.c ****     data_str[ONE_BYTE_BASE_10_LEN] = '\0';
+ 360              		.loc 1 78 5 view .LVU74
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 9
+
+
+ 361              		.loc 1 78 36 is_stmt 0 view .LVU75
+ 362 0078 0023     		movs	r3, #0
+ 363              	.LVL36:
+ 364              		.loc 1 78 36 view .LVU76
+ 365 007a E370     		strb	r3, [r4, #3]
+  79:Core/Src/print.c **** 
+  80:Core/Src/print.c ****     // write to screen
+  81:Core/Src/print.c ****     uart_transmit(hlpuart1, str);
+ 366              		.loc 1 81 5 is_stmt 1 view .LVU77
+ 367 007c 4146     		mov	r1, r8
+ 368 007e 3846     		mov	r0, r7
+ 369              	.LVL37:
+ 370              		.loc 1 81 5 is_stmt 0 view .LVU78
+ 371 0080 FFF7FEFF 		bl	uart_transmit
+ 372              	.LVL38:
+  82:Core/Src/print.c ****     uart_transmit(hlpuart1, (const char*) data_str);
+ 373              		.loc 1 82 5 is_stmt 1 view .LVU79
+ 374 0084 2146     		mov	r1, r4
+ 375 0086 3846     		mov	r0, r7
+ 376 0088 FFF7FEFF 		bl	uart_transmit
+ 377              	.LVL39:
+  83:Core/Src/print.c **** 
+  84:Core/Src/print.c ****     if (ending == NEW_LINE) {
+ 378              		.loc 1 84 5 view .LVU80
+ 379              		.loc 1 84 8 is_stmt 0 view .LVU81
+ 380 008c 4B46     		mov	r3, r9
+ 381 008e 2BB1     		cbz	r3, .L38
+ 382              	.L31:
+  85:Core/Src/print.c ****         uart_transmit(hlpuart1, "\r\n");
+  86:Core/Src/print.c ****     }
+  87:Core/Src/print.c **** 
+  88:Core/Src/print.c ****     free(data_str);
+ 383              		.loc 1 88 5 is_stmt 1 view .LVU82
+ 384 0090 2046     		mov	r0, r4
+ 385 0092 FFF7FEFF 		bl	free
+ 386              	.LVL40:
+  89:Core/Src/print.c **** }
+ 387              		.loc 1 89 1 is_stmt 0 view .LVU83
+ 388 0096 05B0     		add	sp, sp, #20
+ 389              		.cfi_remember_state
+ 390              		.cfi_def_cfa_offset 28
+ 391              		@ sp needed
+ 392 0098 BDE8F083 		pop	{r4, r5, r6, r7, r8, r9, pc}
+ 393              	.LVL41:
+ 394              	.L38:
+ 395              		.cfi_restore_state
+  85:Core/Src/print.c ****         uart_transmit(hlpuart1, "\r\n");
+ 396              		.loc 1 85 9 is_stmt 1 view .LVU84
+ 397 009c 0249     		ldr	r1, .L39
+ 398 009e 3846     		mov	r0, r7
+ 399 00a0 FFF7FEFF 		bl	uart_transmit
+ 400              	.LVL42:
+ 401 00a4 F4E7     		b	.L31
+ 402              	.L40:
+ 403 00a6 00BF     		.align	2
+ 404              	.L39:
+ 405 00a8 00000000 		.word	.LC0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 10
+
+
+ 406              		.cfi_endproc
+ 407              	.LFE299:
+ 409              		.text
+ 410              	.Letext0:
+ 411              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 412              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 413              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
+ 414              		.file 5 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/includ
+ 415              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h"
+ 416              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
+ 417              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h"
+ 418              		.file 9 "Core/Inc/print.h"
+ 419              		.file 10 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
+ 420              		.file 11 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/string.h"
+ 421              		.file 12 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ 422              		.file 13 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/math.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s 			page 11
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 print.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:21     .text.uart_transmit:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:26     .text.uart_transmit:00000000 uart_transmit
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:74     .rodata.print.str1.4:00000000 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:78     .text.print:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:84     .text.print:00000000 print
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:139    .text.print:00000024 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:144    .text.print_data:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:150    .text.print_data:00000000 print_data
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc5Lv7m0.s:286    .text.print_data:0000008c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:21     .text.uart_transmit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:26     .text.uart_transmit:00000000 uart_transmit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:74     .text.get_digit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:79     .text.get_digit:00000000 get_digit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:131    .text.get_digit:00000048 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:139    .rodata.print.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:143    .text.print:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:149    .text.print:00000000 print
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:204    .text.print:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:209    .text.print_data:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:215    .text.print_data:00000000 print_data
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRDZC9q.s:405    .text.print_data:000000a8 $d
 
 UNDEFINED SYMBOLS
 strlen
 HAL_UART_Transmit
+__aeabi_ui2d
+pow
+__aeabi_dadd
+__aeabi_d2uiz
 malloc
 free

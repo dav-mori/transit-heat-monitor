@@ -13,6 +13,6 @@ typedef enum {
 } print_ending_e;
 
 void print(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending);
-void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint8_t data);
+void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data, uint8_t num_bytes);
 
 #endif

@@ -16,3 +16,11 @@ uint32_t make_mask_u32(unsigned bit_start, unsigned bit_end) {
 bool get_bit_flag(unsigned bit_index, uint8_t value) {
     return (bool) ((value >> bit_index) & 1U);
 }
+
+void toggle_and_wait(void) {
+    HAL_GPIO_TogglePin(GPIOB, 128);
+    #define BIG_NUMBER 1000000
+    for (volatile int i = 0; i < BIG_NUMBER; i++) {
+      i++;
+    }
+}
