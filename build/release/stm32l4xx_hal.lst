@@ -1,0 +1,909 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"stm32l4xx_hal.c"
+  16              		.text
+  17              		.section	.text.HAL_MspInit,"ax",%progbits
+  18              		.align	1
+  19              		.weak	HAL_MspInit
+  20              		.syntax unified
+  21              		.thumb
+  22              		.thumb_func
+  24              	HAL_MspInit:
+  25              		@ args = 0, pretend = 0, frame = 0
+  26              		@ frame_needed = 0, uses_anonymous_args = 0
+  27              		@ link register save eliminated.
+  28 0000 7047     		bx	lr
+  30              		.section	.text.HAL_MspDeInit,"ax",%progbits
+  31              		.align	1
+  32              		.weak	HAL_MspDeInit
+  33              		.syntax unified
+  34              		.thumb
+  35              		.thumb_func
+  37              	HAL_MspDeInit:
+  38              		@ args = 0, pretend = 0, frame = 0
+  39              		@ frame_needed = 0, uses_anonymous_args = 0
+  40              		@ link register save eliminated.
+  41 0000 7047     		bx	lr
+  43              		.section	.text.HAL_DeInit,"ax",%progbits
+  44              		.align	1
+  45              		.global	HAL_DeInit
+  46              		.syntax unified
+  47              		.thumb
+  48              		.thumb_func
+  50              	HAL_DeInit:
+  51              		@ args = 0, pretend = 0, frame = 0
+  52              		@ frame_needed = 0, uses_anonymous_args = 0
+  53 0000 10B5     		push	{r4, lr}
+  54 0002 0A4B     		ldr	r3, .L5
+  55 0004 4FF0FF32 		mov	r2, #-1
+  56 0008 9A63     		str	r2, [r3, #56]
+  57 000a DA63     		str	r2, [r3, #60]
+  58 000c 0024     		movs	r4, #0
+  59 000e 9C63     		str	r4, [r3, #56]
+  60 0010 DC63     		str	r4, [r3, #60]
+  61 0012 1A64     		str	r2, [r3, #64]
+  62 0014 1C64     		str	r4, [r3, #64]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 2
+
+
+  63 0016 9A62     		str	r2, [r3, #40]
+  64 0018 9C62     		str	r4, [r3, #40]
+  65 001a DA62     		str	r2, [r3, #44]
+  66 001c DC62     		str	r4, [r3, #44]
+  67 001e 1A63     		str	r2, [r3, #48]
+  68 0020 1C63     		str	r4, [r3, #48]
+  69 0022 FFF7FEFF 		bl	HAL_MspDeInit
+  70 0026 2046     		mov	r0, r4
+  71 0028 10BD     		pop	{r4, pc}
+  72              	.L6:
+  73 002a 00BF     		.align	2
+  74              	.L5:
+  75 002c 00100240 		.word	1073876992
+  77              		.section	.text.HAL_InitTick,"ax",%progbits
+  78              		.align	1
+  79              		.weak	HAL_InitTick
+  80              		.syntax unified
+  81              		.thumb
+  82              		.thumb_func
+  84              	HAL_InitTick:
+  85              		@ args = 0, pretend = 0, frame = 0
+  86              		@ frame_needed = 0, uses_anonymous_args = 0
+  87 0000 104B     		ldr	r3, .L18
+  88 0002 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+  89 0004 0BB9     		cbnz	r3, .L16
+  90 0006 0120     		movs	r0, #1
+  91 0008 7047     		bx	lr
+  92              	.L16:
+  93 000a 10B5     		push	{r4, lr}
+  94 000c 0446     		mov	r4, r0
+  95 000e 0E4A     		ldr	r2, .L18+4
+  96 0010 1068     		ldr	r0, [r2]
+  97 0012 4FF47A72 		mov	r2, #1000
+  98 0016 B2FBF3F3 		udiv	r3, r2, r3
+  99 001a B0FBF3F0 		udiv	r0, r0, r3
+ 100 001e FFF7FEFF 		bl	HAL_SYSTICK_Config
+ 101 0022 68B9     		cbnz	r0, .L10
+ 102 0024 0F2C     		cmp	r4, #15
+ 103 0026 01D9     		bls	.L17
+ 104 0028 0120     		movs	r0, #1
+ 105 002a 0AE0     		b	.L8
+ 106              	.L17:
+ 107 002c 0246     		mov	r2, r0
+ 108 002e 2146     		mov	r1, r4
+ 109 0030 4FF0FF30 		mov	r0, #-1
+ 110 0034 FFF7FEFF 		bl	HAL_NVIC_SetPriority
+ 111 0038 044B     		ldr	r3, .L18+8
+ 112 003a 1C60     		str	r4, [r3]
+ 113 003c 0020     		movs	r0, #0
+ 114 003e 00E0     		b	.L8
+ 115              	.L10:
+ 116 0040 0120     		movs	r0, #1
+ 117              	.L8:
+ 118 0042 10BD     		pop	{r4, pc}
+ 119              	.L19:
+ 120              		.align	2
+ 121              	.L18:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 3
+
+
+ 122 0044 00000000 		.word	uwTickFreq
+ 123 0048 00000000 		.word	SystemCoreClock
+ 124 004c 00000000 		.word	uwTickPrio
+ 126              		.section	.text.HAL_Init,"ax",%progbits
+ 127              		.align	1
+ 128              		.global	HAL_Init
+ 129              		.syntax unified
+ 130              		.thumb
+ 131              		.thumb_func
+ 133              	HAL_Init:
+ 134              		@ args = 0, pretend = 0, frame = 0
+ 135              		@ frame_needed = 0, uses_anonymous_args = 0
+ 136 0000 10B5     		push	{r4, lr}
+ 137 0002 0320     		movs	r0, #3
+ 138 0004 FFF7FEFF 		bl	HAL_NVIC_SetPriorityGrouping
+ 139 0008 0F20     		movs	r0, #15
+ 140 000a FFF7FEFF 		bl	HAL_InitTick
+ 141 000e 18B1     		cbz	r0, .L24
+ 142 0010 0123     		movs	r3, #1
+ 143 0012 1C46     		mov	r4, r3
+ 144              	.L21:
+ 145 0014 2046     		mov	r0, r4
+ 146 0016 10BD     		pop	{r4, pc}
+ 147              	.L24:
+ 148 0018 0446     		mov	r4, r0
+ 149 001a FFF7FEFF 		bl	HAL_MspInit
+ 150 001e F9E7     		b	.L21
+ 152              		.section	.text.HAL_IncTick,"ax",%progbits
+ 153              		.align	1
+ 154              		.weak	HAL_IncTick
+ 155              		.syntax unified
+ 156              		.thumb
+ 157              		.thumb_func
+ 159              	HAL_IncTick:
+ 160              		@ args = 0, pretend = 0, frame = 0
+ 161              		@ frame_needed = 0, uses_anonymous_args = 0
+ 162              		@ link register save eliminated.
+ 163 0000 034B     		ldr	r3, .L26
+ 164 0002 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 165 0004 034A     		ldr	r2, .L26+4
+ 166 0006 1168     		ldr	r1, [r2]
+ 167 0008 0B44     		add	r3, r3, r1
+ 168 000a 1360     		str	r3, [r2]
+ 169 000c 7047     		bx	lr
+ 170              	.L27:
+ 171 000e 00BF     		.align	2
+ 172              	.L26:
+ 173 0010 00000000 		.word	uwTickFreq
+ 174 0014 00000000 		.word	uwTick
+ 176              		.section	.text.HAL_GetTick,"ax",%progbits
+ 177              		.align	1
+ 178              		.weak	HAL_GetTick
+ 179              		.syntax unified
+ 180              		.thumb
+ 181              		.thumb_func
+ 183              	HAL_GetTick:
+ 184              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 4
+
+
+ 185              		@ frame_needed = 0, uses_anonymous_args = 0
+ 186              		@ link register save eliminated.
+ 187 0000 014B     		ldr	r3, .L29
+ 188 0002 1868     		ldr	r0, [r3]
+ 189 0004 7047     		bx	lr
+ 190              	.L30:
+ 191 0006 00BF     		.align	2
+ 192              	.L29:
+ 193 0008 00000000 		.word	uwTick
+ 195              		.section	.text.HAL_GetTickPrio,"ax",%progbits
+ 196              		.align	1
+ 197              		.global	HAL_GetTickPrio
+ 198              		.syntax unified
+ 199              		.thumb
+ 200              		.thumb_func
+ 202              	HAL_GetTickPrio:
+ 203              		@ args = 0, pretend = 0, frame = 0
+ 204              		@ frame_needed = 0, uses_anonymous_args = 0
+ 205              		@ link register save eliminated.
+ 206 0000 014B     		ldr	r3, .L32
+ 207 0002 1868     		ldr	r0, [r3]
+ 208 0004 7047     		bx	lr
+ 209              	.L33:
+ 210 0006 00BF     		.align	2
+ 211              	.L32:
+ 212 0008 00000000 		.word	uwTickPrio
+ 214              		.section	.text.HAL_SetTickFreq,"ax",%progbits
+ 215              		.align	1
+ 216              		.global	HAL_SetTickFreq
+ 217              		.syntax unified
+ 218              		.thumb
+ 219              		.thumb_func
+ 221              	HAL_SetTickFreq:
+ 222              		@ args = 0, pretend = 0, frame = 0
+ 223              		@ frame_needed = 0, uses_anonymous_args = 0
+ 224 0000 10B5     		push	{r4, lr}
+ 225 0002 084B     		ldr	r3, .L39
+ 226 0004 1C78     		ldrb	r4, [r3]	@ zero_extendqisi2
+ 227 0006 8442     		cmp	r4, r0
+ 228 0008 01D1     		bne	.L38
+ 229 000a 0020     		movs	r0, #0
+ 230              	.L35:
+ 231 000c 10BD     		pop	{r4, pc}
+ 232              	.L38:
+ 233 000e 1870     		strb	r0, [r3]
+ 234 0010 054B     		ldr	r3, .L39+4
+ 235 0012 1868     		ldr	r0, [r3]
+ 236 0014 FFF7FEFF 		bl	HAL_InitTick
+ 237 0018 0028     		cmp	r0, #0
+ 238 001a F7D0     		beq	.L35
+ 239 001c 014B     		ldr	r3, .L39
+ 240 001e 1C70     		strb	r4, [r3]
+ 241 0020 F4E7     		b	.L35
+ 242              	.L40:
+ 243 0022 00BF     		.align	2
+ 244              	.L39:
+ 245 0024 00000000 		.word	uwTickFreq
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 5
+
+
+ 246 0028 00000000 		.word	uwTickPrio
+ 248              		.section	.text.HAL_GetTickFreq,"ax",%progbits
+ 249              		.align	1
+ 250              		.global	HAL_GetTickFreq
+ 251              		.syntax unified
+ 252              		.thumb
+ 253              		.thumb_func
+ 255              	HAL_GetTickFreq:
+ 256              		@ args = 0, pretend = 0, frame = 0
+ 257              		@ frame_needed = 0, uses_anonymous_args = 0
+ 258              		@ link register save eliminated.
+ 259 0000 014B     		ldr	r3, .L42
+ 260 0002 1878     		ldrb	r0, [r3]	@ zero_extendqisi2
+ 261 0004 7047     		bx	lr
+ 262              	.L43:
+ 263 0006 00BF     		.align	2
+ 264              	.L42:
+ 265 0008 00000000 		.word	uwTickFreq
+ 267              		.section	.text.HAL_Delay,"ax",%progbits
+ 268              		.align	1
+ 269              		.weak	HAL_Delay
+ 270              		.syntax unified
+ 271              		.thumb
+ 272              		.thumb_func
+ 274              	HAL_Delay:
+ 275              		@ args = 0, pretend = 0, frame = 0
+ 276              		@ frame_needed = 0, uses_anonymous_args = 0
+ 277 0000 38B5     		push	{r3, r4, r5, lr}
+ 278 0002 0446     		mov	r4, r0
+ 279 0004 FFF7FEFF 		bl	HAL_GetTick
+ 280 0008 0546     		mov	r5, r0
+ 281 000a B4F1FF3F 		cmp	r4, #-1
+ 282 000e 02D0     		beq	.L46
+ 283 0010 044B     		ldr	r3, .L48
+ 284 0012 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 285 0014 1C44     		add	r4, r4, r3
+ 286              	.L46:
+ 287 0016 FFF7FEFF 		bl	HAL_GetTick
+ 288 001a 401B     		subs	r0, r0, r5
+ 289 001c A042     		cmp	r0, r4
+ 290 001e FAD3     		bcc	.L46
+ 291 0020 38BD     		pop	{r3, r4, r5, pc}
+ 292              	.L49:
+ 293 0022 00BF     		.align	2
+ 294              	.L48:
+ 295 0024 00000000 		.word	uwTickFreq
+ 297              		.section	.text.HAL_SuspendTick,"ax",%progbits
+ 298              		.align	1
+ 299              		.weak	HAL_SuspendTick
+ 300              		.syntax unified
+ 301              		.thumb
+ 302              		.thumb_func
+ 304              	HAL_SuspendTick:
+ 305              		@ args = 0, pretend = 0, frame = 0
+ 306              		@ frame_needed = 0, uses_anonymous_args = 0
+ 307              		@ link register save eliminated.
+ 308 0000 4FF0E022 		mov	r2, #-536813568
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 6
+
+
+ 309 0004 1369     		ldr	r3, [r2, #16]
+ 310 0006 23F00203 		bic	r3, r3, #2
+ 311 000a 1361     		str	r3, [r2, #16]
+ 312 000c 7047     		bx	lr
+ 314              		.section	.text.HAL_ResumeTick,"ax",%progbits
+ 315              		.align	1
+ 316              		.weak	HAL_ResumeTick
+ 317              		.syntax unified
+ 318              		.thumb
+ 319              		.thumb_func
+ 321              	HAL_ResumeTick:
+ 322              		@ args = 0, pretend = 0, frame = 0
+ 323              		@ frame_needed = 0, uses_anonymous_args = 0
+ 324              		@ link register save eliminated.
+ 325 0000 4FF0E022 		mov	r2, #-536813568
+ 326 0004 1369     		ldr	r3, [r2, #16]
+ 327 0006 43F00203 		orr	r3, r3, #2
+ 328 000a 1361     		str	r3, [r2, #16]
+ 329 000c 7047     		bx	lr
+ 331              		.section	.text.HAL_GetHalVersion,"ax",%progbits
+ 332              		.align	1
+ 333              		.global	HAL_GetHalVersion
+ 334              		.syntax unified
+ 335              		.thumb
+ 336              		.thumb_func
+ 338              	HAL_GetHalVersion:
+ 339              		@ args = 0, pretend = 0, frame = 0
+ 340              		@ frame_needed = 0, uses_anonymous_args = 0
+ 341              		@ link register save eliminated.
+ 342 0000 0048     		ldr	r0, .L53
+ 343 0002 7047     		bx	lr
+ 344              	.L54:
+ 345              		.align	2
+ 346              	.L53:
+ 347 0004 00060D01 		.word	17630720
+ 349              		.section	.text.HAL_GetREVID,"ax",%progbits
+ 350              		.align	1
+ 351              		.global	HAL_GetREVID
+ 352              		.syntax unified
+ 353              		.thumb
+ 354              		.thumb_func
+ 356              	HAL_GetREVID:
+ 357              		@ args = 0, pretend = 0, frame = 0
+ 358              		@ frame_needed = 0, uses_anonymous_args = 0
+ 359              		@ link register save eliminated.
+ 360 0000 014B     		ldr	r3, .L56
+ 361 0002 1868     		ldr	r0, [r3]
+ 362 0004 000C     		lsrs	r0, r0, #16
+ 363 0006 7047     		bx	lr
+ 364              	.L57:
+ 365              		.align	2
+ 366              	.L56:
+ 367 0008 002004E0 		.word	-536600576
+ 369              		.section	.text.HAL_GetDEVID,"ax",%progbits
+ 370              		.align	1
+ 371              		.global	HAL_GetDEVID
+ 372              		.syntax unified
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 7
+
+
+ 373              		.thumb
+ 374              		.thumb_func
+ 376              	HAL_GetDEVID:
+ 377              		@ args = 0, pretend = 0, frame = 0
+ 378              		@ frame_needed = 0, uses_anonymous_args = 0
+ 379              		@ link register save eliminated.
+ 380 0000 024B     		ldr	r3, .L59
+ 381 0002 1868     		ldr	r0, [r3]
+ 382 0004 C0F30B00 		ubfx	r0, r0, #0, #12
+ 383 0008 7047     		bx	lr
+ 384              	.L60:
+ 385 000a 00BF     		.align	2
+ 386              	.L59:
+ 387 000c 002004E0 		.word	-536600576
+ 389              		.section	.text.HAL_GetUIDw0,"ax",%progbits
+ 390              		.align	1
+ 391              		.global	HAL_GetUIDw0
+ 392              		.syntax unified
+ 393              		.thumb
+ 394              		.thumb_func
+ 396              	HAL_GetUIDw0:
+ 397              		@ args = 0, pretend = 0, frame = 0
+ 398              		@ frame_needed = 0, uses_anonymous_args = 0
+ 399              		@ link register save eliminated.
+ 400 0000 014B     		ldr	r3, .L62
+ 401 0002 D3F89005 		ldr	r0, [r3, #1424]
+ 402 0006 7047     		bx	lr
+ 403              	.L63:
+ 404              		.align	2
+ 405              	.L62:
+ 406 0008 0070FF1F 		.word	536834048
+ 408              		.section	.text.HAL_GetUIDw1,"ax",%progbits
+ 409              		.align	1
+ 410              		.global	HAL_GetUIDw1
+ 411              		.syntax unified
+ 412              		.thumb
+ 413              		.thumb_func
+ 415              	HAL_GetUIDw1:
+ 416              		@ args = 0, pretend = 0, frame = 0
+ 417              		@ frame_needed = 0, uses_anonymous_args = 0
+ 418              		@ link register save eliminated.
+ 419 0000 014B     		ldr	r3, .L65
+ 420 0002 D3F89405 		ldr	r0, [r3, #1428]
+ 421 0006 7047     		bx	lr
+ 422              	.L66:
+ 423              		.align	2
+ 424              	.L65:
+ 425 0008 0070FF1F 		.word	536834048
+ 427              		.section	.text.HAL_GetUIDw2,"ax",%progbits
+ 428              		.align	1
+ 429              		.global	HAL_GetUIDw2
+ 430              		.syntax unified
+ 431              		.thumb
+ 432              		.thumb_func
+ 434              	HAL_GetUIDw2:
+ 435              		@ args = 0, pretend = 0, frame = 0
+ 436              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 8
+
+
+ 437              		@ link register save eliminated.
+ 438 0000 014B     		ldr	r3, .L68
+ 439 0002 D3F89805 		ldr	r0, [r3, #1432]
+ 440 0006 7047     		bx	lr
+ 441              	.L69:
+ 442              		.align	2
+ 443              	.L68:
+ 444 0008 0070FF1F 		.word	536834048
+ 446              		.section	.text.HAL_DBGMCU_EnableDBGSleepMode,"ax",%progbits
+ 447              		.align	1
+ 448              		.global	HAL_DBGMCU_EnableDBGSleepMode
+ 449              		.syntax unified
+ 450              		.thumb
+ 451              		.thumb_func
+ 453              	HAL_DBGMCU_EnableDBGSleepMode:
+ 454              		@ args = 0, pretend = 0, frame = 0
+ 455              		@ frame_needed = 0, uses_anonymous_args = 0
+ 456              		@ link register save eliminated.
+ 457 0000 024A     		ldr	r2, .L71
+ 458 0002 5368     		ldr	r3, [r2, #4]
+ 459 0004 43F00103 		orr	r3, r3, #1
+ 460 0008 5360     		str	r3, [r2, #4]
+ 461 000a 7047     		bx	lr
+ 462              	.L72:
+ 463              		.align	2
+ 464              	.L71:
+ 465 000c 002004E0 		.word	-536600576
+ 467              		.section	.text.HAL_DBGMCU_DisableDBGSleepMode,"ax",%progbits
+ 468              		.align	1
+ 469              		.global	HAL_DBGMCU_DisableDBGSleepMode
+ 470              		.syntax unified
+ 471              		.thumb
+ 472              		.thumb_func
+ 474              	HAL_DBGMCU_DisableDBGSleepMode:
+ 475              		@ args = 0, pretend = 0, frame = 0
+ 476              		@ frame_needed = 0, uses_anonymous_args = 0
+ 477              		@ link register save eliminated.
+ 478 0000 024A     		ldr	r2, .L74
+ 479 0002 5368     		ldr	r3, [r2, #4]
+ 480 0004 23F00103 		bic	r3, r3, #1
+ 481 0008 5360     		str	r3, [r2, #4]
+ 482 000a 7047     		bx	lr
+ 483              	.L75:
+ 484              		.align	2
+ 485              	.L74:
+ 486 000c 002004E0 		.word	-536600576
+ 488              		.section	.text.HAL_DBGMCU_EnableDBGStopMode,"ax",%progbits
+ 489              		.align	1
+ 490              		.global	HAL_DBGMCU_EnableDBGStopMode
+ 491              		.syntax unified
+ 492              		.thumb
+ 493              		.thumb_func
+ 495              	HAL_DBGMCU_EnableDBGStopMode:
+ 496              		@ args = 0, pretend = 0, frame = 0
+ 497              		@ frame_needed = 0, uses_anonymous_args = 0
+ 498              		@ link register save eliminated.
+ 499 0000 024A     		ldr	r2, .L77
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 9
+
+
+ 500 0002 5368     		ldr	r3, [r2, #4]
+ 501 0004 43F00203 		orr	r3, r3, #2
+ 502 0008 5360     		str	r3, [r2, #4]
+ 503 000a 7047     		bx	lr
+ 504              	.L78:
+ 505              		.align	2
+ 506              	.L77:
+ 507 000c 002004E0 		.word	-536600576
+ 509              		.section	.text.HAL_DBGMCU_DisableDBGStopMode,"ax",%progbits
+ 510              		.align	1
+ 511              		.global	HAL_DBGMCU_DisableDBGStopMode
+ 512              		.syntax unified
+ 513              		.thumb
+ 514              		.thumb_func
+ 516              	HAL_DBGMCU_DisableDBGStopMode:
+ 517              		@ args = 0, pretend = 0, frame = 0
+ 518              		@ frame_needed = 0, uses_anonymous_args = 0
+ 519              		@ link register save eliminated.
+ 520 0000 024A     		ldr	r2, .L80
+ 521 0002 5368     		ldr	r3, [r2, #4]
+ 522 0004 23F00203 		bic	r3, r3, #2
+ 523 0008 5360     		str	r3, [r2, #4]
+ 524 000a 7047     		bx	lr
+ 525              	.L81:
+ 526              		.align	2
+ 527              	.L80:
+ 528 000c 002004E0 		.word	-536600576
+ 530              		.section	.text.HAL_DBGMCU_EnableDBGStandbyMode,"ax",%progbits
+ 531              		.align	1
+ 532              		.global	HAL_DBGMCU_EnableDBGStandbyMode
+ 533              		.syntax unified
+ 534              		.thumb
+ 535              		.thumb_func
+ 537              	HAL_DBGMCU_EnableDBGStandbyMode:
+ 538              		@ args = 0, pretend = 0, frame = 0
+ 539              		@ frame_needed = 0, uses_anonymous_args = 0
+ 540              		@ link register save eliminated.
+ 541 0000 024A     		ldr	r2, .L83
+ 542 0002 5368     		ldr	r3, [r2, #4]
+ 543 0004 43F00403 		orr	r3, r3, #4
+ 544 0008 5360     		str	r3, [r2, #4]
+ 545 000a 7047     		bx	lr
+ 546              	.L84:
+ 547              		.align	2
+ 548              	.L83:
+ 549 000c 002004E0 		.word	-536600576
+ 551              		.section	.text.HAL_DBGMCU_DisableDBGStandbyMode,"ax",%progbits
+ 552              		.align	1
+ 553              		.global	HAL_DBGMCU_DisableDBGStandbyMode
+ 554              		.syntax unified
+ 555              		.thumb
+ 556              		.thumb_func
+ 558              	HAL_DBGMCU_DisableDBGStandbyMode:
+ 559              		@ args = 0, pretend = 0, frame = 0
+ 560              		@ frame_needed = 0, uses_anonymous_args = 0
+ 561              		@ link register save eliminated.
+ 562 0000 024A     		ldr	r2, .L86
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 10
+
+
+ 563 0002 5368     		ldr	r3, [r2, #4]
+ 564 0004 23F00403 		bic	r3, r3, #4
+ 565 0008 5360     		str	r3, [r2, #4]
+ 566 000a 7047     		bx	lr
+ 567              	.L87:
+ 568              		.align	2
+ 569              	.L86:
+ 570 000c 002004E0 		.word	-536600576
+ 572              		.section	.text.HAL_SYSCFG_SRAM2Erase,"ax",%progbits
+ 573              		.align	1
+ 574              		.global	HAL_SYSCFG_SRAM2Erase
+ 575              		.syntax unified
+ 576              		.thumb
+ 577              		.thumb_func
+ 579              	HAL_SYSCFG_SRAM2Erase:
+ 580              		@ args = 0, pretend = 0, frame = 0
+ 581              		@ frame_needed = 0, uses_anonymous_args = 0
+ 582              		@ link register save eliminated.
+ 583 0000 044B     		ldr	r3, .L89
+ 584 0002 CA22     		movs	r2, #202
+ 585 0004 5A62     		str	r2, [r3, #36]
+ 586 0006 5322     		movs	r2, #83
+ 587 0008 5A62     		str	r2, [r3, #36]
+ 588 000a 034B     		ldr	r3, .L89+4
+ 589 000c 0122     		movs	r2, #1
+ 590 000e C3F80023 		str	r2, [r3, #768]
+ 591 0012 7047     		bx	lr
+ 592              	.L90:
+ 593              		.align	2
+ 594              	.L89:
+ 595 0014 00000140 		.word	1073807360
+ 596 0018 00002042 		.word	1109393408
+ 598              		.section	.text.HAL_SYSCFG_EnableMemorySwappingBank,"ax",%progbits
+ 599              		.align	1
+ 600              		.global	HAL_SYSCFG_EnableMemorySwappingBank
+ 601              		.syntax unified
+ 602              		.thumb
+ 603              		.thumb_func
+ 605              	HAL_SYSCFG_EnableMemorySwappingBank:
+ 606              		@ args = 0, pretend = 0, frame = 0
+ 607              		@ frame_needed = 0, uses_anonymous_args = 0
+ 608              		@ link register save eliminated.
+ 609 0000 014B     		ldr	r3, .L92
+ 610 0002 0122     		movs	r2, #1
+ 611 0004 1A62     		str	r2, [r3, #32]
+ 612 0006 7047     		bx	lr
+ 613              	.L93:
+ 614              		.align	2
+ 615              	.L92:
+ 616 0008 00002042 		.word	1109393408
+ 618              		.section	.text.HAL_SYSCFG_DisableMemorySwappingBank,"ax",%progbits
+ 619              		.align	1
+ 620              		.global	HAL_SYSCFG_DisableMemorySwappingBank
+ 621              		.syntax unified
+ 622              		.thumb
+ 623              		.thumb_func
+ 625              	HAL_SYSCFG_DisableMemorySwappingBank:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 11
+
+
+ 626              		@ args = 0, pretend = 0, frame = 0
+ 627              		@ frame_needed = 0, uses_anonymous_args = 0
+ 628              		@ link register save eliminated.
+ 629 0000 014B     		ldr	r3, .L95
+ 630 0002 0022     		movs	r2, #0
+ 631 0004 1A62     		str	r2, [r3, #32]
+ 632 0006 7047     		bx	lr
+ 633              	.L96:
+ 634              		.align	2
+ 635              	.L95:
+ 636 0008 00002042 		.word	1109393408
+ 638              		.section	.text.HAL_SYSCFG_VREFBUF_VoltageScalingConfig,"ax",%progbits
+ 639              		.align	1
+ 640              		.global	HAL_SYSCFG_VREFBUF_VoltageScalingConfig
+ 641              		.syntax unified
+ 642              		.thumb
+ 643              		.thumb_func
+ 645              	HAL_SYSCFG_VREFBUF_VoltageScalingConfig:
+ 646              		@ args = 0, pretend = 0, frame = 0
+ 647              		@ frame_needed = 0, uses_anonymous_args = 0
+ 648              		@ link register save eliminated.
+ 649 0000 034A     		ldr	r2, .L98
+ 650 0002 136B     		ldr	r3, [r2, #48]
+ 651 0004 23F00403 		bic	r3, r3, #4
+ 652 0008 0343     		orrs	r3, r3, r0
+ 653 000a 1363     		str	r3, [r2, #48]
+ 654 000c 7047     		bx	lr
+ 655              	.L99:
+ 656 000e 00BF     		.align	2
+ 657              	.L98:
+ 658 0010 00000140 		.word	1073807360
+ 660              		.section	.text.HAL_SYSCFG_VREFBUF_HighImpedanceConfig,"ax",%progbits
+ 661              		.align	1
+ 662              		.global	HAL_SYSCFG_VREFBUF_HighImpedanceConfig
+ 663              		.syntax unified
+ 664              		.thumb
+ 665              		.thumb_func
+ 667              	HAL_SYSCFG_VREFBUF_HighImpedanceConfig:
+ 668              		@ args = 0, pretend = 0, frame = 0
+ 669              		@ frame_needed = 0, uses_anonymous_args = 0
+ 670              		@ link register save eliminated.
+ 671 0000 034A     		ldr	r2, .L101
+ 672 0002 136B     		ldr	r3, [r2, #48]
+ 673 0004 23F00203 		bic	r3, r3, #2
+ 674 0008 0343     		orrs	r3, r3, r0
+ 675 000a 1363     		str	r3, [r2, #48]
+ 676 000c 7047     		bx	lr
+ 677              	.L102:
+ 678 000e 00BF     		.align	2
+ 679              	.L101:
+ 680 0010 00000140 		.word	1073807360
+ 682              		.section	.text.HAL_SYSCFG_VREFBUF_TrimmingConfig,"ax",%progbits
+ 683              		.align	1
+ 684              		.global	HAL_SYSCFG_VREFBUF_TrimmingConfig
+ 685              		.syntax unified
+ 686              		.thumb
+ 687              		.thumb_func
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 12
+
+
+ 689              	HAL_SYSCFG_VREFBUF_TrimmingConfig:
+ 690              		@ args = 0, pretend = 0, frame = 0
+ 691              		@ frame_needed = 0, uses_anonymous_args = 0
+ 692              		@ link register save eliminated.
+ 693 0000 034A     		ldr	r2, .L104
+ 694 0002 536B     		ldr	r3, [r2, #52]
+ 695 0004 23F03F03 		bic	r3, r3, #63
+ 696 0008 0343     		orrs	r3, r3, r0
+ 697 000a 5363     		str	r3, [r2, #52]
+ 698 000c 7047     		bx	lr
+ 699              	.L105:
+ 700 000e 00BF     		.align	2
+ 701              	.L104:
+ 702 0010 00000140 		.word	1073807360
+ 704              		.section	.text.HAL_SYSCFG_EnableVREFBUF,"ax",%progbits
+ 705              		.align	1
+ 706              		.global	HAL_SYSCFG_EnableVREFBUF
+ 707              		.syntax unified
+ 708              		.thumb
+ 709              		.thumb_func
+ 711              	HAL_SYSCFG_EnableVREFBUF:
+ 712              		@ args = 0, pretend = 0, frame = 0
+ 713              		@ frame_needed = 0, uses_anonymous_args = 0
+ 714 0000 10B5     		push	{r4, lr}
+ 715 0002 0B4A     		ldr	r2, .L113
+ 716 0004 136B     		ldr	r3, [r2, #48]
+ 717 0006 43F00103 		orr	r3, r3, #1
+ 718 000a 1363     		str	r3, [r2, #48]
+ 719 000c FFF7FEFF 		bl	HAL_GetTick
+ 720 0010 0446     		mov	r4, r0
+ 721              	.L107:
+ 722 0012 074B     		ldr	r3, .L113
+ 723 0014 1B6B     		ldr	r3, [r3, #48]
+ 724 0016 13F0080F 		tst	r3, #8
+ 725 001a 06D1     		bne	.L112
+ 726 001c FFF7FEFF 		bl	HAL_GetTick
+ 727 0020 001B     		subs	r0, r0, r4
+ 728 0022 0A28     		cmp	r0, #10
+ 729 0024 F5D9     		bls	.L107
+ 730 0026 0320     		movs	r0, #3
+ 731 0028 00E0     		b	.L108
+ 732              	.L112:
+ 733 002a 0020     		movs	r0, #0
+ 734              	.L108:
+ 735 002c 10BD     		pop	{r4, pc}
+ 736              	.L114:
+ 737 002e 00BF     		.align	2
+ 738              	.L113:
+ 739 0030 00000140 		.word	1073807360
+ 741              		.section	.text.HAL_SYSCFG_DisableVREFBUF,"ax",%progbits
+ 742              		.align	1
+ 743              		.global	HAL_SYSCFG_DisableVREFBUF
+ 744              		.syntax unified
+ 745              		.thumb
+ 746              		.thumb_func
+ 748              	HAL_SYSCFG_DisableVREFBUF:
+ 749              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 13
+
+
+ 750              		@ frame_needed = 0, uses_anonymous_args = 0
+ 751              		@ link register save eliminated.
+ 752 0000 024A     		ldr	r2, .L116
+ 753 0002 136B     		ldr	r3, [r2, #48]
+ 754 0004 23F00103 		bic	r3, r3, #1
+ 755 0008 1363     		str	r3, [r2, #48]
+ 756 000a 7047     		bx	lr
+ 757              	.L117:
+ 758              		.align	2
+ 759              	.L116:
+ 760 000c 00000140 		.word	1073807360
+ 762              		.section	.text.HAL_SYSCFG_EnableIOAnalogSwitchBooster,"ax",%progbits
+ 763              		.align	1
+ 764              		.global	HAL_SYSCFG_EnableIOAnalogSwitchBooster
+ 765              		.syntax unified
+ 766              		.thumb
+ 767              		.thumb_func
+ 769              	HAL_SYSCFG_EnableIOAnalogSwitchBooster:
+ 770              		@ args = 0, pretend = 0, frame = 0
+ 771              		@ frame_needed = 0, uses_anonymous_args = 0
+ 772              		@ link register save eliminated.
+ 773 0000 024A     		ldr	r2, .L119
+ 774 0002 5368     		ldr	r3, [r2, #4]
+ 775 0004 43F48073 		orr	r3, r3, #256
+ 776 0008 5360     		str	r3, [r2, #4]
+ 777 000a 7047     		bx	lr
+ 778              	.L120:
+ 779              		.align	2
+ 780              	.L119:
+ 781 000c 00000140 		.word	1073807360
+ 783              		.section	.text.HAL_SYSCFG_DisableIOAnalogSwitchBooster,"ax",%progbits
+ 784              		.align	1
+ 785              		.global	HAL_SYSCFG_DisableIOAnalogSwitchBooster
+ 786              		.syntax unified
+ 787              		.thumb
+ 788              		.thumb_func
+ 790              	HAL_SYSCFG_DisableIOAnalogSwitchBooster:
+ 791              		@ args = 0, pretend = 0, frame = 0
+ 792              		@ frame_needed = 0, uses_anonymous_args = 0
+ 793              		@ link register save eliminated.
+ 794 0000 024A     		ldr	r2, .L122
+ 795 0002 5368     		ldr	r3, [r2, #4]
+ 796 0004 23F48073 		bic	r3, r3, #256
+ 797 0008 5360     		str	r3, [r2, #4]
+ 798 000a 7047     		bx	lr
+ 799              	.L123:
+ 800              		.align	2
+ 801              	.L122:
+ 802 000c 00000140 		.word	1073807360
+ 804              		.global	uwTickFreq
+ 805              		.section	.data.uwTickFreq,"aw"
+ 808              	uwTickFreq:
+ 809 0000 01       		.byte	1
+ 810              		.global	uwTickPrio
+ 811              		.section	.data.uwTickPrio,"aw"
+ 812              		.align	2
+ 815              	uwTickPrio:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 14
+
+
+ 816 0000 10000000 		.word	16
+ 817              		.global	uwTick
+ 818              		.section	.bss.uwTick,"aw",%nobits
+ 819              		.align	2
+ 822              	uwTick:
+ 823 0000 00000000 		.space	4
+ 824              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 15
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32l4xx_hal.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:18     .text.HAL_MspInit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:24     .text.HAL_MspInit:00000000 HAL_MspInit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:31     .text.HAL_MspDeInit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:37     .text.HAL_MspDeInit:00000000 HAL_MspDeInit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:44     .text.HAL_DeInit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:50     .text.HAL_DeInit:00000000 HAL_DeInit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:75     .text.HAL_DeInit:0000002c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:78     .text.HAL_InitTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:84     .text.HAL_InitTick:00000000 HAL_InitTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:122    .text.HAL_InitTick:00000044 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:808    .data.uwTickFreq:00000000 uwTickFreq
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:815    .data.uwTickPrio:00000000 uwTickPrio
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:127    .text.HAL_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:133    .text.HAL_Init:00000000 HAL_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:153    .text.HAL_IncTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:159    .text.HAL_IncTick:00000000 HAL_IncTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:173    .text.HAL_IncTick:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:822    .bss.uwTick:00000000 uwTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:177    .text.HAL_GetTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:183    .text.HAL_GetTick:00000000 HAL_GetTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:193    .text.HAL_GetTick:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:196    .text.HAL_GetTickPrio:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:202    .text.HAL_GetTickPrio:00000000 HAL_GetTickPrio
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:212    .text.HAL_GetTickPrio:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:215    .text.HAL_SetTickFreq:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:221    .text.HAL_SetTickFreq:00000000 HAL_SetTickFreq
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:245    .text.HAL_SetTickFreq:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:249    .text.HAL_GetTickFreq:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:255    .text.HAL_GetTickFreq:00000000 HAL_GetTickFreq
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:265    .text.HAL_GetTickFreq:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:268    .text.HAL_Delay:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:274    .text.HAL_Delay:00000000 HAL_Delay
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:295    .text.HAL_Delay:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:298    .text.HAL_SuspendTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:304    .text.HAL_SuspendTick:00000000 HAL_SuspendTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:315    .text.HAL_ResumeTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:321    .text.HAL_ResumeTick:00000000 HAL_ResumeTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:332    .text.HAL_GetHalVersion:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:338    .text.HAL_GetHalVersion:00000000 HAL_GetHalVersion
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:347    .text.HAL_GetHalVersion:00000004 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:350    .text.HAL_GetREVID:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:356    .text.HAL_GetREVID:00000000 HAL_GetREVID
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:367    .text.HAL_GetREVID:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:370    .text.HAL_GetDEVID:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:376    .text.HAL_GetDEVID:00000000 HAL_GetDEVID
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:387    .text.HAL_GetDEVID:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:390    .text.HAL_GetUIDw0:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:396    .text.HAL_GetUIDw0:00000000 HAL_GetUIDw0
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:406    .text.HAL_GetUIDw0:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:409    .text.HAL_GetUIDw1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:415    .text.HAL_GetUIDw1:00000000 HAL_GetUIDw1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:425    .text.HAL_GetUIDw1:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:428    .text.HAL_GetUIDw2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:434    .text.HAL_GetUIDw2:00000000 HAL_GetUIDw2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:444    .text.HAL_GetUIDw2:00000008 $d
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s 			page 16
+
+
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:447    .text.HAL_DBGMCU_EnableDBGSleepMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:453    .text.HAL_DBGMCU_EnableDBGSleepMode:00000000 HAL_DBGMCU_EnableDBGSleepMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:465    .text.HAL_DBGMCU_EnableDBGSleepMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:468    .text.HAL_DBGMCU_DisableDBGSleepMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:474    .text.HAL_DBGMCU_DisableDBGSleepMode:00000000 HAL_DBGMCU_DisableDBGSleepMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:486    .text.HAL_DBGMCU_DisableDBGSleepMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:489    .text.HAL_DBGMCU_EnableDBGStopMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:495    .text.HAL_DBGMCU_EnableDBGStopMode:00000000 HAL_DBGMCU_EnableDBGStopMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:507    .text.HAL_DBGMCU_EnableDBGStopMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:510    .text.HAL_DBGMCU_DisableDBGStopMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:516    .text.HAL_DBGMCU_DisableDBGStopMode:00000000 HAL_DBGMCU_DisableDBGStopMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:528    .text.HAL_DBGMCU_DisableDBGStopMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:531    .text.HAL_DBGMCU_EnableDBGStandbyMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:537    .text.HAL_DBGMCU_EnableDBGStandbyMode:00000000 HAL_DBGMCU_EnableDBGStandbyMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:549    .text.HAL_DBGMCU_EnableDBGStandbyMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:552    .text.HAL_DBGMCU_DisableDBGStandbyMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:558    .text.HAL_DBGMCU_DisableDBGStandbyMode:00000000 HAL_DBGMCU_DisableDBGStandbyMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:570    .text.HAL_DBGMCU_DisableDBGStandbyMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:573    .text.HAL_SYSCFG_SRAM2Erase:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:579    .text.HAL_SYSCFG_SRAM2Erase:00000000 HAL_SYSCFG_SRAM2Erase
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:595    .text.HAL_SYSCFG_SRAM2Erase:00000014 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:599    .text.HAL_SYSCFG_EnableMemorySwappingBank:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:605    .text.HAL_SYSCFG_EnableMemorySwappingBank:00000000 HAL_SYSCFG_EnableMemorySwappingBank
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:616    .text.HAL_SYSCFG_EnableMemorySwappingBank:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:619    .text.HAL_SYSCFG_DisableMemorySwappingBank:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:625    .text.HAL_SYSCFG_DisableMemorySwappingBank:00000000 HAL_SYSCFG_DisableMemorySwappingBank
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:636    .text.HAL_SYSCFG_DisableMemorySwappingBank:00000008 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:639    .text.HAL_SYSCFG_VREFBUF_VoltageScalingConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:645    .text.HAL_SYSCFG_VREFBUF_VoltageScalingConfig:00000000 HAL_SYSCFG_VREFBUF_VoltageScalingConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:658    .text.HAL_SYSCFG_VREFBUF_VoltageScalingConfig:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:661    .text.HAL_SYSCFG_VREFBUF_HighImpedanceConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:667    .text.HAL_SYSCFG_VREFBUF_HighImpedanceConfig:00000000 HAL_SYSCFG_VREFBUF_HighImpedanceConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:680    .text.HAL_SYSCFG_VREFBUF_HighImpedanceConfig:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:683    .text.HAL_SYSCFG_VREFBUF_TrimmingConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:689    .text.HAL_SYSCFG_VREFBUF_TrimmingConfig:00000000 HAL_SYSCFG_VREFBUF_TrimmingConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:702    .text.HAL_SYSCFG_VREFBUF_TrimmingConfig:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:705    .text.HAL_SYSCFG_EnableVREFBUF:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:711    .text.HAL_SYSCFG_EnableVREFBUF:00000000 HAL_SYSCFG_EnableVREFBUF
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:739    .text.HAL_SYSCFG_EnableVREFBUF:00000030 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:742    .text.HAL_SYSCFG_DisableVREFBUF:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:748    .text.HAL_SYSCFG_DisableVREFBUF:00000000 HAL_SYSCFG_DisableVREFBUF
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:760    .text.HAL_SYSCFG_DisableVREFBUF:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:763    .text.HAL_SYSCFG_EnableIOAnalogSwitchBooster:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:769    .text.HAL_SYSCFG_EnableIOAnalogSwitchBooster:00000000 HAL_SYSCFG_EnableIOAnalogSwitchBooster
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:781    .text.HAL_SYSCFG_EnableIOAnalogSwitchBooster:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:784    .text.HAL_SYSCFG_DisableIOAnalogSwitchBooster:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:790    .text.HAL_SYSCFG_DisableIOAnalogSwitchBooster:00000000 HAL_SYSCFG_DisableIOAnalogSwitchBooster
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:802    .text.HAL_SYSCFG_DisableIOAnalogSwitchBooster:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:812    .data.uwTickPrio:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccMIYzxr.s:819    .bss.uwTick:00000000 $d
+
+UNDEFINED SYMBOLS
+HAL_SYSTICK_Config
+HAL_NVIC_SetPriority
+SystemCoreClock
+HAL_NVIC_SetPriorityGrouping

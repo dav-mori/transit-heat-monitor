@@ -1,0 +1,1170 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"main.c"
+  16              		.text
+  17              		.section	.text.MX_GPIO_Init,"ax",%progbits
+  18              		.align	1
+  19              		.syntax unified
+  20              		.thumb
+  21              		.thumb_func
+  23              	MX_GPIO_Init:
+  24              		@ args = 0, pretend = 0, frame = 56
+  25              		@ frame_needed = 0, uses_anonymous_args = 0
+  26 0000 2DE9F04F 		push	{r4, r5, r6, r7, r8, r9, r10, fp, lr}
+  27 0004 8FB0     		sub	sp, sp, #60
+  28 0006 09AD     		add	r5, sp, #36
+  29 0008 0024     		movs	r4, #0
+  30 000a 0994     		str	r4, [sp, #36]
+  31 000c 6C60     		str	r4, [r5, #4]
+  32 000e AC60     		str	r4, [r5, #8]
+  33 0010 EC60     		str	r4, [r5, #12]
+  34 0012 2C61     		str	r4, [r5, #16]
+  35 0014 B34B     		ldr	r3, .L3
+  36 0016 DA6C     		ldr	r2, [r3, #76]
+  37 0018 42F01002 		orr	r2, r2, #16
+  38 001c DA64     		str	r2, [r3, #76]
+  39 001e DA6C     		ldr	r2, [r3, #76]
+  40 0020 02F01002 		and	r2, r2, #16
+  41 0024 0192     		str	r2, [sp, #4]
+  42 0026 019A     		ldr	r2, [sp, #4]
+  43 0028 DA6C     		ldr	r2, [r3, #76]
+  44 002a 42F00402 		orr	r2, r2, #4
+  45 002e DA64     		str	r2, [r3, #76]
+  46 0030 DA6C     		ldr	r2, [r3, #76]
+  47 0032 02F00402 		and	r2, r2, #4
+  48 0036 0292     		str	r2, [sp, #8]
+  49 0038 029A     		ldr	r2, [sp, #8]
+  50 003a DA6C     		ldr	r2, [r3, #76]
+  51 003c 42F02002 		orr	r2, r2, #32
+  52 0040 DA64     		str	r2, [r3, #76]
+  53 0042 DA6C     		ldr	r2, [r3, #76]
+  54 0044 02F02002 		and	r2, r2, #32
+  55 0048 0392     		str	r2, [sp, #12]
+  56 004a 039A     		ldr	r2, [sp, #12]
+  57 004c DA6C     		ldr	r2, [r3, #76]
+  58 004e 42F08002 		orr	r2, r2, #128
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 2
+
+
+  59 0052 DA64     		str	r2, [r3, #76]
+  60 0054 DA6C     		ldr	r2, [r3, #76]
+  61 0056 02F08002 		and	r2, r2, #128
+  62 005a 0492     		str	r2, [sp, #16]
+  63 005c 049A     		ldr	r2, [sp, #16]
+  64 005e DA6C     		ldr	r2, [r3, #76]
+  65 0060 42F00102 		orr	r2, r2, #1
+  66 0064 DA64     		str	r2, [r3, #76]
+  67 0066 DA6C     		ldr	r2, [r3, #76]
+  68 0068 02F00102 		and	r2, r2, #1
+  69 006c 0592     		str	r2, [sp, #20]
+  70 006e 059A     		ldr	r2, [sp, #20]
+  71 0070 DA6C     		ldr	r2, [r3, #76]
+  72 0072 42F00202 		orr	r2, r2, #2
+  73 0076 DA64     		str	r2, [r3, #76]
+  74 0078 DA6C     		ldr	r2, [r3, #76]
+  75 007a 02F00202 		and	r2, r2, #2
+  76 007e 0692     		str	r2, [sp, #24]
+  77 0080 069A     		ldr	r2, [sp, #24]
+  78 0082 DA6C     		ldr	r2, [r3, #76]
+  79 0084 42F00802 		orr	r2, r2, #8
+  80 0088 DA64     		str	r2, [r3, #76]
+  81 008a DA6C     		ldr	r2, [r3, #76]
+  82 008c 02F00802 		and	r2, r2, #8
+  83 0090 0792     		str	r2, [sp, #28]
+  84 0092 079A     		ldr	r2, [sp, #28]
+  85 0094 DA6C     		ldr	r2, [r3, #76]
+  86 0096 42F04002 		orr	r2, r2, #64
+  87 009a DA64     		str	r2, [r3, #76]
+  88 009c DB6C     		ldr	r3, [r3, #76]
+  89 009e 03F04003 		and	r3, r3, #64
+  90 00a2 0893     		str	r3, [sp, #32]
+  91 00a4 089B     		ldr	r3, [sp, #32]
+  92 00a6 FFF7FEFF 		bl	HAL_PWREx_EnableVddIO2
+  93 00aa DFF84482 		ldr	r8, .L3+12
+  94 00ae 2246     		mov	r2, r4
+  95 00b0 8021     		movs	r1, #128
+  96 00b2 4046     		mov	r0, r8
+  97 00b4 FFF7FEFF 		bl	HAL_GPIO_WritePin
+  98 00b8 0C23     		movs	r3, #12
+  99 00ba 0993     		str	r3, [sp, #36]
+ 100 00bc 0226     		movs	r6, #2
+ 101 00be 0A96     		str	r6, [sp, #40]
+ 102 00c0 0B94     		str	r4, [sp, #44]
+ 103 00c2 0C94     		str	r4, [sp, #48]
+ 104 00c4 4FF00D0B 		mov	fp, #13
+ 105 00c8 CDF834B0 		str	fp, [sp, #52]
+ 106 00cc 2946     		mov	r1, r5
+ 107 00ce 8648     		ldr	r0, .L3+4
+ 108 00d0 FFF7FEFF 		bl	HAL_GPIO_Init
+ 109 00d4 0722     		movs	r2, #7
+ 110 00d6 0992     		str	r2, [sp, #36]
+ 111 00d8 1223     		movs	r3, #18
+ 112 00da 0A93     		str	r3, [sp, #40]
+ 113 00dc 0B94     		str	r4, [sp, #44]
+ 114 00de 0327     		movs	r7, #3
+ 115 00e0 0C97     		str	r7, [sp, #48]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 3
+
+
+ 116 00e2 0421     		movs	r1, #4
+ 117 00e4 0D91     		str	r1, [sp, #52]
+ 118 00e6 DFF80C92 		ldr	r9, .L3+16
+ 119 00ea 2946     		mov	r1, r5
+ 120 00ec 4846     		mov	r0, r9
+ 121 00ee FFF7FEFF 		bl	HAL_GPIO_Init
+ 122 00f2 8021     		movs	r1, #128
+ 123 00f4 0991     		str	r1, [sp, #36]
+ 124 00f6 0A96     		str	r6, [sp, #40]
+ 125 00f8 0B94     		str	r4, [sp, #44]
+ 126 00fa 0C94     		str	r4, [sp, #48]
+ 127 00fc CDF834B0 		str	fp, [sp, #52]
+ 128 0100 2946     		mov	r1, r5
+ 129 0102 4846     		mov	r0, r9
+ 130 0104 FFF7FEFF 		bl	HAL_GPIO_Init
+ 131 0108 3F23     		movs	r3, #63
+ 132 010a 0993     		str	r3, [sp, #36]
+ 133 010c 4FF00B0A 		mov	r10, #11
+ 134 0110 CDF828A0 		str	r10, [sp, #40]
+ 135 0114 0B94     		str	r4, [sp, #44]
+ 136 0116 2946     		mov	r1, r5
+ 137 0118 7448     		ldr	r0, .L3+8
+ 138 011a FFF7FEFF 		bl	HAL_GPIO_Init
+ 139 011e 0A20     		movs	r0, #10
+ 140 0120 0990     		str	r0, [sp, #36]
+ 141 0122 CDF828A0 		str	r10, [sp, #40]
+ 142 0126 0B94     		str	r4, [sp, #44]
+ 143 0128 2946     		mov	r1, r5
+ 144 012a 4FF09040 		mov	r0, #1207959552
+ 145 012e FFF7FEFF 		bl	HAL_GPIO_Init
+ 146 0132 F023     		movs	r3, #240
+ 147 0134 0993     		str	r3, [sp, #36]
+ 148 0136 0A96     		str	r6, [sp, #40]
+ 149 0138 0B94     		str	r4, [sp, #44]
+ 150 013a 0C97     		str	r7, [sp, #48]
+ 151 013c 0523     		movs	r3, #5
+ 152 013e 0D93     		str	r3, [sp, #52]
+ 153 0140 2946     		mov	r1, r5
+ 154 0142 4FF09040 		mov	r0, #1207959552
+ 155 0146 FFF7FEFF 		bl	HAL_GPIO_Init
+ 156 014a 4FF00109 		mov	r9, #1
+ 157 014e CDF82490 		str	r9, [sp, #36]
+ 158 0152 0A96     		str	r6, [sp, #40]
+ 159 0154 0B94     		str	r4, [sp, #44]
+ 160 0156 0C94     		str	r4, [sp, #48]
+ 161 0158 0D96     		str	r6, [sp, #52]
+ 162 015a 2946     		mov	r1, r5
+ 163 015c 4046     		mov	r0, r8
+ 164 015e FFF7FEFF 		bl	HAL_GPIO_Init
+ 165 0162 0996     		str	r6, [sp, #36]
+ 166 0164 CDF828A0 		str	r10, [sp, #40]
+ 167 0168 0B94     		str	r4, [sp, #44]
+ 168 016a 2946     		mov	r1, r5
+ 169 016c 4046     		mov	r0, r8
+ 170 016e FFF7FEFF 		bl	HAL_GPIO_Init
+ 171 0172 4423     		movs	r3, #68
+ 172 0174 0993     		str	r3, [sp, #36]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 4
+
+
+ 173 0176 0A97     		str	r7, [sp, #40]
+ 174 0178 0B94     		str	r4, [sp, #44]
+ 175 017a 2946     		mov	r1, r5
+ 176 017c 4046     		mov	r0, r8
+ 177 017e FFF7FEFF 		bl	HAL_GPIO_Init
+ 178 0182 4FF47E53 		mov	r3, #16256
+ 179 0186 0993     		str	r3, [sp, #36]
+ 180 0188 0A96     		str	r6, [sp, #40]
+ 181 018a 0B94     		str	r4, [sp, #44]
+ 182 018c 0C94     		str	r4, [sp, #48]
+ 183 018e CDF83490 		str	r9, [sp, #52]
+ 184 0192 2946     		mov	r1, r5
+ 185 0194 5448     		ldr	r0, .L3+4
+ 186 0196 FFF7FEFF 		bl	HAL_GPIO_Init
+ 187 019a 4FF44043 		mov	r3, #49152
+ 188 019e 0993     		str	r3, [sp, #36]
+ 189 01a0 0A96     		str	r6, [sp, #40]
+ 190 01a2 0B94     		str	r4, [sp, #44]
+ 191 01a4 0C94     		str	r4, [sp, #48]
+ 192 01a6 0D97     		str	r7, [sp, #52]
+ 193 01a8 2946     		mov	r1, r5
+ 194 01aa 4F48     		ldr	r0, .L3+4
+ 195 01ac FFF7FEFF 		bl	HAL_GPIO_Init
+ 196 01b0 4FF43043 		mov	r3, #45056
+ 197 01b4 0993     		str	r3, [sp, #36]
+ 198 01b6 0A96     		str	r6, [sp, #40]
+ 199 01b8 0B94     		str	r4, [sp, #44]
+ 200 01ba 0C94     		str	r4, [sp, #48]
+ 201 01bc CDF834B0 		str	fp, [sp, #52]
+ 202 01c0 2946     		mov	r1, r5
+ 203 01c2 4046     		mov	r0, r8
+ 204 01c4 FFF7FEFF 		bl	HAL_GPIO_Init
+ 205 01c8 4FF48043 		mov	r3, #16384
+ 206 01cc 0993     		str	r3, [sp, #36]
+ 207 01ce 0A96     		str	r6, [sp, #40]
+ 208 01d0 0B94     		str	r4, [sp, #44]
+ 209 01d2 0C94     		str	r4, [sp, #48]
+ 210 01d4 0E23     		movs	r3, #14
+ 211 01d6 0D93     		str	r3, [sp, #52]
+ 212 01d8 2946     		mov	r1, r5
+ 213 01da 4046     		mov	r0, r8
+ 214 01dc FFF7FEFF 		bl	HAL_GPIO_Init
+ 215 01e0 4FF44073 		mov	r3, #768
+ 216 01e4 0993     		str	r3, [sp, #36]
+ 217 01e6 0A96     		str	r6, [sp, #40]
+ 218 01e8 0B94     		str	r4, [sp, #44]
+ 219 01ea 0C97     		str	r7, [sp, #48]
+ 220 01ec 0722     		movs	r2, #7
+ 221 01ee 0D92     		str	r2, [sp, #52]
+ 222 01f0 DFF804A1 		ldr	r10, .L3+20
+ 223 01f4 2946     		mov	r1, r5
+ 224 01f6 5046     		mov	r0, r10
+ 225 01f8 FFF7FEFF 		bl	HAL_GPIO_Init
+ 226 01fc 4FF44043 		mov	r3, #49152
+ 227 0200 0993     		str	r3, [sp, #36]
+ 228 0202 0A96     		str	r6, [sp, #40]
+ 229 0204 0B94     		str	r4, [sp, #44]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 5
+
+
+ 230 0206 0C94     		str	r4, [sp, #48]
+ 231 0208 0D96     		str	r6, [sp, #52]
+ 232 020a 2946     		mov	r1, r5
+ 233 020c 5046     		mov	r0, r10
+ 234 020e FFF7FEFF 		bl	HAL_GPIO_Init
+ 235 0212 4023     		movs	r3, #64
+ 236 0214 0993     		str	r3, [sp, #36]
+ 237 0216 0A96     		str	r6, [sp, #40]
+ 238 0218 0B94     		str	r4, [sp, #44]
+ 239 021a 0C94     		str	r4, [sp, #48]
+ 240 021c CDF834B0 		str	fp, [sp, #52]
+ 241 0220 2946     		mov	r1, r5
+ 242 0222 3248     		ldr	r0, .L3+8
+ 243 0224 FFF7FEFF 		bl	HAL_GPIO_Init
+ 244 0228 8021     		movs	r1, #128
+ 245 022a 0991     		str	r1, [sp, #36]
+ 246 022c 0A96     		str	r6, [sp, #40]
+ 247 022e 0B94     		str	r4, [sp, #44]
+ 248 0230 0C94     		str	r4, [sp, #48]
+ 249 0232 0D96     		str	r6, [sp, #52]
+ 250 0234 2946     		mov	r1, r5
+ 251 0236 2D48     		ldr	r0, .L3+8
+ 252 0238 FFF7FEFF 		bl	HAL_GPIO_Init
+ 253 023c 4FF4F853 		mov	r3, #7936
+ 254 0240 0993     		str	r3, [sp, #36]
+ 255 0242 0A96     		str	r6, [sp, #40]
+ 256 0244 0B94     		str	r4, [sp, #44]
+ 257 0246 0C97     		str	r7, [sp, #48]
+ 258 0248 0C23     		movs	r3, #12
+ 259 024a 0D93     		str	r3, [sp, #52]
+ 260 024c 2946     		mov	r1, r5
+ 261 024e 2748     		ldr	r0, .L3+8
+ 262 0250 FFF7FEFF 		bl	HAL_GPIO_Init
+ 263 0254 4FF4A063 		mov	r3, #1280
+ 264 0258 0993     		str	r3, [sp, #36]
+ 265 025a 0A96     		str	r6, [sp, #40]
+ 266 025c 0B94     		str	r4, [sp, #44]
+ 267 025e 0C97     		str	r7, [sp, #48]
+ 268 0260 0A20     		movs	r0, #10
+ 269 0262 0D90     		str	r0, [sp, #52]
+ 270 0264 2946     		mov	r1, r5
+ 271 0266 4FF09040 		mov	r0, #1207959552
+ 272 026a FFF7FEFF 		bl	HAL_GPIO_Init
+ 273 026e 4FF40073 		mov	r3, #512
+ 274 0272 0993     		str	r3, [sp, #36]
+ 275 0274 0A94     		str	r4, [sp, #40]
+ 276 0276 0B94     		str	r4, [sp, #44]
+ 277 0278 2946     		mov	r1, r5
+ 278 027a 4FF09040 		mov	r0, #1207959552
+ 279 027e FFF7FEFF 		bl	HAL_GPIO_Init
+ 280 0282 CDF82490 		str	r9, [sp, #36]
+ 281 0286 0A96     		str	r6, [sp, #40]
+ 282 0288 0B94     		str	r4, [sp, #44]
+ 283 028a 0C97     		str	r7, [sp, #48]
+ 284 028c 0923     		movs	r3, #9
+ 285 028e 0D93     		str	r3, [sp, #52]
+ 286 0290 2946     		mov	r1, r5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 6
+
+
+ 287 0292 5046     		mov	r0, r10
+ 288 0294 FFF7FEFF 		bl	HAL_GPIO_Init
+ 289 0298 0420     		movs	r0, #4
+ 290 029a 0990     		str	r0, [sp, #36]
+ 291 029c 0A96     		str	r6, [sp, #40]
+ 292 029e 0B94     		str	r4, [sp, #44]
+ 293 02a0 0C97     		str	r7, [sp, #48]
+ 294 02a2 0C23     		movs	r3, #12
+ 295 02a4 0D93     		str	r3, [sp, #52]
+ 296 02a6 2946     		mov	r1, r5
+ 297 02a8 5046     		mov	r0, r10
+ 298 02aa FFF7FEFF 		bl	HAL_GPIO_Init
+ 299 02ae 7823     		movs	r3, #120
+ 300 02b0 0993     		str	r3, [sp, #36]
+ 301 02b2 0A96     		str	r6, [sp, #40]
+ 302 02b4 0B94     		str	r4, [sp, #44]
+ 303 02b6 0C97     		str	r7, [sp, #48]
+ 304 02b8 0722     		movs	r2, #7
+ 305 02ba 0D92     		str	r2, [sp, #52]
+ 306 02bc 2946     		mov	r1, r5
+ 307 02be 5046     		mov	r0, r10
+ 308 02c0 FFF7FEFF 		bl	HAL_GPIO_Init
+ 309 02c4 3023     		movs	r3, #48
+ 310 02c6 0993     		str	r3, [sp, #36]
+ 311 02c8 0A96     		str	r6, [sp, #40]
+ 312 02ca 0B94     		str	r4, [sp, #44]
+ 313 02cc 0C97     		str	r7, [sp, #48]
+ 314 02ce 0623     		movs	r3, #6
+ 315 02d0 0D93     		str	r3, [sp, #52]
+ 316 02d2 2946     		mov	r1, r5
+ 317 02d4 4046     		mov	r0, r8
+ 318 02d6 FFF7FEFF 		bl	HAL_GPIO_Init
+ 319 02da 8021     		movs	r1, #128
+ 320 02dc 0991     		str	r1, [sp, #36]
+ 321 02de CDF82890 		str	r9, [sp, #40]
+ 322 02e2 0BE0     		b	.L4
+ 323              	.L5:
+ 324              		.align	2
+ 325              	.L3:
+ 326 02e4 00100240 		.word	1073876992
+ 327 02e8 00100048 		.word	1207963648
+ 328 02ec 00080048 		.word	1207961600
+ 329 02f0 00040048 		.word	1207960576
+ 330 02f4 00140048 		.word	1207964672
+ 331 02f8 000C0048 		.word	1207962624
+ 332              	.L4:
+ 333 02fc 0B94     		str	r4, [sp, #44]
+ 334 02fe 0C94     		str	r4, [sp, #48]
+ 335 0300 2946     		mov	r1, r5
+ 336 0302 4046     		mov	r0, r8
+ 337 0304 FFF7FEFF 		bl	HAL_GPIO_Init
+ 338 0308 CDF82490 		str	r9, [sp, #36]
+ 339 030c 0A96     		str	r6, [sp, #40]
+ 340 030e 0B94     		str	r4, [sp, #44]
+ 341 0310 0C94     		str	r4, [sp, #48]
+ 342 0312 0D96     		str	r6, [sp, #52]
+ 343 0314 2946     		mov	r1, r5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 7
+
+
+ 344 0316 0348     		ldr	r0, .L6
+ 345 0318 FFF7FEFF 		bl	HAL_GPIO_Init
+ 346 031c 0FB0     		add	sp, sp, #60
+ 347              		@ sp needed
+ 348 031e BDE8F08F 		pop	{r4, r5, r6, r7, r8, r9, r10, fp, pc}
+ 349              	.L7:
+ 350 0322 00BF     		.align	2
+ 351              	.L6:
+ 352 0324 00100048 		.word	1207963648
+ 354              		.section	.rodata.start_task_1.str1.4,"aMS",%progbits,1
+ 355              		.align	2
+ 356              	.LC0:
+ 357 0000 68656C6C 		.ascii	"hello world\000"
+ 357      6F20776F 
+ 357      726C6400 
+ 358              		.align	2
+ 359              	.LC1:
+ 360 000c 676F6F64 		.ascii	"goodbye world\000"
+ 360      62796520 
+ 360      776F726C 
+ 360      6400
+ 361              		.section	.text.start_task_1,"ax",%progbits
+ 362              		.align	1
+ 363              		.global	start_task_1
+ 364              		.syntax unified
+ 365              		.thumb
+ 366              		.thumb_func
+ 368              	start_task_1:
+ 369              		@ Volatile: function does not return.
+ 370              		@ args = 0, pretend = 0, frame = 8
+ 371              		@ frame_needed = 0, uses_anonymous_args = 0
+ 372 0000 00B5     		push	{lr}
+ 373 0002 83B0     		sub	sp, sp, #12
+ 374 0004 0023     		movs	r3, #0
+ 375 0006 0193     		str	r3, [sp, #4]
+ 376 0008 08E0     		b	.L11
+ 377              	.L13:
+ 378 000a 0022     		movs	r2, #0
+ 379 000c 0A49     		ldr	r1, .L14
+ 380 000e 0B48     		ldr	r0, .L14+4
+ 381 0010 FFF7FEFF 		bl	print
+ 382              	.L10:
+ 383 0014 4FF4FA70 		mov	r0, #500
+ 384 0018 FFF7FEFF 		bl	osDelay
+ 385              	.L11:
+ 386 001c 019B     		ldr	r3, [sp, #4]
+ 387 001e 0133     		adds	r3, r3, #1
+ 388 0020 0193     		str	r3, [sp, #4]
+ 389 0022 019B     		ldr	r3, [sp, #4]
+ 390 0024 13F0010F 		tst	r3, #1
+ 391 0028 EFD0     		beq	.L13
+ 392 002a 0022     		movs	r2, #0
+ 393 002c 0449     		ldr	r1, .L14+8
+ 394 002e 0348     		ldr	r0, .L14+4
+ 395 0030 FFF7FEFF 		bl	print
+ 396 0034 EEE7     		b	.L10
+ 397              	.L15:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 8
+
+
+ 398 0036 00BF     		.align	2
+ 399              	.L14:
+ 400 0038 00000000 		.word	.LC0
+ 401 003c 00000000 		.word	hlpuart1
+ 402 0040 0C000000 		.word	.LC1
+ 404              		.section	.text.start_task_2,"ax",%progbits
+ 405              		.align	1
+ 406              		.global	start_task_2
+ 407              		.syntax unified
+ 408              		.thumb
+ 409              		.thumb_func
+ 411              	start_task_2:
+ 412              		@ Volatile: function does not return.
+ 413              		@ args = 0, pretend = 0, frame = 0
+ 414              		@ frame_needed = 0, uses_anonymous_args = 0
+ 415 0000 08B5     		push	{r3, lr}
+ 416              	.L17:
+ 417 0002 8021     		movs	r1, #128
+ 418 0004 0348     		ldr	r0, .L19
+ 419 0006 FFF7FEFF 		bl	HAL_GPIO_TogglePin
+ 420 000a 4FF47A70 		mov	r0, #1000
+ 421 000e FFF7FEFF 		bl	osDelay
+ 422 0012 F6E7     		b	.L17
+ 423              	.L20:
+ 424              		.align	2
+ 425              	.L19:
+ 426 0014 00040048 		.word	1207960576
+ 428              		.section	.text.HAL_TIM_PeriodElapsedCallback,"ax",%progbits
+ 429              		.align	1
+ 430              		.global	HAL_TIM_PeriodElapsedCallback
+ 431              		.syntax unified
+ 432              		.thumb
+ 433              		.thumb_func
+ 435              	HAL_TIM_PeriodElapsedCallback:
+ 436              		@ args = 0, pretend = 0, frame = 0
+ 437              		@ frame_needed = 0, uses_anonymous_args = 0
+ 438 0000 08B5     		push	{r3, lr}
+ 439 0002 0268     		ldr	r2, [r0]
+ 440 0004 034B     		ldr	r3, .L25
+ 441 0006 9A42     		cmp	r2, r3
+ 442 0008 00D0     		beq	.L24
+ 443              	.L21:
+ 444 000a 08BD     		pop	{r3, pc}
+ 445              	.L24:
+ 446 000c FFF7FEFF 		bl	HAL_IncTick
+ 447 0010 FBE7     		b	.L21
+ 448              	.L26:
+ 449 0012 00BF     		.align	2
+ 450              	.L25:
+ 451 0014 00100040 		.word	1073745920
+ 453              		.section	.text.Error_Handler,"ax",%progbits
+ 454              		.align	1
+ 455              		.global	Error_Handler
+ 456              		.syntax unified
+ 457              		.thumb
+ 458              		.thumb_func
+ 460              	Error_Handler:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 9
+
+
+ 461              		@ Volatile: function does not return.
+ 462              		@ args = 0, pretend = 0, frame = 0
+ 463              		@ frame_needed = 0, uses_anonymous_args = 0
+ 464              		@ link register save eliminated.
+ 465              		.syntax unified
+ 466              	@ 209 "Drivers/CMSIS/Include/cmsis_gcc.h" 1
+ 467 0000 72B6     		cpsid i
+ 468              	@ 0 "" 2
+ 469              		.thumb
+ 470              		.syntax unified
+ 471              	.L28:
+ 472 0002 FEE7     		b	.L28
+ 474              		.section	.text.MX_DMA_Init,"ax",%progbits
+ 475              		.align	1
+ 476              		.syntax unified
+ 477              		.thumb
+ 478              		.thumb_func
+ 480              	MX_DMA_Init:
+ 481              		@ args = 0, pretend = 0, frame = 8
+ 482              		@ frame_needed = 0, uses_anonymous_args = 0
+ 483 0000 00B5     		push	{lr}
+ 484 0002 83B0     		sub	sp, sp, #12
+ 485 0004 134B     		ldr	r3, .L33
+ 486 0006 9A6C     		ldr	r2, [r3, #72]
+ 487 0008 42F00402 		orr	r2, r2, #4
+ 488 000c 9A64     		str	r2, [r3, #72]
+ 489 000e 9A6C     		ldr	r2, [r3, #72]
+ 490 0010 02F00402 		and	r2, r2, #4
+ 491 0014 0092     		str	r2, [sp]
+ 492 0016 009A     		ldr	r2, [sp]
+ 493 0018 9A6C     		ldr	r2, [r3, #72]
+ 494 001a 42F00102 		orr	r2, r2, #1
+ 495 001e 9A64     		str	r2, [r3, #72]
+ 496 0020 9B6C     		ldr	r3, [r3, #72]
+ 497 0022 03F00103 		and	r3, r3, #1
+ 498 0026 0193     		str	r3, [sp, #4]
+ 499 0028 019B     		ldr	r3, [sp, #4]
+ 500 002a 0B48     		ldr	r0, .L33+4
+ 501 002c 0B4B     		ldr	r3, .L33+8
+ 502 002e 0360     		str	r3, [r0]
+ 503 0030 0123     		movs	r3, #1
+ 504 0032 4360     		str	r3, [r0, #4]
+ 505 0034 0023     		movs	r3, #0
+ 506 0036 8360     		str	r3, [r0, #8]
+ 507 0038 C360     		str	r3, [r0, #12]
+ 508 003a 8022     		movs	r2, #128
+ 509 003c 0261     		str	r2, [r0, #16]
+ 510 003e 4361     		str	r3, [r0, #20]
+ 511 0040 8361     		str	r3, [r0, #24]
+ 512 0042 C361     		str	r3, [r0, #28]
+ 513 0044 0362     		str	r3, [r0, #32]
+ 514 0046 FFF7FEFF 		bl	HAL_DMA_Init
+ 515 004a 08B9     		cbnz	r0, .L32
+ 516 004c 03B0     		add	sp, sp, #12
+ 517              		@ sp needed
+ 518 004e 00BD     		pop	{pc}
+ 519              	.L32:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 10
+
+
+ 520 0050 FFF7FEFF 		bl	Error_Handler
+ 521              	.L34:
+ 522              		.align	2
+ 523              	.L33:
+ 524 0054 00100240 		.word	1073876992
+ 525 0058 00000000 		.word	hdma_dma_generator0
+ 526 005c 08000240 		.word	1073872904
+ 528              		.section	.text.MX_I2C1_Init,"ax",%progbits
+ 529              		.align	1
+ 530              		.syntax unified
+ 531              		.thumb
+ 532              		.thumb_func
+ 534              	MX_I2C1_Init:
+ 535              		@ args = 0, pretend = 0, frame = 0
+ 536              		@ frame_needed = 0, uses_anonymous_args = 0
+ 537 0000 08B5     		push	{r3, lr}
+ 538 0002 1148     		ldr	r0, .L43
+ 539 0004 114B     		ldr	r3, .L43+4
+ 540 0006 0360     		str	r3, [r0]
+ 541 0008 114B     		ldr	r3, .L43+8
+ 542 000a 4360     		str	r3, [r0, #4]
+ 543 000c 0023     		movs	r3, #0
+ 544 000e 8360     		str	r3, [r0, #8]
+ 545 0010 0122     		movs	r2, #1
+ 546 0012 C260     		str	r2, [r0, #12]
+ 547 0014 0361     		str	r3, [r0, #16]
+ 548 0016 4361     		str	r3, [r0, #20]
+ 549 0018 8361     		str	r3, [r0, #24]
+ 550 001a C361     		str	r3, [r0, #28]
+ 551 001c 0362     		str	r3, [r0, #32]
+ 552 001e FFF7FEFF 		bl	HAL_I2C_Init
+ 553 0022 50B9     		cbnz	r0, .L40
+ 554 0024 0146     		mov	r1, r0
+ 555 0026 0848     		ldr	r0, .L43
+ 556 0028 FFF7FEFF 		bl	HAL_I2CEx_ConfigAnalogFilter
+ 557 002c 38B9     		cbnz	r0, .L41
+ 558 002e 0146     		mov	r1, r0
+ 559 0030 0548     		ldr	r0, .L43
+ 560 0032 FFF7FEFF 		bl	HAL_I2CEx_ConfigDigitalFilter
+ 561 0036 20B9     		cbnz	r0, .L42
+ 562 0038 08BD     		pop	{r3, pc}
+ 563              	.L40:
+ 564 003a FFF7FEFF 		bl	Error_Handler
+ 565              	.L41:
+ 566 003e FFF7FEFF 		bl	Error_Handler
+ 567              	.L42:
+ 568 0042 FFF7FEFF 		bl	Error_Handler
+ 569              	.L44:
+ 570 0046 00BF     		.align	2
+ 571              	.L43:
+ 572 0048 00000000 		.word	hi2c1
+ 573 004c 00540040 		.word	1073763328
+ 574 0050 140D1000 		.word	1051924
+ 576              		.section	.text.MX_LPUART1_UART_Init,"ax",%progbits
+ 577              		.align	1
+ 578              		.syntax unified
+ 579              		.thumb
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 11
+
+
+ 580              		.thumb_func
+ 582              	MX_LPUART1_UART_Init:
+ 583              		@ args = 0, pretend = 0, frame = 0
+ 584              		@ frame_needed = 0, uses_anonymous_args = 0
+ 585 0000 08B5     		push	{r3, lr}
+ 586 0002 1548     		ldr	r0, .L55
+ 587 0004 154B     		ldr	r3, .L55+4
+ 588 0006 0360     		str	r3, [r0]
+ 589 0008 4FF4E133 		mov	r3, #115200
+ 590 000c 4360     		str	r3, [r0, #4]
+ 591 000e 0023     		movs	r3, #0
+ 592 0010 8360     		str	r3, [r0, #8]
+ 593 0012 C360     		str	r3, [r0, #12]
+ 594 0014 0361     		str	r3, [r0, #16]
+ 595 0016 0C22     		movs	r2, #12
+ 596 0018 4261     		str	r2, [r0, #20]
+ 597 001a 8361     		str	r3, [r0, #24]
+ 598 001c 0362     		str	r3, [r0, #32]
+ 599 001e 4362     		str	r3, [r0, #36]
+ 600 0020 8362     		str	r3, [r0, #40]
+ 601 0022 4366     		str	r3, [r0, #100]
+ 602 0024 FFF7FEFF 		bl	HAL_UART_Init
+ 603 0028 70B9     		cbnz	r0, .L51
+ 604 002a 0146     		mov	r1, r0
+ 605 002c 0A48     		ldr	r0, .L55
+ 606 002e FFF7FEFF 		bl	HAL_UARTEx_SetTxFifoThreshold
+ 607 0032 58B9     		cbnz	r0, .L52
+ 608 0034 0146     		mov	r1, r0
+ 609 0036 0848     		ldr	r0, .L55
+ 610 0038 FFF7FEFF 		bl	HAL_UARTEx_SetRxFifoThreshold
+ 611 003c 40B9     		cbnz	r0, .L53
+ 612 003e 0648     		ldr	r0, .L55
+ 613 0040 FFF7FEFF 		bl	HAL_UARTEx_DisableFifoMode
+ 614 0044 30B9     		cbnz	r0, .L54
+ 615 0046 08BD     		pop	{r3, pc}
+ 616              	.L51:
+ 617 0048 FFF7FEFF 		bl	Error_Handler
+ 618              	.L52:
+ 619 004c FFF7FEFF 		bl	Error_Handler
+ 620              	.L53:
+ 621 0050 FFF7FEFF 		bl	Error_Handler
+ 622              	.L54:
+ 623 0054 FFF7FEFF 		bl	Error_Handler
+ 624              	.L56:
+ 625              		.align	2
+ 626              	.L55:
+ 627 0058 00000000 		.word	hlpuart1
+ 628 005c 00800040 		.word	1073774592
+ 630              		.section	.text.MX_TIM2_Init,"ax",%progbits
+ 631              		.align	1
+ 632              		.syntax unified
+ 633              		.thumb
+ 634              		.thumb_func
+ 636              	MX_TIM2_Init:
+ 637              		@ args = 0, pretend = 0, frame = 72
+ 638              		@ frame_needed = 0, uses_anonymous_args = 0
+ 639 0000 00B5     		push	{lr}
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 12
+
+
+ 640 0002 93B0     		sub	sp, sp, #76
+ 641 0004 0023     		movs	r3, #0
+ 642 0006 0E93     		str	r3, [sp, #56]
+ 643 0008 0F93     		str	r3, [sp, #60]
+ 644 000a 1093     		str	r3, [sp, #64]
+ 645 000c 1193     		str	r3, [sp, #68]
+ 646 000e 0B93     		str	r3, [sp, #44]
+ 647 0010 0C93     		str	r3, [sp, #48]
+ 648 0012 0D93     		str	r3, [sp, #52]
+ 649 0014 0793     		str	r3, [sp, #28]
+ 650 0016 0893     		str	r3, [sp, #32]
+ 651 0018 0993     		str	r3, [sp, #36]
+ 652 001a 0A93     		str	r3, [sp, #40]
+ 653 001c 0093     		str	r3, [sp]
+ 654 001e 0193     		str	r3, [sp, #4]
+ 655 0020 0293     		str	r3, [sp, #8]
+ 656 0022 0393     		str	r3, [sp, #12]
+ 657 0024 0493     		str	r3, [sp, #16]
+ 658 0026 0593     		str	r3, [sp, #20]
+ 659 0028 0693     		str	r3, [sp, #24]
+ 660 002a 2648     		ldr	r0, .L73
+ 661 002c 4FF08042 		mov	r2, #1073741824
+ 662 0030 0260     		str	r2, [r0]
+ 663 0032 4360     		str	r3, [r0, #4]
+ 664 0034 8360     		str	r3, [r0, #8]
+ 665 0036 4FF0FF32 		mov	r2, #-1
+ 666 003a C260     		str	r2, [r0, #12]
+ 667 003c 0361     		str	r3, [r0, #16]
+ 668 003e 8361     		str	r3, [r0, #24]
+ 669 0040 FFF7FEFF 		bl	HAL_TIM_Base_Init
+ 670 0044 0028     		cmp	r0, #0
+ 671 0046 2ED1     		bne	.L66
+ 672 0048 4FF48053 		mov	r3, #4096
+ 673 004c 0E93     		str	r3, [sp, #56]
+ 674 004e 0EA9     		add	r1, sp, #56
+ 675 0050 1C48     		ldr	r0, .L73
+ 676 0052 FFF7FEFF 		bl	HAL_TIM_ConfigClockSource
+ 677 0056 40BB     		cbnz	r0, .L67
+ 678 0058 1A48     		ldr	r0, .L73
+ 679 005a FFF7FEFF 		bl	HAL_TIM_IC_Init
+ 680 005e 30BB     		cbnz	r0, .L68
+ 681 0060 1848     		ldr	r0, .L73
+ 682 0062 FFF7FEFF 		bl	HAL_TIM_PWM_Init
+ 683 0066 20BB     		cbnz	r0, .L69
+ 684 0068 0B90     		str	r0, [sp, #44]
+ 685 006a 0D90     		str	r0, [sp, #52]
+ 686 006c 0BA9     		add	r1, sp, #44
+ 687 006e 1548     		ldr	r0, .L73
+ 688 0070 FFF7FEFF 		bl	HAL_TIMEx_MasterConfigSynchronization
+ 689 0074 F8B9     		cbnz	r0, .L70
+ 690 0076 0246     		mov	r2, r0
+ 691 0078 0790     		str	r0, [sp, #28]
+ 692 007a 0123     		movs	r3, #1
+ 693 007c 0893     		str	r3, [sp, #32]
+ 694 007e 0990     		str	r0, [sp, #36]
+ 695 0080 0A90     		str	r0, [sp, #40]
+ 696 0082 07A9     		add	r1, sp, #28
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 13
+
+
+ 697 0084 0F48     		ldr	r0, .L73
+ 698 0086 FFF7FEFF 		bl	HAL_TIM_IC_ConfigChannel
+ 699 008a B0B9     		cbnz	r0, .L71
+ 700 008c 6023     		movs	r3, #96
+ 701 008e 0093     		str	r3, [sp]
+ 702 0090 0190     		str	r0, [sp, #4]
+ 703 0092 0290     		str	r0, [sp, #8]
+ 704 0094 0490     		str	r0, [sp, #16]
+ 705 0096 0822     		movs	r2, #8
+ 706 0098 6946     		mov	r1, sp
+ 707 009a 0A48     		ldr	r0, .L73
+ 708 009c FFF7FEFF 		bl	HAL_TIM_PWM_ConfigChannel
+ 709 00a0 68B9     		cbnz	r0, .L72
+ 710 00a2 13B0     		add	sp, sp, #76
+ 711              		@ sp needed
+ 712 00a4 00BD     		pop	{pc}
+ 713              	.L66:
+ 714 00a6 FFF7FEFF 		bl	Error_Handler
+ 715              	.L67:
+ 716 00aa FFF7FEFF 		bl	Error_Handler
+ 717              	.L68:
+ 718 00ae FFF7FEFF 		bl	Error_Handler
+ 719              	.L69:
+ 720 00b2 FFF7FEFF 		bl	Error_Handler
+ 721              	.L70:
+ 722 00b6 FFF7FEFF 		bl	Error_Handler
+ 723              	.L71:
+ 724 00ba FFF7FEFF 		bl	Error_Handler
+ 725              	.L72:
+ 726 00be FFF7FEFF 		bl	Error_Handler
+ 727              	.L74:
+ 728 00c2 00BF     		.align	2
+ 729              	.L73:
+ 730 00c4 00000000 		.word	htim2
+ 732              		.section	.text.SystemClock_Config,"ax",%progbits
+ 733              		.align	1
+ 734              		.global	SystemClock_Config
+ 735              		.syntax unified
+ 736              		.thumb
+ 737              		.thumb_func
+ 739              	SystemClock_Config:
+ 740              		@ args = 0, pretend = 0, frame = 88
+ 741              		@ frame_needed = 0, uses_anonymous_args = 0
+ 742 0000 00B5     		push	{lr}
+ 743 0002 97B0     		sub	sp, sp, #92
+ 744 0004 4422     		movs	r2, #68
+ 745 0006 0021     		movs	r1, #0
+ 746 0008 05A8     		add	r0, sp, #20
+ 747 000a FFF7FEFF 		bl	memset
+ 748 000e 0023     		movs	r3, #0
+ 749 0010 0093     		str	r3, [sp]
+ 750 0012 0193     		str	r3, [sp, #4]
+ 751 0014 0293     		str	r3, [sp, #8]
+ 752 0016 0393     		str	r3, [sp, #12]
+ 753 0018 0493     		str	r3, [sp, #16]
+ 754 001a 4FF40070 		mov	r0, #512
+ 755 001e FFF7FEFF 		bl	HAL_PWREx_ControlVoltageScaling
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 14
+
+
+ 756 0022 C0B9     		cbnz	r0, .L80
+ 757 0024 1023     		movs	r3, #16
+ 758 0026 0593     		str	r3, [sp, #20]
+ 759 0028 0123     		movs	r3, #1
+ 760 002a 0B93     		str	r3, [sp, #44]
+ 761 002c 0C90     		str	r0, [sp, #48]
+ 762 002e 6022     		movs	r2, #96
+ 763 0030 0D92     		str	r2, [sp, #52]
+ 764 0032 0F90     		str	r0, [sp, #60]
+ 765 0034 05A8     		add	r0, sp, #20
+ 766 0036 FFF7FEFF 		bl	HAL_RCC_OscConfig
+ 767 003a 70B9     		cbnz	r0, .L81
+ 768 003c 0F23     		movs	r3, #15
+ 769 003e 0093     		str	r3, [sp]
+ 770 0040 0146     		mov	r1, r0
+ 771 0042 0190     		str	r0, [sp, #4]
+ 772 0044 0290     		str	r0, [sp, #8]
+ 773 0046 0390     		str	r0, [sp, #12]
+ 774 0048 0490     		str	r0, [sp, #16]
+ 775 004a 6846     		mov	r0, sp
+ 776 004c FFF7FEFF 		bl	HAL_RCC_ClockConfig
+ 777 0050 28B9     		cbnz	r0, .L82
+ 778 0052 17B0     		add	sp, sp, #92
+ 779              		@ sp needed
+ 780 0054 00BD     		pop	{pc}
+ 781              	.L80:
+ 782 0056 FFF7FEFF 		bl	Error_Handler
+ 783              	.L81:
+ 784 005a FFF7FEFF 		bl	Error_Handler
+ 785              	.L82:
+ 786 005e FFF7FEFF 		bl	Error_Handler
+ 788              		.section	.rodata.main.str1.4,"aMS",%progbits,1
+ 789              		.align	2
+ 790              	.LC2:
+ 791 0000 54686520 		.ascii	"The pressure is \000"
+ 791      70726573 
+ 791      73757265 
+ 791      20697320 
+ 791      00
+ 792 0011 000000   		.align	2
+ 793              	.LC3:
+ 794 0014 54686520 		.ascii	"The humidity is \000"
+ 794      68756D69 
+ 794      64697479 
+ 794      20697320 
+ 794      00
+ 795 0025 000000   		.align	2
+ 796              	.LC4:
+ 797 0028 54686520 		.ascii	"The temperature is \000"
+ 797      74656D70 
+ 797      65726174 
+ 797      75726520 
+ 797      69732000 
+ 798              		.align	2
+ 799              	.LC5:
+ 800 003c 54686520 		.ascii	"The gas reading is \000"
+ 800      67617320 
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 15
+
+
+ 800      72656164 
+ 800      696E6720 
+ 800      69732000 
+ 801              		.section	.text.main,"ax",%progbits
+ 802              		.align	1
+ 803              		.global	main
+ 804              		.syntax unified
+ 805              		.thumb
+ 806              		.thumb_func
+ 808              	main:
+ 809              		@ args = 0, pretend = 0, frame = 8
+ 810              		@ frame_needed = 0, uses_anonymous_args = 0
+ 811 0000 70B5     		push	{r4, r5, r6, lr}
+ 812 0002 88B0     		sub	sp, sp, #32
+ 813 0004 FFF7FEFF 		bl	HAL_Init
+ 814 0008 FFF7FEFF 		bl	SystemClock_Config
+ 815 000c FFF7FEFF 		bl	MX_GPIO_Init
+ 816 0010 FFF7FEFF 		bl	MX_DMA_Init
+ 817 0014 FFF7FEFF 		bl	MX_I2C1_Init
+ 818 0018 FFF7FEFF 		bl	MX_LPUART1_UART_Init
+ 819 001c FFF7FEFF 		bl	MX_TIM2_Init
+ 820 0020 284A     		ldr	r2, .L88
+ 821 0022 0021     		movs	r1, #0
+ 822 0024 2848     		ldr	r0, .L88+4
+ 823 0026 FFF7FEFF 		bl	osThreadNew
+ 824 002a 284B     		ldr	r3, .L88+8
+ 825 002c 1860     		str	r0, [r3]
+ 826 002e 284A     		ldr	r2, .L88+12
+ 827 0030 0021     		movs	r1, #0
+ 828 0032 2848     		ldr	r0, .L88+16
+ 829 0034 FFF7FEFF 		bl	osThreadNew
+ 830 0038 274B     		ldr	r3, .L88+20
+ 831 003a 1860     		str	r0, [r3]
+ 832              	.L86:
+ 833 003c 0C20     		movs	r0, #12
+ 834 003e FFF7FEFF 		bl	malloc
+ 835 0042 0446     		mov	r4, r0
+ 836 0044 254D     		ldr	r5, .L88+24
+ 837 0046 264E     		ldr	r6, .L88+28
+ 838 0048 EC46     		mov	ip, sp
+ 839 004a 05F10C0E 		add	lr, r5, #12
+ 840 004e BEE80F00 		ldmia	lr!, {r0, r1, r2, r3}
+ 841 0052 ACE80F00 		stmia	ip!, {r0, r1, r2, r3}
+ 842 0056 DEF80030 		ldr	r3, [lr]
+ 843 005a ACF80030 		strh	r3, [ip]	@ movhi
+ 844 005e 95E80E00 		ldm	r5, {r1, r2, r3}
+ 845 0062 3046     		mov	r0, r6
+ 846 0064 FFF7FEFF 		bl	bme_init
+ 847 0068 2146     		mov	r1, r4
+ 848 006a 3046     		mov	r0, r6
+ 849 006c FFF7FEFF 		bl	read_data
+ 850 0070 1C4D     		ldr	r5, .L88+32
+ 851 0072 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
+ 852 0074 0022     		movs	r2, #0
+ 853 0076 1C49     		ldr	r1, .L88+36
+ 854 0078 2846     		mov	r0, r5
+ 855 007a FFF7FEFF 		bl	print_data
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 16
+
+
+ 856 007e 237A     		ldrb	r3, [r4, #8]	@ zero_extendqisi2
+ 857 0080 0022     		movs	r2, #0
+ 858 0082 1A49     		ldr	r1, .L88+40
+ 859 0084 2846     		mov	r0, r5
+ 860 0086 FFF7FEFF 		bl	print_data
+ 861 008a 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 862 008c 0022     		movs	r2, #0
+ 863 008e 1849     		ldr	r1, .L88+44
+ 864 0090 2846     		mov	r0, r5
+ 865 0092 FFF7FEFF 		bl	print_data
+ 866 0096 A37A     		ldrb	r3, [r4, #10]	@ zero_extendqisi2
+ 867 0098 0022     		movs	r2, #0
+ 868 009a 1649     		ldr	r1, .L88+48
+ 869 009c 2846     		mov	r0, r5
+ 870 009e FFF7FEFF 		bl	print_data
+ 871 00a2 8021     		movs	r1, #128
+ 872 00a4 1448     		ldr	r0, .L88+52
+ 873 00a6 FFF7FEFF 		bl	HAL_GPIO_TogglePin
+ 874 00aa 0023     		movs	r3, #0
+ 875 00ac 0793     		str	r3, [sp, #28]
+ 876              	.L84:
+ 877 00ae 079A     		ldr	r2, [sp, #28]
+ 878 00b0 124B     		ldr	r3, .L88+56
+ 879 00b2 9A42     		cmp	r2, r3
+ 880 00b4 C2DC     		bgt	.L86
+ 881 00b6 079B     		ldr	r3, [sp, #28]
+ 882 00b8 0133     		adds	r3, r3, #1
+ 883 00ba 0793     		str	r3, [sp, #28]
+ 884 00bc 079B     		ldr	r3, [sp, #28]
+ 885 00be 0133     		adds	r3, r3, #1
+ 886 00c0 0793     		str	r3, [sp, #28]
+ 887 00c2 F4E7     		b	.L84
+ 888              	.L89:
+ 889              		.align	2
+ 890              	.L88:
+ 891 00c4 00000000 		.word	task_1_attributes
+ 892 00c8 00000000 		.word	start_task_1
+ 893 00cc 00000000 		.word	task_1Handle
+ 894 00d0 00000000 		.word	task_2_attributes
+ 895 00d4 00000000 		.word	start_task_2
+ 896 00d8 00000000 		.word	task_2Handle
+ 897 00dc 00000000 		.word	QUICK_START_FORCED
+ 898 00e0 00000000 		.word	hi2c1
+ 899 00e4 00000000 		.word	hlpuart1
+ 900 00e8 00000000 		.word	.LC2
+ 901 00ec 14000000 		.word	.LC3
+ 902 00f0 28000000 		.word	.LC4
+ 903 00f4 3C000000 		.word	.LC5
+ 904 00f8 00040048 		.word	1207960576
+ 905 00fc 3F420F00 		.word	999999
+ 907              		.global	task_2_attributes
+ 908              		.section	.rodata.str1.4,"aMS",%progbits,1
+ 909              		.align	2
+ 910              	.LC6:
+ 911 0000 7461736B 		.ascii	"task_2\000"
+ 911      5F3200
+ 912              		.section	.rodata.task_2_attributes,"a"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 17
+
+
+ 913              		.align	2
+ 916              	task_2_attributes:
+ 917 0000 00000000 		.word	.LC6
+ 918 0004 00000000 		.space	16
+ 918      00000000 
+ 918      00000000 
+ 918      00000000 
+ 919 0014 00020000 		.word	512
+ 920 0018 08000000 		.word	8
+ 921 001c 00000000 		.space	8
+ 921      00000000 
+ 922              		.global	task_2Handle
+ 923              		.section	.bss.task_2Handle,"aw",%nobits
+ 924              		.align	2
+ 927              	task_2Handle:
+ 928 0000 00000000 		.space	4
+ 929              		.global	task_1_attributes
+ 930              		.section	.rodata.str1.4
+ 931 0007 00       		.align	2
+ 932              	.LC7:
+ 933 0008 7461736B 		.ascii	"task_1\000"
+ 933      5F3100
+ 934              		.section	.rodata.task_1_attributes,"a"
+ 935              		.align	2
+ 938              	task_1_attributes:
+ 939 0000 08000000 		.word	.LC7
+ 940 0004 00000000 		.space	16
+ 940      00000000 
+ 940      00000000 
+ 940      00000000 
+ 941 0014 00020000 		.word	512
+ 942 0018 18000000 		.word	24
+ 943 001c 00000000 		.space	8
+ 943      00000000 
+ 944              		.global	task_1Handle
+ 945              		.section	.bss.task_1Handle,"aw",%nobits
+ 946              		.align	2
+ 949              	task_1Handle:
+ 950 0000 00000000 		.space	4
+ 951              		.global	hdma_dma_generator0
+ 952              		.section	.bss.hdma_dma_generator0,"aw",%nobits
+ 953              		.align	2
+ 956              	hdma_dma_generator0:
+ 957 0000 00000000 		.space	96
+ 957      00000000 
+ 957      00000000 
+ 957      00000000 
+ 957      00000000 
+ 958              		.global	htim2
+ 959              		.section	.bss.htim2,"aw",%nobits
+ 960              		.align	2
+ 963              	htim2:
+ 964 0000 00000000 		.space	76
+ 964      00000000 
+ 964      00000000 
+ 964      00000000 
+ 964      00000000 
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 18
+
+
+ 965              		.global	hlpuart1
+ 966              		.section	.bss.hlpuart1,"aw",%nobits
+ 967              		.align	2
+ 970              	hlpuart1:
+ 971 0000 00000000 		.space	148
+ 971      00000000 
+ 971      00000000 
+ 971      00000000 
+ 971      00000000 
+ 972              		.global	hi2c1
+ 973              		.section	.bss.hi2c1,"aw",%nobits
+ 974              		.align	2
+ 977              	hi2c1:
+ 978 0000 00000000 		.space	84
+ 978      00000000 
+ 978      00000000 
+ 978      00000000 
+ 978      00000000 
+ 979              		.section	.rodata.QUICK_START_FORCED,"a"
+ 980              		.align	2
+ 983              	QUICK_START_FORCED:
+ 984 0000 00       		.byte	0
+ 985 0001 00       		.byte	0
+ 986 0002 02       		.byte	2
+ 987 0003 01       		.byte	1
+ 988 0004 72       		.byte	114
+ 989 0005 02       		.byte	2
+ 990 0006 07       		.byte	7
+ 991 0007 15       		.byte	21
+ 992 0008 74       		.byte	116
+ 993 0009 00       		.byte	0
+ 994 000a 07       		.byte	7
+ 995 000b 59       		.byte	89
+ 996 000c 64       		.byte	100
+ 997 000d 00       		.byte	0
+ 998 000e 07       		.byte	7
+ 999 000f 00       		.space	1
+ 1000 0010 5A       		.byte	90
+ 1001 0011 00       		.byte	0
+ 1002 0012 03       		.byte	3
+ 1003 0013 00       		.byte	0
+ 1004 0014 71       		.byte	113
+ 1005 0015 05       		.byte	5
+ 1006 0016 05       		.byte	5
+ 1007 0017 01       		.byte	1
+ 1008 0018 71       		.byte	113
+ 1009 0019 00       		.space	1
+ 1010 001a 2C01     		.short	300
+ 1011 001c 19       		.byte	25
+ 1012 001d 00       		.space	1
+ 1013              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 19
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 main.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:18     .text.MX_GPIO_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:23     .text.MX_GPIO_Init:00000000 MX_GPIO_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:326    .text.MX_GPIO_Init:000002e4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:333    .text.MX_GPIO_Init:000002fc $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:352    .text.MX_GPIO_Init:00000324 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:355    .rodata.start_task_1.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:362    .text.start_task_1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:368    .text.start_task_1:00000000 start_task_1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:400    .text.start_task_1:00000038 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:970    .bss.hlpuart1:00000000 hlpuart1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:405    .text.start_task_2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:411    .text.start_task_2:00000000 start_task_2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:426    .text.start_task_2:00000014 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:429    .text.HAL_TIM_PeriodElapsedCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:435    .text.HAL_TIM_PeriodElapsedCallback:00000000 HAL_TIM_PeriodElapsedCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:451    .text.HAL_TIM_PeriodElapsedCallback:00000014 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:454    .text.Error_Handler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:460    .text.Error_Handler:00000000 Error_Handler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:475    .text.MX_DMA_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:480    .text.MX_DMA_Init:00000000 MX_DMA_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:524    .text.MX_DMA_Init:00000054 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:956    .bss.hdma_dma_generator0:00000000 hdma_dma_generator0
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:529    .text.MX_I2C1_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:534    .text.MX_I2C1_Init:00000000 MX_I2C1_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:572    .text.MX_I2C1_Init:00000048 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:977    .bss.hi2c1:00000000 hi2c1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:577    .text.MX_LPUART1_UART_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:582    .text.MX_LPUART1_UART_Init:00000000 MX_LPUART1_UART_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:627    .text.MX_LPUART1_UART_Init:00000058 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:631    .text.MX_TIM2_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:636    .text.MX_TIM2_Init:00000000 MX_TIM2_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:730    .text.MX_TIM2_Init:000000c4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:963    .bss.htim2:00000000 htim2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:733    .text.SystemClock_Config:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:739    .text.SystemClock_Config:00000000 SystemClock_Config
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:789    .rodata.main.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:802    .text.main:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:808    .text.main:00000000 main
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:891    .text.main:000000c4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:938    .rodata.task_1_attributes:00000000 task_1_attributes
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:949    .bss.task_1Handle:00000000 task_1Handle
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:916    .rodata.task_2_attributes:00000000 task_2_attributes
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:927    .bss.task_2Handle:00000000 task_2Handle
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:983    .rodata.QUICK_START_FORCED:00000000 QUICK_START_FORCED
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:909    .rodata.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:913    .rodata.task_2_attributes:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:924    .bss.task_2Handle:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:935    .rodata.task_1_attributes:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:946    .bss.task_1Handle:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:953    .bss.hdma_dma_generator0:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:960    .bss.htim2:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:967    .bss.hlpuart1:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:974    .bss.hi2c1:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s:980    .rodata.QUICK_START_FORCED:00000000 $d
+
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cceenlYx.s 			page 20
+
+
+UNDEFINED SYMBOLS
+HAL_PWREx_EnableVddIO2
+HAL_GPIO_WritePin
+HAL_GPIO_Init
+print
+osDelay
+HAL_GPIO_TogglePin
+HAL_IncTick
+HAL_DMA_Init
+HAL_I2C_Init
+HAL_I2CEx_ConfigAnalogFilter
+HAL_I2CEx_ConfigDigitalFilter
+HAL_UART_Init
+HAL_UARTEx_SetTxFifoThreshold
+HAL_UARTEx_SetRxFifoThreshold
+HAL_UARTEx_DisableFifoMode
+HAL_TIM_Base_Init
+HAL_TIM_ConfigClockSource
+HAL_TIM_IC_Init
+HAL_TIM_PWM_Init
+HAL_TIMEx_MasterConfigSynchronization
+HAL_TIM_IC_ConfigChannel
+HAL_TIM_PWM_ConfigChannel
+memset
+HAL_PWREx_ControlVoltageScaling
+HAL_RCC_OscConfig
+HAL_RCC_ClockConfig
+HAL_Init
+osThreadNew
+malloc
+bme_init
+read_data
+print_data

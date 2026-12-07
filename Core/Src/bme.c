@@ -3,6 +3,9 @@
 
 #define RES_HEAT_RANGE_OFFSET (4)
 #define RES_HEAT_RANGE_BITMASK (3U << RES_HEAT_RANGE_OFFSET)
+#define GAS_MEASURE_BIT_POSITION (6)
+#define NEW_DATA_BIT_POSITION (7)
+#define I2C_BME_DATA_BURST_READ (17)
 
 static void i2c_read(I2C_HandleTypeDef *hi2c1, bme_register_e bme_reg, uint8_t* data, uint16_t len) {
     HAL_I2C_Mem_Read(hi2c1, (uint16_t)(BME_CHIP << 1U), (uint16_t)(bme_reg), I2C_MEMADD_SIZE_8BIT, data, len, HAL_MAX_DELAY);
@@ -141,6 +144,53 @@ bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings) {
 
     /* RUN GAS */
     configure_reg(hi2c1, run_gas.data, run_gas.reg, run_gas.start_bit, run_gas.end_bit);
+
+    return true;
+}
+
+bool read_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data) {
+
+#define MEASURE_STATUS_BYTE_INDEX       (0)
+#define PRESSURE_BYTE_INDEX_START       (2)
+#define TEMP_BYTE_INDEX_START           (5)
+#define HUMID_BYTE_INDEX_START          (8)
+#define GAS_BYTE_INDEX_START            (15)
+
+    // check that you can read data
+    uint8_t* bme_data = malloc(I2C_BME_DATA_BURST_READ);
+    i2c_read(hi2c1, MEASURE_STATUS, bme_data, I2C_BME_DATA_BURST_READ);
+
+    // create the bitmask
+    bool gas_measure_flag = get_bit_flag(GAS_MEASURE_BIT_POSITION, bme_data[MEASURE_STATUS_BYTE_INDEX]);
+    bool data_ready_flag = get_bit_flag(NEW_DATA_BIT_POSITION, bme_data[MEASURE_STATUS_BYTE_INDEX]);
+
+    // condition for doing burst
+    bool new_data_available = gas_measure_flag & data_ready_flag;
+
+    if (!new_data_available) {
+        return false;
+    }
+
+    // parse data
+
+    uint32_t pressure_reading_msb = (uint32_t)(bme_data[PRESSURE_BYTE_INDEX_START]);
+    uint32_t pressure_reading_lsb = (uint32_t)(bme_data[PRESSURE_BYTE_INDEX_START + 1]);
+    uint32_t pressure_reading_xlsb = (uint32_t)(bme_data[PRESSURE_BYTE_INDEX_START + 2]);
+    uint32_t temp_reading_msb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START]);
+    uint32_t temp_reading_lsb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START + 1]);
+    uint32_t temp_reading_xlsb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START + 2]);
+    uint16_t humid_reading_msb = (uint16_t)(bme_data[HUMID_BYTE_INDEX_START]);
+    uint16_t humid_reading_lsb = (uint16_t)(bme_data[HUMID_BYTE_INDEX_START + 1]);
+    uint16_t gas_reading_msb = (uint16_t)(bme_data[GAS_BYTE_INDEX_START]);
+    uint16_t gas_reading_lsb = (uint16_t)(bme_data[GAS_BYTE_INDEX_START + 1]);
+
+    data->pressure_reading = (pressure_reading_msb << (ONE_BYTE + HALF_BYTE)) | (pressure_reading_lsb << HALF_BYTE) | (pressure_reading_xlsb >> HALF_BYTE);
+    data->temp_reading = (temp_reading_msb << (ONE_BYTE + HALF_BYTE)) | (temp_reading_lsb << HALF_BYTE) | (temp_reading_xlsb >> HALF_BYTE);
+    data->humid_reading = (humid_reading_msb << ONE_BYTE) | (humid_reading_lsb);
+    data->gas_reading = (gas_reading_msb << 2) | (gas_reading_lsb >> (ONE_BYTE - 2));
+
+    // free pointer
+    free(bme_data);
 
     return true;
 }

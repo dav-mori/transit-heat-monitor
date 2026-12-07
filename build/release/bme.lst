@@ -1,0 +1,532 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"bme.c"
+  16              		.text
+  17              		.section	.text.i2c_read,"ax",%progbits
+  18              		.align	1
+  19              		.syntax unified
+  20              		.thumb
+  21              		.thumb_func
+  23              	i2c_read:
+  24              		@ args = 0, pretend = 0, frame = 0
+  25              		@ frame_needed = 0, uses_anonymous_args = 0
+  26 0000 00B5     		push	{lr}
+  27 0002 85B0     		sub	sp, sp, #20
+  28 0004 4FF0FF3C 		mov	ip, #-1
+  29 0008 CDF808C0 		str	ip, [sp, #8]
+  30 000c 0193     		str	r3, [sp, #4]
+  31 000e 0092     		str	r2, [sp]
+  32 0010 0123     		movs	r3, #1
+  33 0012 0A46     		mov	r2, r1
+  34 0014 EC21     		movs	r1, #236
+  35 0016 FFF7FEFF 		bl	HAL_I2C_Mem_Read
+  36 001a 05B0     		add	sp, sp, #20
+  37              		@ sp needed
+  38 001c 00BD     		pop	{pc}
+  40              		.section	.text.get_par_g1,"ax",%progbits
+  41              		.align	1
+  42              		.syntax unified
+  43              		.thumb
+  44              		.thumb_func
+  46              	get_par_g1:
+  47              		@ args = 0, pretend = 0, frame = 0
+  48              		@ frame_needed = 0, uses_anonymous_args = 0
+  49 0000 38B5     		push	{r3, r4, r5, lr}
+  50 0002 0546     		mov	r5, r0
+  51 0004 0120     		movs	r0, #1
+  52 0006 FFF7FEFF 		bl	malloc
+  53 000a 0446     		mov	r4, r0
+  54 000c 0123     		movs	r3, #1
+  55 000e 0246     		mov	r2, r0
+  56 0010 ED21     		movs	r1, #237
+  57 0012 2846     		mov	r0, r5
+  58 0014 FFF7FEFF 		bl	i2c_read
+  59 0018 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
+  60 001a 1D46     		mov	r5, r3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 2
+
+
+  61 001c 2046     		mov	r0, r4
+  62 001e FFF7FEFF 		bl	free
+  63 0022 2846     		mov	r0, r5
+  64 0024 38BD     		pop	{r3, r4, r5, pc}
+  66              		.section	.text.get_par_g2,"ax",%progbits
+  67              		.align	1
+  68              		.syntax unified
+  69              		.thumb
+  70              		.thumb_func
+  72              	get_par_g2:
+  73              		@ args = 0, pretend = 0, frame = 0
+  74              		@ frame_needed = 0, uses_anonymous_args = 0
+  75 0000 70B5     		push	{r4, r5, r6, lr}
+  76 0002 0546     		mov	r5, r0
+  77 0004 0120     		movs	r0, #1
+  78 0006 FFF7FEFF 		bl	malloc
+  79 000a 0446     		mov	r4, r0
+  80 000c 0123     		movs	r3, #1
+  81 000e 0246     		mov	r2, r0
+  82 0010 EB21     		movs	r1, #235
+  83 0012 2846     		mov	r0, r5
+  84 0014 FFF7FEFF 		bl	i2c_read
+  85 0018 2678     		ldrb	r6, [r4]	@ zero_extendqisi2
+  86 001a 2046     		mov	r0, r4
+  87 001c FFF7FEFF 		bl	free
+  88 0020 0120     		movs	r0, #1
+  89 0022 FFF7FEFF 		bl	malloc
+  90 0026 0446     		mov	r4, r0
+  91 0028 0123     		movs	r3, #1
+  92 002a 0246     		mov	r2, r0
+  93 002c EC21     		movs	r1, #236
+  94 002e 2846     		mov	r0, r5
+  95 0030 FFF7FEFF 		bl	i2c_read
+  96 0034 2578     		ldrb	r5, [r4]	@ zero_extendqisi2
+  97 0036 2046     		mov	r0, r4
+  98 0038 FFF7FEFF 		bl	free
+  99 003c 45EA0620 		orr	r0, r5, r6, lsl #8
+ 100 0040 70BD     		pop	{r4, r5, r6, pc}
+ 102              		.section	.text.get_par_g3,"ax",%progbits
+ 103              		.align	1
+ 104              		.syntax unified
+ 105              		.thumb
+ 106              		.thumb_func
+ 108              	get_par_g3:
+ 109              		@ args = 0, pretend = 0, frame = 0
+ 110              		@ frame_needed = 0, uses_anonymous_args = 0
+ 111 0000 38B5     		push	{r3, r4, r5, lr}
+ 112 0002 0546     		mov	r5, r0
+ 113 0004 0120     		movs	r0, #1
+ 114 0006 FFF7FEFF 		bl	malloc
+ 115 000a 0446     		mov	r4, r0
+ 116 000c 0123     		movs	r3, #1
+ 117 000e 0246     		mov	r2, r0
+ 118 0010 EE21     		movs	r1, #238
+ 119 0012 2846     		mov	r0, r5
+ 120 0014 FFF7FEFF 		bl	i2c_read
+ 121 0018 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 3
+
+
+ 122 001a 1D46     		mov	r5, r3
+ 123 001c 2046     		mov	r0, r4
+ 124 001e FFF7FEFF 		bl	free
+ 125 0022 68B2     		sxtb	r0, r5
+ 126 0024 38BD     		pop	{r3, r4, r5, pc}
+ 128              		.section	.text.get_res_heat_range,"ax",%progbits
+ 129              		.align	1
+ 130              		.syntax unified
+ 131              		.thumb
+ 132              		.thumb_func
+ 134              	get_res_heat_range:
+ 135              		@ args = 0, pretend = 0, frame = 0
+ 136              		@ frame_needed = 0, uses_anonymous_args = 0
+ 137 0000 38B5     		push	{r3, r4, r5, lr}
+ 138 0002 0546     		mov	r5, r0
+ 139 0004 0120     		movs	r0, #1
+ 140 0006 FFF7FEFF 		bl	malloc
+ 141 000a 0446     		mov	r4, r0
+ 142 000c 0123     		movs	r3, #1
+ 143 000e 0246     		mov	r2, r0
+ 144 0010 0221     		movs	r1, #2
+ 145 0012 2846     		mov	r0, r5
+ 146 0014 FFF7FEFF 		bl	i2c_read
+ 147 0018 2578     		ldrb	r5, [r4]	@ zero_extendqisi2
+ 148 001a 2046     		mov	r0, r4
+ 149 001c FFF7FEFF 		bl	free
+ 150 0020 C5F30110 		ubfx	r0, r5, #4, #2
+ 151 0024 38BD     		pop	{r3, r4, r5, pc}
+ 153              		.section	.text.get_res_heat_value,"ax",%progbits
+ 154              		.align	1
+ 155              		.syntax unified
+ 156              		.thumb
+ 157              		.thumb_func
+ 159              	get_res_heat_value:
+ 160              		@ args = 0, pretend = 0, frame = 0
+ 161              		@ frame_needed = 0, uses_anonymous_args = 0
+ 162 0000 38B5     		push	{r3, r4, r5, lr}
+ 163 0002 0546     		mov	r5, r0
+ 164 0004 0120     		movs	r0, #1
+ 165 0006 FFF7FEFF 		bl	malloc
+ 166 000a 0446     		mov	r4, r0
+ 167 000c 0123     		movs	r3, #1
+ 168 000e 0246     		mov	r2, r0
+ 169 0010 0021     		movs	r1, #0
+ 170 0012 2846     		mov	r0, r5
+ 171 0014 FFF7FEFF 		bl	i2c_read
+ 172 0018 94F90030 		ldrsb	r3, [r4]
+ 173 001c 1D46     		mov	r5, r3
+ 174 001e 2046     		mov	r0, r4
+ 175 0020 FFF7FEFF 		bl	free
+ 176 0024 2846     		mov	r0, r5
+ 177 0026 38BD     		pop	{r3, r4, r5, pc}
+ 179              		.section	.text.calculate_res_heat,"ax",%progbits
+ 180              		.align	1
+ 181              		.syntax unified
+ 182              		.thumb
+ 183              		.thumb_func
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 4
+
+
+ 185              	calculate_res_heat:
+ 186              		@ args = 0, pretend = 0, frame = 0
+ 187              		@ frame_needed = 0, uses_anonymous_args = 0
+ 188 0000 2DE9F047 		push	{r4, r5, r6, r7, r8, r9, r10, lr}
+ 189 0004 0446     		mov	r4, r0
+ 190 0006 8A46     		mov	r10, r1
+ 191 0008 9146     		mov	r9, r2
+ 192 000a FFF7FEFF 		bl	get_par_g1
+ 193 000e 8046     		mov	r8, r0
+ 194 0010 2046     		mov	r0, r4
+ 195 0012 FFF7FEFF 		bl	get_par_g2
+ 196 0016 0746     		mov	r7, r0
+ 197 0018 2046     		mov	r0, r4
+ 198 001a FFF7FEFF 		bl	get_par_g3
+ 199 001e 0646     		mov	r6, r0
+ 200 0020 2046     		mov	r0, r4
+ 201 0022 FFF7FEFF 		bl	get_res_heat_range
+ 202 0026 0546     		mov	r5, r0
+ 203 0028 2046     		mov	r0, r4
+ 204 002a FFF7FEFF 		bl	get_res_heat_value
+ 205 002e 0346     		mov	r3, r0
+ 206 0030 3246     		mov	r2, r6
+ 207 0032 4C46     		mov	r4, r9
+ 208 0034 04FB02F2 		mul	r2, r4, r2
+ 209 0038 1C48     		ldr	r0, .L15
+ 210 003a 80FB0241 		smull	r4, r1, r0, r2
+ 211 003e D217     		asrs	r2, r2, #31
+ 212 0040 C2EBA10C 		rsb	ip, r2, r1, asr #2
+ 213 0044 08F54472 		add	r2, r8, #784
+ 214 0048 07F51631 		add	r1, r7, #153600
+ 215 004c 01F29911 		addw	r1, r1, #409
+ 216 0050 5446     		mov	r4, r10
+ 217 0052 01FB04F4 		mul	r4, r1, r4
+ 218 0056 2146     		mov	r1, r4
+ 219 0058 80FB04E4 		smull	lr, r4, r0, r4
+ 220 005c C917     		asrs	r1, r1, #31
+ 221 005e C1EBE401 		rsb	r1, r1, r4, asr #3
+ 222 0062 01F54811 		add	r1, r1, #3276800
+ 223 0066 80FB0140 		smull	r4, r0, r0, r1
+ 224 006a C917     		asrs	r1, r1, #31
+ 225 006c C1EBA001 		rsb	r1, r1, r0, asr #2
+ 226 0070 01FB02F2 		mul	r2, r1, r2
+ 227 0074 5210     		asrs	r2, r2, #1
+ 228 0076 02EB0C22 		add	r2, r2, ip, lsl #8
+ 229 007a 2946     		mov	r1, r5
+ 230 007c 0431     		adds	r1, r1, #4
+ 231 007e 92FBF1F0 		sdiv	r0, r2, r1
+ 232 0082 03EB8312 		add	r2, r3, r3, lsl #6
+ 233 0086 03EB4203 		add	r3, r3, r2, lsl #1
+ 234 008a 03F58033 		add	r3, r3, #65536
+ 235 008e 90FBF3F0 		sdiv	r0, r0, r3
+ 236 0092 FA38     		subs	r0, r0, #250
+ 237 0094 00EB0010 		add	r0, r0, r0, lsl #4
+ 238 0098 4000     		lsls	r0, r0, #1
+ 239 009a 3230     		adds	r0, r0, #50
+ 240 009c 044B     		ldr	r3, .L15+4
+ 241 009e A3FB0030 		umull	r3, r0, r3, r0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 5
+
+
+ 242 00a2 C0F34710 		ubfx	r0, r0, #5, #8
+ 243 00a6 BDE8F087 		pop	{r4, r5, r6, r7, r8, r9, r10, pc}
+ 244              	.L16:
+ 245 00aa 00BF     		.align	2
+ 246              	.L15:
+ 247 00ac 67666666 		.word	1717986919
+ 248 00b0 1F85EB51 		.word	1374389535
+ 250              		.section	.text.i2c_write,"ax",%progbits
+ 251              		.align	1
+ 252              		.syntax unified
+ 253              		.thumb
+ 254              		.thumb_func
+ 256              	i2c_write:
+ 257              		@ args = 0, pretend = 0, frame = 0
+ 258              		@ frame_needed = 0, uses_anonymous_args = 0
+ 259 0000 00B5     		push	{lr}
+ 260 0002 85B0     		sub	sp, sp, #20
+ 261 0004 4FF0FF3C 		mov	ip, #-1
+ 262 0008 CDF808C0 		str	ip, [sp, #8]
+ 263 000c 0193     		str	r3, [sp, #4]
+ 264 000e 0092     		str	r2, [sp]
+ 265 0010 0123     		movs	r3, #1
+ 266 0012 0A46     		mov	r2, r1
+ 267 0014 EC21     		movs	r1, #236
+ 268 0016 FFF7FEFF 		bl	HAL_I2C_Mem_Write
+ 269 001a 05B0     		add	sp, sp, #20
+ 270              		@ sp needed
+ 271 001c 00BD     		pop	{pc}
+ 273              		.section	.text.configure_reg,"ax",%progbits
+ 274              		.align	1
+ 275              		.syntax unified
+ 276              		.thumb
+ 277              		.thumb_func
+ 279              	configure_reg:
+ 280              		@ args = 4, pretend = 0, frame = 8
+ 281              		@ frame_needed = 0, uses_anonymous_args = 0
+ 282 0000 2DE9F041 		push	{r4, r5, r6, r7, r8, lr}
+ 283 0004 82B0     		sub	sp, sp, #8
+ 284 0006 0646     		mov	r6, r0
+ 285 0008 8846     		mov	r8, r1
+ 286 000a 1746     		mov	r7, r2
+ 287 000c 1C46     		mov	r4, r3
+ 288 000e 0120     		movs	r0, #1
+ 289 0010 FFF7FEFF 		bl	malloc
+ 290 0014 0546     		mov	r5, r0
+ 291 0016 0123     		movs	r3, #1
+ 292 0018 0246     		mov	r2, r0
+ 293 001a 3946     		mov	r1, r7
+ 294 001c 3046     		mov	r0, r6
+ 295 001e FFF7FEFF 		bl	i2c_read
+ 296 0022 2B78     		ldrb	r3, [r5]	@ zero_extendqisi2
+ 297 0024 8DF80730 		strb	r3, [sp, #7]
+ 298 0028 2846     		mov	r0, r5
+ 299 002a FFF7FEFF 		bl	free
+ 300 002e 9DF82010 		ldrb	r1, [sp, #32]	@ zero_extendqisi2
+ 301 0032 2046     		mov	r0, r4
+ 302 0034 FFF7FEFF 		bl	make_mask_u8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 6
+
+
+ 303 0038 6FEA000E 		mvn	lr, r0
+ 304 003c 4FFA8EFE 		sxtb	lr, lr
+ 305 0040 9DF807C0 		ldrb	ip, [sp, #7]	@ zero_extendqisi2
+ 306 0044 0CEA0E0C 		and	ip, ip, lr
+ 307 0048 8DF807C0 		strb	ip, [sp, #7]
+ 308 004c 4346     		mov	r3, r8
+ 309 004e A340     		lsls	r3, r3, r4
+ 310 0050 4CEA030C 		orr	ip, ip, r3
+ 311 0054 8DF807C0 		strb	ip, [sp, #7]
+ 312 0058 0123     		movs	r3, #1
+ 313 005a 0DF10702 		add	r2, sp, #7
+ 314 005e 3946     		mov	r1, r7
+ 315 0060 3046     		mov	r0, r6
+ 316 0062 FFF7FEFF 		bl	i2c_write
+ 317 0066 02B0     		add	sp, sp, #8
+ 318              		@ sp needed
+ 319 0068 BDE8F081 		pop	{r4, r5, r6, r7, r8, pc}
+ 321              		.section	.text.bme_init,"ax",%progbits
+ 322              		.align	1
+ 323              		.global	bme_init
+ 324              		.syntax unified
+ 325              		.thumb
+ 326              		.thumb_func
+ 328              	bme_init:
+ 329              		@ args = 36, pretend = 16, frame = 24
+ 330              		@ frame_needed = 0, uses_anonymous_args = 0
+ 331 0000 84B0     		sub	sp, sp, #16
+ 332 0002 70B5     		push	{r4, r5, r6, lr}
+ 333 0004 88B0     		sub	sp, sp, #32
+ 334 0006 0446     		mov	r4, r0
+ 335 0008 0DA8     		add	r0, sp, #52
+ 336 000a 80E80E00 		stm	r0, {r1, r2, r3}
+ 337 000e 0120     		movs	r0, #1
+ 338 0010 FFF7FEFF 		bl	malloc
+ 339 0014 0546     		mov	r5, r0
+ 340 0016 0123     		movs	r3, #1
+ 341 0018 0246     		mov	r2, r0
+ 342 001a D021     		movs	r1, #208
+ 343 001c 2046     		mov	r0, r4
+ 344 001e FFF7FEFF 		bl	i2c_read
+ 345 0022 2B78     		ldrb	r3, [r5]	@ zero_extendqisi2
+ 346 0024 612B     		cmp	r3, #97
+ 347 0026 05D0     		beq	.L25
+ 348 0028 0020     		movs	r0, #0
+ 349              	.L22:
+ 350 002a 08B0     		add	sp, sp, #32
+ 351              		@ sp needed
+ 352 002c BDE87040 		pop	{r4, r5, r6, lr}
+ 353 0030 04B0     		add	sp, sp, #16
+ 354 0032 7047     		bx	lr
+ 355              	.L25:
+ 356 0034 9DF85050 		ldrb	r5, [sp, #80]	@ zero_extendqisi2
+ 357 0038 BDF84E60 		ldrh	r6, [sp, #78]
+ 358 003c DDF83500 		ldr	r0, [sp, #53]	@ unaligned
+ 359 0040 0790     		str	r0, [sp, #28]
+ 360 0042 DDF83900 		ldr	r0, [sp, #57]	@ unaligned
+ 361 0046 0690     		str	r0, [sp, #24]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 7
+
+
+ 362 0048 DDF83D00 		ldr	r0, [sp, #61]	@ unaligned
+ 363 004c 0590     		str	r0, [sp, #20]
+ 364 004e DDF84100 		ldr	r0, [sp, #65]	@ unaligned
+ 365 0052 0490     		str	r0, [sp, #16]
+ 366 0054 DDF84500 		ldr	r0, [sp, #69]	@ unaligned
+ 367 0058 0390     		str	r0, [sp, #12]
+ 368 005a DDF84900 		ldr	r0, [sp, #73]	@ unaligned
+ 369 005e 0290     		str	r0, [sp, #8]
+ 370 0060 9DF81D30 		ldrb	r3, [sp, #29]	@ zero_extendqisi2
+ 371 0064 0093     		str	r3, [sp]
+ 372 0066 9DF81C30 		ldrb	r3, [sp, #28]	@ zero_extendqisi2
+ 373 006a 9DF81F20 		ldrb	r2, [sp, #31]	@ zero_extendqisi2
+ 374 006e 9DF81E10 		ldrb	r1, [sp, #30]	@ zero_extendqisi2
+ 375 0072 2046     		mov	r0, r4
+ 376 0074 FFF7FEFF 		bl	configure_reg
+ 377 0078 9DF81930 		ldrb	r3, [sp, #25]	@ zero_extendqisi2
+ 378 007c 0093     		str	r3, [sp]
+ 379 007e 9DF81830 		ldrb	r3, [sp, #24]	@ zero_extendqisi2
+ 380 0082 9DF81B20 		ldrb	r2, [sp, #27]	@ zero_extendqisi2
+ 381 0086 9DF81A10 		ldrb	r1, [sp, #26]	@ zero_extendqisi2
+ 382 008a 2046     		mov	r0, r4
+ 383 008c FFF7FEFF 		bl	configure_reg
+ 384 0090 9DF81530 		ldrb	r3, [sp, #21]	@ zero_extendqisi2
+ 385 0094 0093     		str	r3, [sp]
+ 386 0096 9DF81430 		ldrb	r3, [sp, #20]	@ zero_extendqisi2
+ 387 009a 9DF81720 		ldrb	r2, [sp, #23]	@ zero_extendqisi2
+ 388 009e 9DF81610 		ldrb	r1, [sp, #22]	@ zero_extendqisi2
+ 389 00a2 2046     		mov	r0, r4
+ 390 00a4 FFF7FEFF 		bl	configure_reg
+ 391 00a8 2A46     		mov	r2, r5
+ 392 00aa F1B2     		uxtb	r1, r6
+ 393 00ac 2046     		mov	r0, r4
+ 394 00ae FFF7FEFF 		bl	calculate_res_heat
+ 395 00b2 0146     		mov	r1, r0
+ 396 00b4 8DF81200 		strb	r0, [sp, #18]
+ 397 00b8 9DF81130 		ldrb	r3, [sp, #17]	@ zero_extendqisi2
+ 398 00bc 0093     		str	r3, [sp]
+ 399 00be 9DF81030 		ldrb	r3, [sp, #16]	@ zero_extendqisi2
+ 400 00c2 9DF81320 		ldrb	r2, [sp, #19]	@ zero_extendqisi2
+ 401 00c6 2046     		mov	r0, r4
+ 402 00c8 FFF7FEFF 		bl	configure_reg
+ 403 00cc 9DF80D30 		ldrb	r3, [sp, #13]	@ zero_extendqisi2
+ 404 00d0 0093     		str	r3, [sp]
+ 405 00d2 9DF80C30 		ldrb	r3, [sp, #12]	@ zero_extendqisi2
+ 406 00d6 9DF80F20 		ldrb	r2, [sp, #15]	@ zero_extendqisi2
+ 407 00da 9DF80E10 		ldrb	r1, [sp, #14]	@ zero_extendqisi2
+ 408 00de 2046     		mov	r0, r4
+ 409 00e0 FFF7FEFF 		bl	configure_reg
+ 410 00e4 9DF80930 		ldrb	r3, [sp, #9]	@ zero_extendqisi2
+ 411 00e8 0093     		str	r3, [sp]
+ 412 00ea 9DF80830 		ldrb	r3, [sp, #8]	@ zero_extendqisi2
+ 413 00ee 9DF80B20 		ldrb	r2, [sp, #11]	@ zero_extendqisi2
+ 414 00f2 9DF80A10 		ldrb	r1, [sp, #10]	@ zero_extendqisi2
+ 415 00f6 2046     		mov	r0, r4
+ 416 00f8 FFF7FEFF 		bl	configure_reg
+ 417 00fc 0120     		movs	r0, #1
+ 418 00fe 94E7     		b	.L22
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 8
+
+
+ 420              		.section	.text.read_data,"ax",%progbits
+ 421              		.align	1
+ 422              		.global	read_data
+ 423              		.syntax unified
+ 424              		.thumb
+ 425              		.thumb_func
+ 427              	read_data:
+ 428              		@ args = 0, pretend = 0, frame = 8
+ 429              		@ frame_needed = 0, uses_anonymous_args = 0
+ 430 0000 2DE9F041 		push	{r4, r5, r6, r7, r8, lr}
+ 431 0004 82B0     		sub	sp, sp, #8
+ 432 0006 0646     		mov	r6, r0
+ 433 0008 0D46     		mov	r5, r1
+ 434 000a 1120     		movs	r0, #17
+ 435 000c FFF7FEFF 		bl	malloc
+ 436 0010 0446     		mov	r4, r0
+ 437 0012 1123     		movs	r3, #17
+ 438 0014 0246     		mov	r2, r0
+ 439 0016 1D21     		movs	r1, #29
+ 440 0018 3046     		mov	r0, r6
+ 441 001a FFF7FEFF 		bl	i2c_read
+ 442 001e 2178     		ldrb	r1, [r4]	@ zero_extendqisi2
+ 443 0020 0620     		movs	r0, #6
+ 444 0022 FFF7FEFF 		bl	get_bit_flag
+ 445 0026 0646     		mov	r6, r0
+ 446 0028 2178     		ldrb	r1, [r4]	@ zero_extendqisi2
+ 447 002a 0720     		movs	r0, #7
+ 448 002c FFF7FEFF 		bl	get_bit_flag
+ 449 0030 3346     		mov	r3, r6
+ 450 0032 0340     		ands	r3, r3, r0
+ 451 0034 13F0FF03 		ands	r3, r3, #255
+ 452 0038 9846     		mov	r8, r3
+ 453 003a 03D1     		bne	.L29
+ 454              	.L27:
+ 455 003c 4046     		mov	r0, r8
+ 456 003e 02B0     		add	sp, sp, #8
+ 457              		@ sp needed
+ 458 0040 BDE8F081 		pop	{r4, r5, r6, r7, r8, pc}
+ 459              	.L29:
+ 460 0044 A678     		ldrb	r6, [r4, #2]	@ zero_extendqisi2
+ 461 0046 E278     		ldrb	r2, [r4, #3]	@ zero_extendqisi2
+ 462 0048 2779     		ldrb	r7, [r4, #4]	@ zero_extendqisi2
+ 463 004a 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
+ 464 004c 0093     		str	r3, [sp]
+ 465 004e A379     		ldrb	r3, [r4, #6]	@ zero_extendqisi2
+ 466 0050 E179     		ldrb	r1, [r4, #7]	@ zero_extendqisi2
+ 467 0052 0191     		str	r1, [sp, #4]
+ 468 0054 94F808E0 		ldrb	lr, [r4, #8]	@ zero_extendqisi2
+ 469 0058 607A     		ldrb	r0, [r4, #9]	@ zero_extendqisi2
+ 470 005a E17B     		ldrb	r1, [r4, #15]	@ zero_extendqisi2
+ 471 005c 94F810C0 		ldrb	ip, [r4, #16]	@ zero_extendqisi2
+ 472 0060 1201     		lsls	r2, r2, #4
+ 473 0062 42EA0632 		orr	r2, r2, r6, lsl #12
+ 474 0066 42EA1712 		orr	r2, r2, r7, lsr #4
+ 475 006a 2A60     		str	r2, [r5]
+ 476 006c 1B01     		lsls	r3, r3, #4
+ 477 006e 009A     		ldr	r2, [sp]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 9
+
+
+ 478 0070 43EA0233 		orr	r3, r3, r2, lsl #12
+ 479 0074 019A     		ldr	r2, [sp, #4]
+ 480 0076 43EA1213 		orr	r3, r3, r2, lsr #4
+ 481 007a 6B60     		str	r3, [r5, #4]
+ 482 007c 40EA0E20 		orr	r0, r0, lr, lsl #8
+ 483 0080 2881     		strh	r0, [r5, #8]	@ movhi
+ 484 0082 8900     		lsls	r1, r1, #2
+ 485 0084 41EA9C11 		orr	r1, r1, ip, lsr #6
+ 486 0088 6981     		strh	r1, [r5, #10]	@ movhi
+ 487 008a 2046     		mov	r0, r4
+ 488 008c FFF7FEFF 		bl	free
+ 489 0090 D4E7     		b	.L27
+ 491              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s 			page 10
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 bme.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:18     .text.i2c_read:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:23     .text.i2c_read:00000000 i2c_read
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:41     .text.get_par_g1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:46     .text.get_par_g1:00000000 get_par_g1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:67     .text.get_par_g2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:72     .text.get_par_g2:00000000 get_par_g2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:103    .text.get_par_g3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:108    .text.get_par_g3:00000000 get_par_g3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:129    .text.get_res_heat_range:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:134    .text.get_res_heat_range:00000000 get_res_heat_range
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:154    .text.get_res_heat_value:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:159    .text.get_res_heat_value:00000000 get_res_heat_value
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:180    .text.calculate_res_heat:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:185    .text.calculate_res_heat:00000000 calculate_res_heat
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:247    .text.calculate_res_heat:000000ac $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:251    .text.i2c_write:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:256    .text.i2c_write:00000000 i2c_write
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:274    .text.configure_reg:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:279    .text.configure_reg:00000000 configure_reg
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:322    .text.bme_init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:328    .text.bme_init:00000000 bme_init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:421    .text.read_data:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccJYVRoP.s:427    .text.read_data:00000000 read_data
+
+UNDEFINED SYMBOLS
+HAL_I2C_Mem_Read
+malloc
+free
+HAL_I2C_Mem_Write
+make_mask_u8
+get_bit_flag

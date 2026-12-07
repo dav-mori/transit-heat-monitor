@@ -4,8 +4,6 @@
 #include "stm32l4xx_hal.h"
 #include "stdint.h"
 
-#include <stdlib.h>
-
 #define BME_CHIP                    (0x76)
 #define BYTE                        (8)
 #define CHIP_ID_VERIFICATION_VALUE  (0x61)
@@ -41,6 +39,18 @@ typedef enum {
     RES_HEAT_9 = 0x63,
 
     CTRL_GAS_1 = 0x71,
+
+    MEASURE_STATUS =    0x1D,
+    PRESSURE_MSB =      0x1F,
+    PRESSURE_LSB =      0x20,
+    PRESSURE_XLSB =     0x21, 
+    TEMP_MSB =          0x22,
+    TEMP_LSB =          0x23,
+    TEMP_XLSB =         0x24,
+    HUMID_MSB =         0x25,
+    HUMID_LSB =         0x26,
+    GAS_R_MSB =         0x2C,
+    GAS_R_LSB =         0x2D,
 
 } bme_register_e;
 
@@ -115,8 +125,6 @@ static const reg_config_s RUN_GAS = {
     .data = 1
 };
 
-bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings);
-
 static const settings_s QUICK_START_FORCED = {
     .mode = FORCED,
     .humid_os = QUICK_START_FORCED_HUMID_OS,
@@ -128,5 +136,17 @@ static const settings_s QUICK_START_FORCED = {
     .target_temp = 300,
     .amb_temp = 25
 };
+
+typedef struct {
+    uint32_t pressure_reading;  // 20 bits
+    uint32_t temp_reading;      // 20 bits
+    uint16_t humid_reading;     // 16 bits
+    uint16_t gas_reading;       // 10 bits
+} bme_data_s;
+
+// Functions
+
+bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings);
+bool read_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data);
 
 #endif

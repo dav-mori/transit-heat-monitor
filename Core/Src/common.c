@@ -6,3 +6,13 @@ uint8_t make_mask_u8(unsigned bit_start, unsigned bit_end) {
     uint8_t mask_in_lsb = (uint8_t)((1U << width) - 1U);
     return (uint8_t)(mask_in_lsb << bit_start);
 }
+
+uint32_t make_mask_u32(unsigned bit_start, unsigned bit_end) {
+    unsigned width = bit_end - bit_start + 1U;
+    uint32_t mask_in_lsb = (uint32_t)((1U << width) - 1U);
+    return (uint32_t)(mask_in_lsb << bit_start);
+}
+
+bool get_bit_flag(unsigned bit_index, uint8_t value) {
+    return (bool) ((value >> bit_index) & 1U);
+}
