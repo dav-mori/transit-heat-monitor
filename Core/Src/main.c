@@ -168,20 +168,23 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    // bme_data_s* data = malloc(sizeof(bme_data_s));
+    bme_data_s* data = malloc(sizeof(bme_data_s));
 
-    // bme_init(&hi2c1, QUICK_START_FORCED);
-    // read_data(&hi2c1, data);
+    bme_init(&hi2c1, QUICK_START_FORCED);
+    read_data(&hi2c1, data);
 
-    // print_data(&hlpuart1, "The pressure is ", NEW_LINE, data->pressure_reading, THREE_DATA_BYTE);
-    // print_data(&hlpuart1, "The humidity is ", NEW_LINE, data->humid_reading, TWO_DATA_BYTE);
-    // print_data(&hlpuart1, "The temperature is ", NEW_LINE, data->temp_reading, THREE_DATA_BYTE);
-    // print_data(&hlpuart1, "The gas reading is ", NEW_LINE, data->gas_reading, TWO_DATA_BYTE);
-    // print(&hlpuart1, "", NEW_LINE);
+    print_data(&hlpuart1, "PRESSURE: ", NO_NEW_LINE, data->pressure_reading, THREE_DATA_BYTE);
+    print(&hlpuart1, "      ", NO_NEW_LINE);
 
-    print_data(&hlpuart1, "testing: ", NEW_LINE, 40, ONE_DATA_BYTE);
+    print_data(&hlpuart1, "HUMID: ", NO_NEW_LINE, data->humid_reading, TWO_DATA_BYTE);
+    print(&hlpuart1, "      ", NO_NEW_LINE);
 
-    toggle_and_wait();
+    print_data(&hlpuart1, "TEMP: ", NO_NEW_LINE, data->temp_reading, THREE_DATA_BYTE);
+    print(&hlpuart1, "      ", NO_NEW_LINE);
+
+    print_data(&hlpuart1, "GAS: ", NEW_LINE, data->gas_reading, TWO_DATA_BYTE);
+
+    //toggle_and_wait();
 
     // if (bme_init(&hi2c1, QUICK_START_FORCED)) {
     //   HAL_GPIO_TogglePin(GPIOB, 128);

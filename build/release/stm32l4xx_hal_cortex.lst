@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
   58 000e 2030     		adds	r0, r0, #32
   59 0010 034A     		ldr	r2, .L7
   60 0012 42F82030 		str	r3, [r2, r0, lsl #2]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 2
 
 
   61              		.syntax unified
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  119 0004 00F16040 		add	r0, r0, #-536870912
  120 0008 00F56140 		add	r0, r0, #57600
  121 000c 90F80003 		ldrb	r0, [r0, #768]	@ zero_extendqisi2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 3
 
 
  122 0010 0009     		lsrs	r0, r0, #4
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  180 000a BCF1040F 		cmp	ip, #4
  181 000e 07D8     		bhi	.L25
  182 0010 C1F10704 		rsb	r4, r1, #7
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 4
 
 
  183 0014 0431     		adds	r1, r1, #4
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  239              	.L30:
  240 001a 00BF     		.align	2
  241              	.L29:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 5
 
 
  242 001c 00ED00E0 		.word	-536810240
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  301              		.syntax unified
  302              		.thumb
  303              		.thumb_func
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 6
 
 
  305              	HAL_NVIC_EnableIRQ:
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  365 0020 0120     		movs	r0, #1
  366 0022 7047     		bx	lr
  367              	.L48:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 7
 
 
  368              		.align	2
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  428 000a 0123     		movs	r3, #1
  429 000c 9340     		lsls	r3, r3, r2
  430 000e 4030     		adds	r0, r0, #64
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 8
 
 
  431 0010 014A     		ldr	r2, .L56
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  489              	.L63:
  490 0016 7047     		bx	lr
  491              	.L66:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 9
 
 
  492              		.align	2
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  551              		.align	1
  552              		.weak	HAL_SYSTICK_Callback
  553              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 10
 
 
  554              		.thumb
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  615              		@ frame_needed = 0, uses_anonymous_args = 0
  616              		@ link register save eliminated.
  617              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 11
 
 
  618              	@ 957 "Drivers/CMSIS/Include/cmsis_gcc.h" 1
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  677              		.align	1
  678              		.global	HAL_MPU_ConfigRegion
  679              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 12
 
 
  680              		.thumb
@@ -700,85 +700,85 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 1
  717              	.L92:
  718 0054 00ED00E0 		.word	-536810240
  720              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 13
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_cortex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:18     .text.__NVIC_EnableIRQ:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:23     .text.__NVIC_EnableIRQ:00000000 __NVIC_EnableIRQ
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:40     .text.__NVIC_EnableIRQ:00000018 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:43     .text.__NVIC_DisableIRQ:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:48     .text.__NVIC_DisableIRQ:00000000 __NVIC_DisableIRQ
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:75     .text.__NVIC_DisableIRQ:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:78     .text.__NVIC_SetPriority:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:83     .text.__NVIC_SetPriority:00000000 __NVIC_SetPriority
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:105    .text.__NVIC_SetPriority:00000024 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:108    .text.__NVIC_GetPriority:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:113    .text.__NVIC_GetPriority:00000000 __NVIC_GetPriority
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:133    .text.__NVIC_GetPriority:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:136    .text.NVIC_EncodePriority:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:141    .text.NVIC_EncodePriority:00000000 NVIC_EncodePriority
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:169    .text.NVIC_DecodePriority:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:174    .text.NVIC_DecodePriority:00000000 NVIC_DecodePriority
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:203    .text.__NVIC_SystemReset:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:208    .text.__NVIC_SystemReset:00000000 __NVIC_SystemReset
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:242    .text.__NVIC_SystemReset:0000001c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:246    .text.HAL_NVIC_SetPriorityGrouping:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:252    .text.HAL_NVIC_SetPriorityGrouping:00000000 HAL_NVIC_SetPriorityGrouping
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:271    .text.HAL_NVIC_SetPriorityGrouping:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:274    .text.HAL_NVIC_SetPriority:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:280    .text.HAL_NVIC_SetPriority:00000000 HAL_NVIC_SetPriority
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:296    .text.HAL_NVIC_SetPriority:0000001c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:299    .text.HAL_NVIC_EnableIRQ:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:305    .text.HAL_NVIC_EnableIRQ:00000000 HAL_NVIC_EnableIRQ
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:313    .text.HAL_NVIC_DisableIRQ:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:319    .text.HAL_NVIC_DisableIRQ:00000000 HAL_NVIC_DisableIRQ
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:327    .text.HAL_NVIC_SystemReset:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:333    .text.HAL_NVIC_SystemReset:00000000 HAL_NVIC_SystemReset
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:341    .text.HAL_SYSTICK_Config:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:347    .text.HAL_SYSTICK_Config:00000000 HAL_SYSTICK_Config
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:370    .text.HAL_SYSTICK_Config:00000024 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:373    .text.HAL_NVIC_GetPriorityGrouping:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:379    .text.HAL_NVIC_GetPriorityGrouping:00000000 HAL_NVIC_GetPriorityGrouping
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:390    .text.HAL_NVIC_GetPriorityGrouping:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:393    .text.HAL_NVIC_GetPriority:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:399    .text.HAL_NVIC_GetPriority:00000000 HAL_NVIC_GetPriority
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:414    .text.HAL_NVIC_SetPendingIRQ:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:420    .text.HAL_NVIC_SetPendingIRQ:00000000 HAL_NVIC_SetPendingIRQ
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:438    .text.HAL_NVIC_SetPendingIRQ:00000018 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:441    .text.HAL_NVIC_GetPendingIRQ:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:447    .text.HAL_NVIC_GetPendingIRQ:00000000 HAL_NVIC_GetPendingIRQ
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:467    .text.HAL_NVIC_GetPendingIRQ:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:470    .text.HAL_NVIC_ClearPendingIRQ:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:476    .text.HAL_NVIC_ClearPendingIRQ:00000000 HAL_NVIC_ClearPendingIRQ
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:494    .text.HAL_NVIC_ClearPendingIRQ:00000018 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:497    .text.HAL_NVIC_GetActive:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:503    .text.HAL_NVIC_GetActive:00000000 HAL_NVIC_GetActive
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:523    .text.HAL_NVIC_GetActive:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:526    .text.HAL_SYSTICK_CLKSourceConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:532    .text.HAL_SYSTICK_CLKSourceConfig:00000000 HAL_SYSTICK_CLKSourceConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:551    .text.HAL_SYSTICK_Callback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:557    .text.HAL_SYSTICK_Callback:00000000 HAL_SYSTICK_Callback
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s 			page 14
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:18     .text.__NVIC_EnableIRQ:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:23     .text.__NVIC_EnableIRQ:00000000 __NVIC_EnableIRQ
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:40     .text.__NVIC_EnableIRQ:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:43     .text.__NVIC_DisableIRQ:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:48     .text.__NVIC_DisableIRQ:00000000 __NVIC_DisableIRQ
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:75     .text.__NVIC_DisableIRQ:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:78     .text.__NVIC_SetPriority:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:83     .text.__NVIC_SetPriority:00000000 __NVIC_SetPriority
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:105    .text.__NVIC_SetPriority:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:108    .text.__NVIC_GetPriority:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:113    .text.__NVIC_GetPriority:00000000 __NVIC_GetPriority
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:133    .text.__NVIC_GetPriority:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:136    .text.NVIC_EncodePriority:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:141    .text.NVIC_EncodePriority:00000000 NVIC_EncodePriority
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:169    .text.NVIC_DecodePriority:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:174    .text.NVIC_DecodePriority:00000000 NVIC_DecodePriority
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:203    .text.__NVIC_SystemReset:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:208    .text.__NVIC_SystemReset:00000000 __NVIC_SystemReset
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:242    .text.__NVIC_SystemReset:0000001c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:246    .text.HAL_NVIC_SetPriorityGrouping:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:252    .text.HAL_NVIC_SetPriorityGrouping:00000000 HAL_NVIC_SetPriorityGrouping
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:271    .text.HAL_NVIC_SetPriorityGrouping:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:274    .text.HAL_NVIC_SetPriority:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:280    .text.HAL_NVIC_SetPriority:00000000 HAL_NVIC_SetPriority
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:296    .text.HAL_NVIC_SetPriority:0000001c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:299    .text.HAL_NVIC_EnableIRQ:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:305    .text.HAL_NVIC_EnableIRQ:00000000 HAL_NVIC_EnableIRQ
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:313    .text.HAL_NVIC_DisableIRQ:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:319    .text.HAL_NVIC_DisableIRQ:00000000 HAL_NVIC_DisableIRQ
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:327    .text.HAL_NVIC_SystemReset:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:333    .text.HAL_NVIC_SystemReset:00000000 HAL_NVIC_SystemReset
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:341    .text.HAL_SYSTICK_Config:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:347    .text.HAL_SYSTICK_Config:00000000 HAL_SYSTICK_Config
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:370    .text.HAL_SYSTICK_Config:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:373    .text.HAL_NVIC_GetPriorityGrouping:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:379    .text.HAL_NVIC_GetPriorityGrouping:00000000 HAL_NVIC_GetPriorityGrouping
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:390    .text.HAL_NVIC_GetPriorityGrouping:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:393    .text.HAL_NVIC_GetPriority:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:399    .text.HAL_NVIC_GetPriority:00000000 HAL_NVIC_GetPriority
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:414    .text.HAL_NVIC_SetPendingIRQ:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:420    .text.HAL_NVIC_SetPendingIRQ:00000000 HAL_NVIC_SetPendingIRQ
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:438    .text.HAL_NVIC_SetPendingIRQ:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:441    .text.HAL_NVIC_GetPendingIRQ:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:447    .text.HAL_NVIC_GetPendingIRQ:00000000 HAL_NVIC_GetPendingIRQ
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:467    .text.HAL_NVIC_GetPendingIRQ:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:470    .text.HAL_NVIC_ClearPendingIRQ:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:476    .text.HAL_NVIC_ClearPendingIRQ:00000000 HAL_NVIC_ClearPendingIRQ
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:494    .text.HAL_NVIC_ClearPendingIRQ:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:497    .text.HAL_NVIC_GetActive:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:503    .text.HAL_NVIC_GetActive:00000000 HAL_NVIC_GetActive
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:523    .text.HAL_NVIC_GetActive:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:526    .text.HAL_SYSTICK_CLKSourceConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:532    .text.HAL_SYSTICK_CLKSourceConfig:00000000 HAL_SYSTICK_CLKSourceConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:551    .text.HAL_SYSTICK_Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:557    .text.HAL_SYSTICK_Callback:00000000 HAL_SYSTICK_Callback
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s 			page 14
 
 
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:564    .text.HAL_SYSTICK_IRQHandler:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:570    .text.HAL_SYSTICK_IRQHandler:00000000 HAL_SYSTICK_IRQHandler
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:578    .text.HAL_MPU_Enable:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:584    .text.HAL_MPU_Enable:00000000 HAL_MPU_Enable
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:604    .text.HAL_MPU_Enable:00000014 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:607    .text.HAL_MPU_Disable:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:613    .text.HAL_MPU_Disable:00000000 HAL_MPU_Disable
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:630    .text.HAL_MPU_Disable:00000010 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:633    .text.HAL_MPU_EnableRegion:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:639    .text.HAL_MPU_EnableRegion:00000000 HAL_MPU_EnableRegion
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:652    .text.HAL_MPU_EnableRegion:00000014 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:655    .text.HAL_MPU_DisableRegion:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:661    .text.HAL_MPU_DisableRegion:00000000 HAL_MPU_DisableRegion
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:674    .text.HAL_MPU_DisableRegion:00000014 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:677    .text.HAL_MPU_ConfigRegion:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:683    .text.HAL_MPU_ConfigRegion:00000000 HAL_MPU_ConfigRegion
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpnD8rX.s:718    .text.HAL_MPU_ConfigRegion:00000054 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:564    .text.HAL_SYSTICK_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:570    .text.HAL_SYSTICK_IRQHandler:00000000 HAL_SYSTICK_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:578    .text.HAL_MPU_Enable:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:584    .text.HAL_MPU_Enable:00000000 HAL_MPU_Enable
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:604    .text.HAL_MPU_Enable:00000014 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:607    .text.HAL_MPU_Disable:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:613    .text.HAL_MPU_Disable:00000000 HAL_MPU_Disable
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:630    .text.HAL_MPU_Disable:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:633    .text.HAL_MPU_EnableRegion:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:639    .text.HAL_MPU_EnableRegion:00000000 HAL_MPU_EnableRegion
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:652    .text.HAL_MPU_EnableRegion:00000014 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:655    .text.HAL_MPU_DisableRegion:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:661    .text.HAL_MPU_DisableRegion:00000000 HAL_MPU_DisableRegion
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:674    .text.HAL_MPU_DisableRegion:00000014 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:677    .text.HAL_MPU_ConfigRegion:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:683    .text.HAL_MPU_ConfigRegion:00000000 HAL_MPU_ConfigRegion
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpNpYB2.s:718    .text.HAL_MPU_ConfigRegion:00000054 $d
 
 NO UNDEFINED SYMBOLS

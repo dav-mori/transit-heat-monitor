@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
   56 0048 4FF00F0C 		mov	ip, #15
   57 004c 0CFA05FC 		lsl	ip, ip, r5
   58 0050 20EA0C0C 		bic	ip, r0, ip
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 2
 
 
   59 0054 0869     		ldr	r0, [r1, #16]
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  113              	.L3:
  114 00d0 0133     		adds	r3, r3, #1
  115              	.L2:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 3
 
 
  116 00d2 0A68     		ldr	r2, [r1]
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  170 0160 A51C     		adds	r5, r4, #2
  171 0162 1E48     		ldr	r0, .L26
  172 0164 50F82550 		ldr	r5, [r0, r5, lsl #2]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 4
 
 
  173 0168 03F0030C 		and	ip, r3, #3
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  227              	.L26:
  228 01dc 00000140 		.word	1073807360
  229 01e0 00040140 		.word	1073808384
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 5
 
 
  230 01e4 00100240 		.word	1073876992
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  286              	.L33:
  287 006c 0122     		movs	r2, #1
  288 006e 9A40     		lsls	r2, r2, r3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 6
 
 
  289 0070 12EA0107 		ands	r7, r2, r1
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  343              	.L46:
  344 00ec 104C     		ldr	r4, .L49+8
  345 00ee 2568     		ldr	r5, [r4]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 7
 
 
  346 00f0 25EA0705 		bic	r5, r5, r7
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  404              		@ link register save eliminated.
  405 0000 0AB1     		cbz	r2, .L55
  406 0002 8161     		str	r1, [r0, #24]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 8
 
 
  407 0004 7047     		bx	lr
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  466              		.section	.text.HAL_GPIO_EXTI_Callback,"ax",%progbits
  467              		.align	1
  468              		.weak	HAL_GPIO_EXTI_Callback
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 9
 
 
  469              		.syntax unified
@@ -515,29 +515,29 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 1
  503              	.L67:
  504 0018 00040140 		.word	1073808384
  506              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s 			page 10
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_gpio.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:18     .text.HAL_GPIO_Init:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:24     .text.HAL_GPIO_Init:00000000 HAL_GPIO_Init
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:228    .text.HAL_GPIO_Init:000001dc $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:234    .text.HAL_GPIO_DeInit:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:240    .text.HAL_GPIO_DeInit:00000000 HAL_GPIO_DeInit
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:370    .text.HAL_GPIO_DeInit:00000128 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:375    .text.HAL_GPIO_ReadPin:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:381    .text.HAL_GPIO_ReadPin:00000000 HAL_GPIO_ReadPin
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:395    .text.HAL_GPIO_WritePin:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:401    .text.HAL_GPIO_WritePin:00000000 HAL_GPIO_WritePin
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:413    .text.HAL_GPIO_TogglePin:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:419    .text.HAL_GPIO_TogglePin:00000000 HAL_GPIO_TogglePin
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:431    .text.HAL_GPIO_LockPin:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:437    .text.HAL_GPIO_LockPin:00000000 HAL_GPIO_LockPin
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:467    .text.HAL_GPIO_EXTI_Callback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:473    .text.HAL_GPIO_EXTI_Callback:00000000 HAL_GPIO_EXTI_Callback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:480    .text.HAL_GPIO_EXTI_IRQHandler:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:486    .text.HAL_GPIO_EXTI_IRQHandler:00000000 HAL_GPIO_EXTI_IRQHandler
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc7gWOxi.s:504    .text.HAL_GPIO_EXTI_IRQHandler:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:18     .text.HAL_GPIO_Init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:24     .text.HAL_GPIO_Init:00000000 HAL_GPIO_Init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:228    .text.HAL_GPIO_Init:000001dc $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:234    .text.HAL_GPIO_DeInit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:240    .text.HAL_GPIO_DeInit:00000000 HAL_GPIO_DeInit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:370    .text.HAL_GPIO_DeInit:00000128 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:375    .text.HAL_GPIO_ReadPin:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:381    .text.HAL_GPIO_ReadPin:00000000 HAL_GPIO_ReadPin
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:395    .text.HAL_GPIO_WritePin:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:401    .text.HAL_GPIO_WritePin:00000000 HAL_GPIO_WritePin
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:413    .text.HAL_GPIO_TogglePin:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:419    .text.HAL_GPIO_TogglePin:00000000 HAL_GPIO_TogglePin
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:431    .text.HAL_GPIO_LockPin:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:437    .text.HAL_GPIO_LockPin:00000000 HAL_GPIO_LockPin
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:467    .text.HAL_GPIO_EXTI_Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:473    .text.HAL_GPIO_EXTI_Callback:00000000 HAL_GPIO_EXTI_Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:480    .text.HAL_GPIO_EXTI_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:486    .text.HAL_GPIO_EXTI_IRQHandler:00000000 HAL_GPIO_EXTI_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBBVo6Y.s:504    .text.HAL_GPIO_EXTI_IRQHandler:00000018 $d
 
 NO UNDEFINED SYMBOLS

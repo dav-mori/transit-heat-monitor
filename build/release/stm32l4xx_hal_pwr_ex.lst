@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
   58 0002 36D1     		bne	.L7
   59 0004 3E4B     		ldr	r3, .L23
   60 0006 1B68     		ldr	r3, [r3]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 2
 
 
   61 0008 03F4C063 		and	r3, r3, #1536
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  115 008a 1D4B     		ldr	r3, .L23
  116 008c 1B68     		ldr	r3, [r3]
  117 008e 03F4C063 		and	r3, r3, #1536
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 3
 
 
  118 0092 B3F5806F 		cmp	r3, #1024
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  173              		.section	.text.HAL_PWREx_EnableBatteryCharging,"ax",%progbits
  174              		.align	1
  175              		.global	HAL_PWREx_EnableBatteryCharging
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 4
 
 
  176              		.syntax unified
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  235              	.L33:
  236              		.align	2
  237              	.L32:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 5
 
 
  238 000c 00700040 		.word	1073770496
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  298              	.L42:
  299              		.align	2
  300              	.L41:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 6
 
 
  301 000c 00700040 		.word	1073770496
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  361 000a 32D8     		bhi	.L59
  362 000c 0528     		cmp	r0, #5
  363 000e 62D0     		beq	.L60
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 7
 
 
  364 0010 0628     		cmp	r0, #6
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  418 0078 1A6E     		ldr	r2, [r3, #96]
  419 007a C1F30B01 		ubfx	r1, r1, #0, #12
  420 007e 0A43     		orrs	r2, r2, r1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 8
 
 
  421 0080 1A66     		str	r2, [r3, #96]
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  475 00ee 89B2     		uxth	r1, r1
  476 00f0 0A43     		orrs	r2, r2, r1
  477 00f2 9A65     		str	r2, [r3, #88]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 9
 
 
  478 00f4 DA6D     		ldr	r2, [r3, #92]
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  534 0044 1E4A     		ldr	r2, .L89
  535 0046 936B     		ldr	r3, [r2, #56]
  536 0048 23EA0103 		bic	r3, r3, r1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 10
 
 
  537 004c 9363     		str	r3, [r2, #56]
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  591 00b4 23EA0101 		bic	r1, r3, r1
  592 00b8 9165     		str	r1, [r2, #88]
  593 00ba 0020     		movs	r0, #0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 11
 
 
  594 00bc 7047     		bx	lr
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  650 0050 7047     		bx	lr
  651              	.L95:
  652 0052 0328     		cmp	r0, #3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 12
 
 
  653 0054 09D1     		bne	.L108
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  707              	.L92:
  708 00c2 0F4B     		ldr	r3, .L110
  709 00c4 5A6C     		ldr	r2, [r3, #68]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 13
 
 
  710 00c6 0A43     		orrs	r2, r2, r1
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  766 0018 23EA0103 		bic	r3, r3, r1
  767 001c 5365     		str	r3, [r2, #84]
  768 001e 0020     		movs	r0, #0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 14
 
 
  769 0020 7047     		bx	lr
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  823 0088 0E4A     		ldr	r2, .L131
  824 008a 536B     		ldr	r3, [r2, #52]
  825 008c 23EA0103 		bic	r3, r3, r1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 15
 
 
  826 0090 5363     		str	r3, [r2, #52]
@@ -898,7 +898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  884              	HAL_PWREx_DisablePullUpPullDownConfig:
  885              		@ args = 0, pretend = 0, frame = 0
  886              		@ frame_needed = 0, uses_anonymous_args = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 16
 
 
  887              		@ link register save eliminated.
@@ -958,7 +958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  945 000a 08BD     		pop	{r3, pc}
  947              		.section	.text.HAL_PWREx_DisableSRAM2ContentRetention,"ax",%progbits
  948              		.align	1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 17
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 17
 
 
  949              		.global	HAL_PWREx_DisableSRAM2ContentRetention
@@ -1018,7 +1018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1009              		.thumb_func
  1011              	HAL_PWREx_EnableDSIPinsPDActivation:
  1012              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 18
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 18
 
 
  1013              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1078,7 +1078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1072              		.thumb_func
  1074              	HAL_PWREx_DisablePVM1:
  1075              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 19
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 19
 
 
  1076              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1138,7 +1138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1135              		.thumb_func
  1137              	HAL_PWREx_EnablePVM3:
  1138              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 20
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 20
 
 
  1139              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1198,7 +1198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1198              		.thumb_func
  1200              	HAL_PWREx_DisablePVM4:
  1201              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 21
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 21
 
 
  1202              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -1258,7 +1258,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1258 0050 536A     		ldr	r3, [r2, #36]
  1259 0052 43F01003 		orr	r3, r3, #16
  1260 0056 5362     		str	r3, [r2, #36]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 22
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 22
 
 
  1261              	.L196:
@@ -1318,7 +1318,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1315 00d2 13F0010F 		tst	r3, #1
  1316 00d6 04D0     		beq	.L203
  1317 00d8 434A     		ldr	r2, .L210
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 23
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 23
 
 
  1318 00da 936A     		ldr	r3, [r2, #40]
@@ -1378,7 +1378,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1372 0154 4368     		ldr	r3, [r0, #4]
  1373 0156 13F0020F 		tst	r3, #2
  1374 015a 3DD0     		beq	.L204
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 24
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 24
 
 
  1375 015c 224A     		ldr	r2, .L210
@@ -1438,7 +1438,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1429 01d8 0020     		movs	r0, #0
  1430 01da 7047     		bx	lr
  1431              	.L205:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 25
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 25
 
 
  1432 01dc 0020     		movs	r0, #0
@@ -1498,7 +1498,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1490              	.L218:
  1491 0020 013B     		subs	r3, r3, #1
  1492              	.L216:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 26
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 26
 
 
  1493 0022 084A     		ldr	r2, .L221
@@ -1558,7 +1558,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1549              	.L225:
  1550 001e 054A     		ldr	r2, .L227+4
  1551 0020 1369     		ldr	r3, [r2, #16]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 27
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 27
 
 
  1552 0022 23F00403 		bic	r3, r3, #4
@@ -1618,7 +1618,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1608 002c 7047     		bx	lr
  1609              	.L232:
  1610              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 28
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 28
 
 
  1611              	@ 1254 "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" 1
@@ -1678,7 +1678,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1667              	@ 0 "" 2
  1668              		.thumb
  1669              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 29
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 29
 
 
  1670 0030 F7E7     		b	.L237
@@ -1738,7 +1738,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1730              	HAL_PWREx_PVM2Callback:
  1731              		@ args = 0, pretend = 0, frame = 0
  1732              		@ frame_needed = 0, uses_anonymous_args = 0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 30
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 30
 
 
  1733              		@ link register save eliminated.
@@ -1798,7 +1798,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1793 002a 124B     		ldr	r3, .L260
  1794 002c 5B6B     		ldr	r3, [r3, #52]
  1795 002e 13F0400F 		tst	r3, #64
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 31
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 31
 
 
  1796 0032 19D1     		bne	.L259
@@ -1839,140 +1839,140 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 1
  1831              	.L260:
  1832 0074 00040140 		.word	1073808384
  1834              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 32
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 32
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_pwr_ex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:18     .text.HAL_PWREx_GetVoltageRange:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:24     .text.HAL_PWREx_GetVoltageRange:00000000 HAL_PWREx_GetVoltageRange
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:44     .text.HAL_PWREx_GetVoltageRange:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:47     .text.HAL_PWREx_ControlVoltageScaling:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:53     .text.HAL_PWREx_ControlVoltageScaling:00000000 HAL_PWREx_ControlVoltageScaling
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:169    .text.HAL_PWREx_ControlVoltageScaling:00000100 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:174    .text.HAL_PWREx_EnableBatteryCharging:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:180    .text.HAL_PWREx_EnableBatteryCharging:00000000 HAL_PWREx_EnableBatteryCharging
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:196    .text.HAL_PWREx_EnableBatteryCharging:00000018 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:199    .text.HAL_PWREx_DisableBatteryCharging:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:205    .text.HAL_PWREx_DisableBatteryCharging:00000000 HAL_PWREx_DisableBatteryCharging
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:217    .text.HAL_PWREx_DisableBatteryCharging:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:220    .text.HAL_PWREx_EnableVddUSB:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:226    .text.HAL_PWREx_EnableVddUSB:00000000 HAL_PWREx_EnableVddUSB
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:238    .text.HAL_PWREx_EnableVddUSB:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:241    .text.HAL_PWREx_DisableVddUSB:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:247    .text.HAL_PWREx_DisableVddUSB:00000000 HAL_PWREx_DisableVddUSB
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:259    .text.HAL_PWREx_DisableVddUSB:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:262    .text.HAL_PWREx_EnableVddIO2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:268    .text.HAL_PWREx_EnableVddIO2:00000000 HAL_PWREx_EnableVddIO2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:280    .text.HAL_PWREx_EnableVddIO2:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:283    .text.HAL_PWREx_DisableVddIO2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:289    .text.HAL_PWREx_DisableVddIO2:00000000 HAL_PWREx_DisableVddIO2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:301    .text.HAL_PWREx_DisableVddIO2:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:304    .text.HAL_PWREx_EnableInternalWakeUpLine:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:310    .text.HAL_PWREx_EnableInternalWakeUpLine:00000000 HAL_PWREx_EnableInternalWakeUpLine
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:322    .text.HAL_PWREx_EnableInternalWakeUpLine:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:325    .text.HAL_PWREx_DisableInternalWakeUpLine:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:331    .text.HAL_PWREx_DisableInternalWakeUpLine:00000000 HAL_PWREx_DisableInternalWakeUpLine
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:343    .text.HAL_PWREx_DisableInternalWakeUpLine:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:346    .text.HAL_PWREx_EnableGPIOPullUp:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:352    .text.HAL_PWREx_EnableGPIOPullUp:00000000 HAL_PWREx_EnableGPIOPullUp
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:486    .text.HAL_PWREx_EnableGPIOPullUp:00000100 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:489    .text.HAL_PWREx_DisableGPIOPullUp:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:495    .text.HAL_PWREx_DisableGPIOPullUp:00000000 HAL_PWREx_DisableGPIOPullUp
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:598    .text.HAL_PWREx_DisableGPIOPullUp:000000c0 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:601    .text.HAL_PWREx_EnableGPIOPullDown:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:607    .text.HAL_PWREx_EnableGPIOPullDown:00000000 HAL_PWREx_EnableGPIOPullDown
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:741    .text.HAL_PWREx_EnableGPIOPullDown:00000100 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:744    .text.HAL_PWREx_DisableGPIOPullDown:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:750    .text.HAL_PWREx_DisableGPIOPullDown:00000000 HAL_PWREx_DisableGPIOPullDown
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:854    .text.HAL_PWREx_DisableGPIOPullDown:000000c4 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:857    .text.HAL_PWREx_EnablePullUpPullDownConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:863    .text.HAL_PWREx_EnablePullUpPullDownConfig:00000000 HAL_PWREx_EnablePullUpPullDownConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:875    .text.HAL_PWREx_EnablePullUpPullDownConfig:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:878    .text.HAL_PWREx_DisablePullUpPullDownConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:884    .text.HAL_PWREx_DisablePullUpPullDownConfig:00000000 HAL_PWREx_DisablePullUpPullDownConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:896    .text.HAL_PWREx_DisablePullUpPullDownConfig:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:899    .text.HAL_PWREx_SetSRAM2ContentRetention:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:905    .text.HAL_PWREx_SetSRAM2ContentRetention:00000000 HAL_PWREx_SetSRAM2ContentRetention
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:930    .text.HAL_PWREx_SetSRAM2ContentRetention:00000028 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:933    .text.HAL_PWREx_EnableSRAM2ContentRetention:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:939    .text.HAL_PWREx_EnableSRAM2ContentRetention:00000000 HAL_PWREx_EnableSRAM2ContentRetention
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:948    .text.HAL_PWREx_DisableSRAM2ContentRetention:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:954    .text.HAL_PWREx_DisableSRAM2ContentRetention:00000000 HAL_PWREx_DisableSRAM2ContentRetention
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 33
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:18     .text.HAL_PWREx_GetVoltageRange:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:24     .text.HAL_PWREx_GetVoltageRange:00000000 HAL_PWREx_GetVoltageRange
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:44     .text.HAL_PWREx_GetVoltageRange:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:47     .text.HAL_PWREx_ControlVoltageScaling:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:53     .text.HAL_PWREx_ControlVoltageScaling:00000000 HAL_PWREx_ControlVoltageScaling
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:169    .text.HAL_PWREx_ControlVoltageScaling:00000100 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:174    .text.HAL_PWREx_EnableBatteryCharging:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:180    .text.HAL_PWREx_EnableBatteryCharging:00000000 HAL_PWREx_EnableBatteryCharging
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:196    .text.HAL_PWREx_EnableBatteryCharging:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:199    .text.HAL_PWREx_DisableBatteryCharging:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:205    .text.HAL_PWREx_DisableBatteryCharging:00000000 HAL_PWREx_DisableBatteryCharging
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:217    .text.HAL_PWREx_DisableBatteryCharging:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:220    .text.HAL_PWREx_EnableVddUSB:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:226    .text.HAL_PWREx_EnableVddUSB:00000000 HAL_PWREx_EnableVddUSB
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:238    .text.HAL_PWREx_EnableVddUSB:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:241    .text.HAL_PWREx_DisableVddUSB:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:247    .text.HAL_PWREx_DisableVddUSB:00000000 HAL_PWREx_DisableVddUSB
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:259    .text.HAL_PWREx_DisableVddUSB:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:262    .text.HAL_PWREx_EnableVddIO2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:268    .text.HAL_PWREx_EnableVddIO2:00000000 HAL_PWREx_EnableVddIO2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:280    .text.HAL_PWREx_EnableVddIO2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:283    .text.HAL_PWREx_DisableVddIO2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:289    .text.HAL_PWREx_DisableVddIO2:00000000 HAL_PWREx_DisableVddIO2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:301    .text.HAL_PWREx_DisableVddIO2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:304    .text.HAL_PWREx_EnableInternalWakeUpLine:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:310    .text.HAL_PWREx_EnableInternalWakeUpLine:00000000 HAL_PWREx_EnableInternalWakeUpLine
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:322    .text.HAL_PWREx_EnableInternalWakeUpLine:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:325    .text.HAL_PWREx_DisableInternalWakeUpLine:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:331    .text.HAL_PWREx_DisableInternalWakeUpLine:00000000 HAL_PWREx_DisableInternalWakeUpLine
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:343    .text.HAL_PWREx_DisableInternalWakeUpLine:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:346    .text.HAL_PWREx_EnableGPIOPullUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:352    .text.HAL_PWREx_EnableGPIOPullUp:00000000 HAL_PWREx_EnableGPIOPullUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:486    .text.HAL_PWREx_EnableGPIOPullUp:00000100 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:489    .text.HAL_PWREx_DisableGPIOPullUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:495    .text.HAL_PWREx_DisableGPIOPullUp:00000000 HAL_PWREx_DisableGPIOPullUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:598    .text.HAL_PWREx_DisableGPIOPullUp:000000c0 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:601    .text.HAL_PWREx_EnableGPIOPullDown:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:607    .text.HAL_PWREx_EnableGPIOPullDown:00000000 HAL_PWREx_EnableGPIOPullDown
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:741    .text.HAL_PWREx_EnableGPIOPullDown:00000100 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:744    .text.HAL_PWREx_DisableGPIOPullDown:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:750    .text.HAL_PWREx_DisableGPIOPullDown:00000000 HAL_PWREx_DisableGPIOPullDown
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:854    .text.HAL_PWREx_DisableGPIOPullDown:000000c4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:857    .text.HAL_PWREx_EnablePullUpPullDownConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:863    .text.HAL_PWREx_EnablePullUpPullDownConfig:00000000 HAL_PWREx_EnablePullUpPullDownConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:875    .text.HAL_PWREx_EnablePullUpPullDownConfig:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:878    .text.HAL_PWREx_DisablePullUpPullDownConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:884    .text.HAL_PWREx_DisablePullUpPullDownConfig:00000000 HAL_PWREx_DisablePullUpPullDownConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:896    .text.HAL_PWREx_DisablePullUpPullDownConfig:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:899    .text.HAL_PWREx_SetSRAM2ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:905    .text.HAL_PWREx_SetSRAM2ContentRetention:00000000 HAL_PWREx_SetSRAM2ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:930    .text.HAL_PWREx_SetSRAM2ContentRetention:00000028 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:933    .text.HAL_PWREx_EnableSRAM2ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:939    .text.HAL_PWREx_EnableSRAM2ContentRetention:00000000 HAL_PWREx_EnableSRAM2ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:948    .text.HAL_PWREx_DisableSRAM2ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:954    .text.HAL_PWREx_DisableSRAM2ContentRetention:00000000 HAL_PWREx_DisableSRAM2ContentRetention
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 33
 
 
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:963    .text.HAL_PWREx_EnableSRAM3ContentRetention:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:969    .text.HAL_PWREx_EnableSRAM3ContentRetention:00000000 HAL_PWREx_EnableSRAM3ContentRetention
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:981    .text.HAL_PWREx_EnableSRAM3ContentRetention:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:984    .text.HAL_PWREx_DisableSRAM3ContentRetention:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:990    .text.HAL_PWREx_DisableSRAM3ContentRetention:00000000 HAL_PWREx_DisableSRAM3ContentRetention
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1002   .text.HAL_PWREx_DisableSRAM3ContentRetention:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1005   .text.HAL_PWREx_EnableDSIPinsPDActivation:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1011   .text.HAL_PWREx_EnableDSIPinsPDActivation:00000000 HAL_PWREx_EnableDSIPinsPDActivation
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1023   .text.HAL_PWREx_EnableDSIPinsPDActivation:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1026   .text.HAL_PWREx_DisableDSIPinsPDActivation:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1032   .text.HAL_PWREx_DisableDSIPinsPDActivation:00000000 HAL_PWREx_DisableDSIPinsPDActivation
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1044   .text.HAL_PWREx_DisableDSIPinsPDActivation:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1047   .text.HAL_PWREx_EnablePVM1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1053   .text.HAL_PWREx_EnablePVM1:00000000 HAL_PWREx_EnablePVM1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1065   .text.HAL_PWREx_EnablePVM1:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1068   .text.HAL_PWREx_DisablePVM1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1074   .text.HAL_PWREx_DisablePVM1:00000000 HAL_PWREx_DisablePVM1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1086   .text.HAL_PWREx_DisablePVM1:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1089   .text.HAL_PWREx_EnablePVM2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1095   .text.HAL_PWREx_EnablePVM2:00000000 HAL_PWREx_EnablePVM2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1107   .text.HAL_PWREx_EnablePVM2:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1110   .text.HAL_PWREx_DisablePVM2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1116   .text.HAL_PWREx_DisablePVM2:00000000 HAL_PWREx_DisablePVM2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1128   .text.HAL_PWREx_DisablePVM2:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1131   .text.HAL_PWREx_EnablePVM3:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1137   .text.HAL_PWREx_EnablePVM3:00000000 HAL_PWREx_EnablePVM3
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1149   .text.HAL_PWREx_EnablePVM3:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1152   .text.HAL_PWREx_DisablePVM3:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1158   .text.HAL_PWREx_DisablePVM3:00000000 HAL_PWREx_DisablePVM3
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1170   .text.HAL_PWREx_DisablePVM3:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1173   .text.HAL_PWREx_EnablePVM4:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1179   .text.HAL_PWREx_EnablePVM4:00000000 HAL_PWREx_EnablePVM4
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1191   .text.HAL_PWREx_EnablePVM4:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1194   .text.HAL_PWREx_DisablePVM4:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1200   .text.HAL_PWREx_DisablePVM4:00000000 HAL_PWREx_DisablePVM4
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1212   .text.HAL_PWREx_DisablePVM4:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1215   .text.HAL_PWREx_ConfigPVM:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1221   .text.HAL_PWREx_ConfigPVM:00000000 HAL_PWREx_ConfigPVM
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1443   .text.HAL_PWREx_ConfigPVM:000001e8 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1446   .text.HAL_PWREx_EnableLowPowerRunMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1452   .text.HAL_PWREx_EnableLowPowerRunMode:00000000 HAL_PWREx_EnableLowPowerRunMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1464   .text.HAL_PWREx_EnableLowPowerRunMode:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1467   .text.HAL_PWREx_DisableLowPowerRunMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1473   .text.HAL_PWREx_DisableLowPowerRunMode:00000000 HAL_PWREx_DisableLowPowerRunMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1512   .text.HAL_PWREx_DisableLowPowerRunMode:00000044 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1517   .text.HAL_PWREx_EnterSTOP0Mode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1523   .text.HAL_PWREx_EnterSTOP0Mode:00000000 HAL_PWREx_EnterSTOP0Mode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1566   .text.HAL_PWREx_EnterSTOP0Mode:00000030 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1570   .text.HAL_PWREx_EnterSTOP1Mode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1576   .text.HAL_PWREx_EnterSTOP1Mode:00000000 HAL_PWREx_EnterSTOP1Mode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1620   .text.HAL_PWREx_EnterSTOP1Mode:00000034 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1624   .text.HAL_PWREx_EnterSTOP2Mode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1630   .text.HAL_PWREx_EnterSTOP2Mode:00000000 HAL_PWREx_EnterSTOP2Mode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1674   .text.HAL_PWREx_EnterSTOP2Mode:00000034 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1678   .text.HAL_PWREx_EnterSHUTDOWNMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1684   .text.HAL_PWREx_EnterSHUTDOWNMode:00000000 HAL_PWREx_EnterSHUTDOWNMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1707   .text.HAL_PWREx_EnterSHUTDOWNMode:0000001c $d
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s 			page 34
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:963    .text.HAL_PWREx_EnableSRAM3ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:969    .text.HAL_PWREx_EnableSRAM3ContentRetention:00000000 HAL_PWREx_EnableSRAM3ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:981    .text.HAL_PWREx_EnableSRAM3ContentRetention:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:984    .text.HAL_PWREx_DisableSRAM3ContentRetention:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:990    .text.HAL_PWREx_DisableSRAM3ContentRetention:00000000 HAL_PWREx_DisableSRAM3ContentRetention
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1002   .text.HAL_PWREx_DisableSRAM3ContentRetention:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1005   .text.HAL_PWREx_EnableDSIPinsPDActivation:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1011   .text.HAL_PWREx_EnableDSIPinsPDActivation:00000000 HAL_PWREx_EnableDSIPinsPDActivation
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1023   .text.HAL_PWREx_EnableDSIPinsPDActivation:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1026   .text.HAL_PWREx_DisableDSIPinsPDActivation:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1032   .text.HAL_PWREx_DisableDSIPinsPDActivation:00000000 HAL_PWREx_DisableDSIPinsPDActivation
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1044   .text.HAL_PWREx_DisableDSIPinsPDActivation:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1047   .text.HAL_PWREx_EnablePVM1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1053   .text.HAL_PWREx_EnablePVM1:00000000 HAL_PWREx_EnablePVM1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1065   .text.HAL_PWREx_EnablePVM1:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1068   .text.HAL_PWREx_DisablePVM1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1074   .text.HAL_PWREx_DisablePVM1:00000000 HAL_PWREx_DisablePVM1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1086   .text.HAL_PWREx_DisablePVM1:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1089   .text.HAL_PWREx_EnablePVM2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1095   .text.HAL_PWREx_EnablePVM2:00000000 HAL_PWREx_EnablePVM2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1107   .text.HAL_PWREx_EnablePVM2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1110   .text.HAL_PWREx_DisablePVM2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1116   .text.HAL_PWREx_DisablePVM2:00000000 HAL_PWREx_DisablePVM2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1128   .text.HAL_PWREx_DisablePVM2:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1131   .text.HAL_PWREx_EnablePVM3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1137   .text.HAL_PWREx_EnablePVM3:00000000 HAL_PWREx_EnablePVM3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1149   .text.HAL_PWREx_EnablePVM3:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1152   .text.HAL_PWREx_DisablePVM3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1158   .text.HAL_PWREx_DisablePVM3:00000000 HAL_PWREx_DisablePVM3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1170   .text.HAL_PWREx_DisablePVM3:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1173   .text.HAL_PWREx_EnablePVM4:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1179   .text.HAL_PWREx_EnablePVM4:00000000 HAL_PWREx_EnablePVM4
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1191   .text.HAL_PWREx_EnablePVM4:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1194   .text.HAL_PWREx_DisablePVM4:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1200   .text.HAL_PWREx_DisablePVM4:00000000 HAL_PWREx_DisablePVM4
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1212   .text.HAL_PWREx_DisablePVM4:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1215   .text.HAL_PWREx_ConfigPVM:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1221   .text.HAL_PWREx_ConfigPVM:00000000 HAL_PWREx_ConfigPVM
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1443   .text.HAL_PWREx_ConfigPVM:000001e8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1446   .text.HAL_PWREx_EnableLowPowerRunMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1452   .text.HAL_PWREx_EnableLowPowerRunMode:00000000 HAL_PWREx_EnableLowPowerRunMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1464   .text.HAL_PWREx_EnableLowPowerRunMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1467   .text.HAL_PWREx_DisableLowPowerRunMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1473   .text.HAL_PWREx_DisableLowPowerRunMode:00000000 HAL_PWREx_DisableLowPowerRunMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1512   .text.HAL_PWREx_DisableLowPowerRunMode:00000044 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1517   .text.HAL_PWREx_EnterSTOP0Mode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1523   .text.HAL_PWREx_EnterSTOP0Mode:00000000 HAL_PWREx_EnterSTOP0Mode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1566   .text.HAL_PWREx_EnterSTOP0Mode:00000030 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1570   .text.HAL_PWREx_EnterSTOP1Mode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1576   .text.HAL_PWREx_EnterSTOP1Mode:00000000 HAL_PWREx_EnterSTOP1Mode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1620   .text.HAL_PWREx_EnterSTOP1Mode:00000034 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1624   .text.HAL_PWREx_EnterSTOP2Mode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1630   .text.HAL_PWREx_EnterSTOP2Mode:00000000 HAL_PWREx_EnterSTOP2Mode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1674   .text.HAL_PWREx_EnterSTOP2Mode:00000034 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1678   .text.HAL_PWREx_EnterSHUTDOWNMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1684   .text.HAL_PWREx_EnterSHUTDOWNMode:00000000 HAL_PWREx_EnterSHUTDOWNMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1707   .text.HAL_PWREx_EnterSHUTDOWNMode:0000001c $d
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s 			page 34
 
 
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1711   .text.HAL_PWREx_PVM1Callback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1717   .text.HAL_PWREx_PVM1Callback:00000000 HAL_PWREx_PVM1Callback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1724   .text.HAL_PWREx_PVM2Callback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1730   .text.HAL_PWREx_PVM2Callback:00000000 HAL_PWREx_PVM2Callback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1737   .text.HAL_PWREx_PVM3Callback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1743   .text.HAL_PWREx_PVM3Callback:00000000 HAL_PWREx_PVM3Callback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1750   .text.HAL_PWREx_PVM4Callback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1756   .text.HAL_PWREx_PVM4Callback:00000000 HAL_PWREx_PVM4Callback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1763   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1769   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000000 HAL_PWREx_PVD_PVM_IRQHandler
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYLMcuX.s:1832   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000074 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1711   .text.HAL_PWREx_PVM1Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1717   .text.HAL_PWREx_PVM1Callback:00000000 HAL_PWREx_PVM1Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1724   .text.HAL_PWREx_PVM2Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1730   .text.HAL_PWREx_PVM2Callback:00000000 HAL_PWREx_PVM2Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1737   .text.HAL_PWREx_PVM3Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1743   .text.HAL_PWREx_PVM3Callback:00000000 HAL_PWREx_PVM3Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1750   .text.HAL_PWREx_PVM4Callback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1756   .text.HAL_PWREx_PVM4Callback:00000000 HAL_PWREx_PVM4Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1763   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1769   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000000 HAL_PWREx_PVD_PVM_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccWgNxaI.s:1832   .text.HAL_PWREx_PVD_PVM_IRQHandler:00000074 $d
 
 UNDEFINED SYMBOLS
 SystemCoreClock

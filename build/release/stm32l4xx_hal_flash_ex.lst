@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
   56 0044 7047     		bx	lr
   57              	.L6:
   58 0046 00BF     		.align	2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 2
 
 
   59              	.L5:
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  115 0054 1360     		str	r3, [r2]
  116 0056 E3E7     		b	.L7
  117              	.L16:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 3
 
 
  118              		.align	2
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  178              		@ frame_needed = 0, uses_anonymous_args = 0
  179 0000 10B5     		push	{r4, lr}
  180 0002 1446     		mov	r4, r2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 4
 
 
  181 0004 4A4B     		ldr	r3, .L39
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  235 008c DFF8ACC0 		ldr	ip, .L39+12
  236 0090 DCF82420 		ldr	r2, [ip, #36]
  237 0094 2A4B     		ldr	r3, .L39+16
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 5
 
 
  238 0096 03EA0212 		and	r2, r3, r2, lsl #4
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  292              	.L40:
  293              		.align	2
  294              	.L39:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 6
 
 
  295 0130 00000140 		.word	1073807360
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  351              	.L48:
  352 005e 0949     		ldr	r1, .L50
  353 0060 0B6B     		ldr	r3, [r1, #48]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 7
 
 
  354 0062 03F0FF23 		and	r3, r3, #-16711936
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  411              		.thumb
  412              		.thumb_func
  414              	FLASH_OB_UserConfig:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 8
 
 
  415              		@ args = 0, pretend = 0, frame = 0
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  469 0090 42F40022 		orr	r2, r2, #524288
  470              	.L67:
  471 0094 14F0800F 		tst	r4, #128
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 9
 
 
  472 0098 04D0     		beq	.L68
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  526              	.L59:
  527 0128 38BD     		pop	{r3, r4, r5, pc}
  528              	.L75:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 10
 
 
  529 012a 1A46     		mov	r2, r3
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  585 0064 43F40033 		orr	r3, r3, #131072
  586 0068 6361     		str	r3, [r4, #20]
  587 006a 4CF25030 		movw	r0, #50000
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 11
 
 
  588 006e FFF7FEFF 		bl	FLASH_WaitForLastOperation
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  642 00fc 0129     		cmp	r1, #1
  643 00fe 11D0     		beq	.L92
  644 0100 0229     		cmp	r1, #2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 12
 
 
  645 0102 A6D1     		bne	.L85
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  701 0018 13F0010F 		tst	r3, #1
  702 001c 16D1     		bne	.L108
  703 001e 0023     		movs	r3, #0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 13
 
 
  704 0020 1D46     		mov	r5, r3
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  758 0086 FFF7FEFF 		bl	FLASH_OB_PCROPConfig
  759 008a 0028     		cmp	r0, #0
  760 008c D9D0     		beq	.L100
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 14
 
 
  761 008e 0123     		movs	r3, #1
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  817 0050 F1E7     		b	.L114
  819              		.section	.text.HAL_FLASHEx_ConfigLVEPin,"ax",%progbits
  820              		.align	1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 15
 
 
  821              		.global	HAL_FLASHEx_ConfigLVEPin
@@ -898,7 +898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  876 0060 00000000 		.word	pFlash
  877 0064 00200240 		.word	1073881088
  879              		.section	.text.FLASH_PageErase,"ax",%progbits
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 16
 
 
  880              		.align	1
@@ -958,7 +958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  936              		.thumb
  937              		.thumb_func
  939              	HAL_FLASHEx_Erase_IT:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 17
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 17
 
 
  940              		@ args = 0, pretend = 0, frame = 0
@@ -1018,7 +1018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  994 006c 1A77     		strb	r2, [r3, #28]
  995 006e E3E7     		b	.L141
  996              	.L139:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 18
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 18
 
 
  997 0070 0E4B     		ldr	r3, .L147+4
@@ -1078,7 +1078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  1053 0016 1160     		str	r1, [r2]
  1054 0018 1168     		ldr	r1, [r2]
  1055 001a 41F40061 		orr	r1, r1, #2048
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 19
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 19
 
 
  1056 001e 1160     		str	r1, [r2]
@@ -1138,7 +1138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  1112 0018 FFF7FEFF 		bl	FLASH_WaitForLastOperation
  1113 001c 0646     		mov	r6, r0
  1114 001e 0028     		cmp	r0, #0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 20
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 20
 
 
  1115 0020 5BD1     		bne	.L158
@@ -1198,7 +1198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  1169 0098 08D0     		beq	.L162
  1170 009a 154A     		ldr	r2, .L172+4
  1171 009c 1368     		ldr	r3, [r2]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 21
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 21
 
 
  1172 009e 23F48063 		bic	r3, r3, #1024
@@ -1245,58 +1245,58 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 1
  1213 00ec 00000000 		.word	pFlash
  1214 00f0 00200240 		.word	1073881088
  1216              		.ident	"GCC: (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 15.2.1 20251203"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s 			page 22
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s 			page 22
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_flash_ex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:18     .text.FLASH_MassErase:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:23     .text.FLASH_MassErase:00000000 FLASH_MassErase
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:60     .text.FLASH_MassErase:00000048 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:63     .text.FLASH_OB_GetWRP:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:68     .text.FLASH_OB_GetWRP:00000000 FLASH_OB_GetWRP
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:120    .text.FLASH_OB_GetWRP:00000058 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:123    .text.FLASH_OB_GetRDP:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:128    .text.FLASH_OB_GetRDP:00000000 FLASH_OB_GetRDP
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:149    .text.FLASH_OB_GetRDP:0000001c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:152    .text.FLASH_OB_GetUser:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:157    .text.FLASH_OB_GetUser:00000000 FLASH_OB_GetUser
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:168    .text.FLASH_OB_GetUser:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:171    .text.FLASH_OB_GetPCROP:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:176    .text.FLASH_OB_GetPCROP:00000000 FLASH_OB_GetPCROP
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:295    .text.FLASH_OB_GetPCROP:00000130 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:303    .text.FLASH_OB_WRPConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:308    .text.FLASH_OB_WRPConfig:00000000 FLASH_OB_WRPConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:370    .text.FLASH_OB_WRPConfig:00000084 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:373    .text.FLASH_OB_RDPConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:378    .text.FLASH_OB_RDPConfig:00000000 FLASH_OB_RDPConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:406    .text.FLASH_OB_RDPConfig:00000038 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:409    .text.FLASH_OB_UserConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:414    .text.FLASH_OB_UserConfig:00000000 FLASH_OB_UserConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:534    .text.FLASH_OB_UserConfig:00000130 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:537    .text.FLASH_OB_PCROPConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:542    .text.FLASH_OB_PCROPConfig:00000000 FLASH_OB_PCROPConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:674    .text.FLASH_OB_PCROPConfig:00000144 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:680    .text.HAL_FLASHEx_OBProgram:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:686    .text.HAL_FLASHEx_OBProgram:00000000 HAL_FLASHEx_OBProgram
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:771    .text.HAL_FLASHEx_OBProgram:0000009c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:774    .text.HAL_FLASHEx_OBGetConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:780    .text.HAL_FLASHEx_OBGetConfig:00000000 HAL_FLASHEx_OBGetConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:820    .text.HAL_FLASHEx_ConfigLVEPin:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:826    .text.HAL_FLASHEx_ConfigLVEPin:00000000 HAL_FLASHEx_ConfigLVEPin
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:876    .text.HAL_FLASHEx_ConfigLVEPin:00000060 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:880    .text.FLASH_PageErase:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:886    .text.FLASH_PageErase:00000000 FLASH_PageErase
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:930    .text.FLASH_PageErase:00000058 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:933    .text.HAL_FLASHEx_Erase_IT:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:939    .text.HAL_FLASHEx_Erase_IT:00000000 HAL_FLASHEx_Erase_IT
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:1028   .text.HAL_FLASHEx_Erase_IT:000000a8 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:1032   .text.FLASH_FlushCaches:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:1038   .text.FLASH_FlushCaches:00000000 FLASH_FlushCaches
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:1088   .text.FLASH_FlushCaches:0000005c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:1092   .text.HAL_FLASHEx_Erase:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:1098   .text.HAL_FLASHEx_Erase:00000000 HAL_FLASHEx_Erase
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccRbIHnB.s:1213   .text.HAL_FLASHEx_Erase:000000ec $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:18     .text.FLASH_MassErase:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:23     .text.FLASH_MassErase:00000000 FLASH_MassErase
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:60     .text.FLASH_MassErase:00000048 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:63     .text.FLASH_OB_GetWRP:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:68     .text.FLASH_OB_GetWRP:00000000 FLASH_OB_GetWRP
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:120    .text.FLASH_OB_GetWRP:00000058 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:123    .text.FLASH_OB_GetRDP:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:128    .text.FLASH_OB_GetRDP:00000000 FLASH_OB_GetRDP
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:149    .text.FLASH_OB_GetRDP:0000001c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:152    .text.FLASH_OB_GetUser:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:157    .text.FLASH_OB_GetUser:00000000 FLASH_OB_GetUser
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:168    .text.FLASH_OB_GetUser:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:171    .text.FLASH_OB_GetPCROP:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:176    .text.FLASH_OB_GetPCROP:00000000 FLASH_OB_GetPCROP
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:295    .text.FLASH_OB_GetPCROP:00000130 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:303    .text.FLASH_OB_WRPConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:308    .text.FLASH_OB_WRPConfig:00000000 FLASH_OB_WRPConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:370    .text.FLASH_OB_WRPConfig:00000084 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:373    .text.FLASH_OB_RDPConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:378    .text.FLASH_OB_RDPConfig:00000000 FLASH_OB_RDPConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:406    .text.FLASH_OB_RDPConfig:00000038 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:409    .text.FLASH_OB_UserConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:414    .text.FLASH_OB_UserConfig:00000000 FLASH_OB_UserConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:534    .text.FLASH_OB_UserConfig:00000130 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:537    .text.FLASH_OB_PCROPConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:542    .text.FLASH_OB_PCROPConfig:00000000 FLASH_OB_PCROPConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:674    .text.FLASH_OB_PCROPConfig:00000144 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:680    .text.HAL_FLASHEx_OBProgram:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:686    .text.HAL_FLASHEx_OBProgram:00000000 HAL_FLASHEx_OBProgram
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:771    .text.HAL_FLASHEx_OBProgram:0000009c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:774    .text.HAL_FLASHEx_OBGetConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:780    .text.HAL_FLASHEx_OBGetConfig:00000000 HAL_FLASHEx_OBGetConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:820    .text.HAL_FLASHEx_ConfigLVEPin:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:826    .text.HAL_FLASHEx_ConfigLVEPin:00000000 HAL_FLASHEx_ConfigLVEPin
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:876    .text.HAL_FLASHEx_ConfigLVEPin:00000060 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:880    .text.FLASH_PageErase:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:886    .text.FLASH_PageErase:00000000 FLASH_PageErase
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:930    .text.FLASH_PageErase:00000058 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:933    .text.HAL_FLASHEx_Erase_IT:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:939    .text.HAL_FLASHEx_Erase_IT:00000000 HAL_FLASHEx_Erase_IT
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:1028   .text.HAL_FLASHEx_Erase_IT:000000a8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:1032   .text.FLASH_FlushCaches:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:1038   .text.FLASH_FlushCaches:00000000 FLASH_FlushCaches
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:1088   .text.FLASH_FlushCaches:0000005c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:1092   .text.HAL_FLASHEx_Erase:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:1098   .text.HAL_FLASHEx_Erase:00000000 HAL_FLASHEx_Erase
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccKgFViI.s:1213   .text.HAL_FLASHEx_Erase:000000ec $d
 
 UNDEFINED SYMBOLS
 FLASH_WaitForLastOperation

@@ -42,7 +42,7 @@ static char get_digit(uint32_t data, uint8_t digit_index) {
     return (char)(((data / (uint32_t)(pow(10.0, (double)digit_index) + 0.5)) % 10) + '0');
 }
 
-void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data, uint8_t num_bytes) {
+print_error_e print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data, uint8_t num_bytes) {
 
 #define ONE_BYTE_BASE_10_LEN        (3)
 #define TWO_BYTE_BASE_10_LEN        (5)
@@ -50,7 +50,32 @@ void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e en
 #define FOUR_BYTE_BASE_10_LEN       (10)
 
     if (str == NULL) {
-        return;
+        return STRING_IS_EMPTY;
+    }
+
+    /* TODO: Check for error when user doesn't allocate enough bytes or maybe too many bytes */
+
+    uint8_t base_10_malloc_bytes = 0;
+
+    switch(num_bytes) {
+        case ONE_DATA_BYTE: 
+            base_10_malloc_bytes = ONE_BYTE_BASE_10_LEN;
+            break;
+
+        case TWO_DATA_BYTE:
+            base_10_malloc_bytes = TWO_BYTE_BASE_10_LEN;
+            break;
+
+        case THREE_DATA_BYTE:
+            base_10_malloc_bytes = THREE_BYTE_BASE_10_LEN;
+            break;
+
+        case FOUR_DATA_BYTE:
+            base_10_malloc_bytes = FOUR_BYTE_BASE_10_LEN;
+            break;
+
+        default: 
+            break;
     }
 
     // Code became very repetitive with digits, so asked AI and it suggested to use array, so going with that approach 
@@ -60,22 +85,22 @@ void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e en
         digits[i] = get_digit(data, i);
     }
 
-    for (int8_t i = 0; i < sizeof(digits); i++) {
-        if (digits[i] == '0') {
-            digits[i] = ' ';
+    char* data_str = malloc(base_10_malloc_bytes); 
+
+    for (size_t i = 0; i < base_10_malloc_bytes; i++) {
+        data_str[i] = digits[base_10_malloc_bytes - 1 - i];
+    }   
+
+    for (int8_t i = 0; i < sizeof(data_str); i++) {
+        if (data_str[i] == '0') {
+            data_str[i] = ' ';
         }
         else {
             break;
         }
     }
 
-    char* data_str = malloc(ONE_BYTE_BASE_10_LEN); 
-
-    for (size_t i = 0; i < ONE_BYTE_BASE_10_LEN; i++) {
-        data_str[i] = digits[i];
-    }   
-
-    data_str[ONE_BYTE_BASE_10_LEN] = '\0';
+    data_str[base_10_malloc_bytes] = '\0';
 
     // write to screen
     uart_transmit(hlpuart1, str);
@@ -86,5 +111,7 @@ void print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e en
     }
 
     free(data_str);
+
+    return SUCCESS;
 }
 
