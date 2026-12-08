@@ -144,9 +144,17 @@ typedef struct {
     uint16_t gas_reading;       // 10 bits
 } bme_data_s;
 
+typedef struct {
+    uint32_t temp_celcius;
+    uint32_t pressure_pascals;
+    uint32_t humid_percent;
+    uint32_t gas_ohms;
+} bme_converted_data_s;
+
 // Functions
 
-bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings);
-bool read_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data);
+bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings, UART_HandleTypeDef *hlpuart1);
+bool read_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, UART_HandleTypeDef *hlpuart1);
+void convert_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data);
 
 #endif

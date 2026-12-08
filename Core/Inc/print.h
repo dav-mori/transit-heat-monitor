@@ -19,6 +19,8 @@ typedef enum {
 } print_error_e;
 
 void print(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending);
-print_error_e print_data(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data, uint8_t num_bytes);
+print_error_e print_decimal(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data, uint8_t num_bytes);
+print_error_e print_binary(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data, uint8_t num_bits);
+print_error_e print_hex(UART_HandleTypeDef *hlpuart1, const char* str, print_ending_e ending, uint32_t data, uint8_t num_hex);
 
 #endif

@@ -28,6 +28,4 @@ bool get_bit_flag(unsigned bit_index, uint8_t value);
 
 void toggle_and_wait(void);
 
-uint8_t num_bytes_needed(void);
-
 #endif
