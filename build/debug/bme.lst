@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
   42 000c 0193     		str	r3, [sp, #4]
   43 000e 0092     		str	r2, [sp]
   44 0010 0123     		movs	r3, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 2
 
 
   45              	.LVL1:
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
   23:Core/Src/bme.c ****     i2c_read(hi2c1, 0xED, data, 1);
   93              		.loc 1 23 5 is_stmt 1 view .LVU12
   94 000c 0123     		movs	r3, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 3
 
 
   95 000e 0246     		mov	r2, r0
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  143              	.LVL14:
  144              		.loc 1 31 26 view .LVU24
  145 0006 FFF7FEFF 		bl	malloc
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 4
 
 
  146              	.LVL15:
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  190              		.loc 1 41 5 view .LVU37
   42:Core/Src/bme.c ****     return combined_data;
  191              		.loc 1 42 5 view .LVU38
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 5
 
 
   43:Core/Src/bme.c **** }
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  242 0018 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
  243 001a 1D46     		mov	r5, r3
  244              	.LVL34:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 6
 
 
   49:Core/Src/bme.c ****     free(data);
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  293              		.loc 1 56 5 is_stmt 0 view .LVU61
  294 0014 FFF7FEFF 		bl	i2c_read
  295              	.LVL41:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 7
 
 
   57:Core/Src/bme.c ****     uint8_t res_heat_range = *data;
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
   66:Core/Src/bme.c ****     i2c_read(hi2c1, 0x00, data, 1);
  343              		.loc 1 66 5 is_stmt 1 view .LVU74
  344 000c 0123     		movs	r3, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 8
 
 
  345 000e 0246     		mov	r2, r0
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
   90:Core/Src/bme.c **** 
   91:Core/Src/bme.c ****     uint8_t *msb_data = malloc(1);
   92:Core/Src/bme.c ****     i2c_read(hi2c1, 0xEA, msb_data, 1); /* Read par_t1 MSB from reg 0xEA */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 9
 
 
   93:Core/Src/bme.c ****     uint8_t data_msb = *msb_data;
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  147:Core/Src/bme.c ****     i2c_read(hi2c1, 0x91, msb_data, 1); /* Read par_p2 MSB from reg 0x91 */
  148:Core/Src/bme.c ****     uint8_t data_msb = *msb_data;
  149:Core/Src/bme.c ****     free(msb_data);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 10
 
 
  150:Core/Src/bme.c **** 
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  204:Core/Src/bme.c ****     free(data);
  205:Core/Src/bme.c **** 
  206:Core/Src/bme.c ****     return (int8_t)par_p7;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 11
 
 
  207:Core/Src/bme.c **** }
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  261:Core/Src/bme.c ****     return (uint16_t)(((uint16_t)data_msb << 4) | data_lsb);
  262:Core/Src/bme.c **** }
  263:Core/Src/bme.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 12
 
 
  264:Core/Src/bme.c **** static uint16_t get_par_h2(I2C_HandleTypeDef *hi2c1) {
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  318:Core/Src/bme.c ****     free(data);
  319:Core/Src/bme.c **** 
  320:Core/Src/bme.c ****     return (int8_t)par_h7;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 13
 
 
  321:Core/Src/bme.c **** }
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  398              		.loc 1 354 5 view .LVU86
  355:Core/Src/bme.c **** 
  356:Core/Src/bme.c ****     uint8_t par_g1 = get_par_g1(hi2c1);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 14
 
 
  399              		.loc 1 356 5 view .LVU87
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  363:Core/Src/bme.c ****     var2 = (par_g1 + 784) * (((((par_g2 + 154009) * target_temp * 5) / 100) + 3276800) / 10);
  447              		.loc 1 363 5 is_stmt 1 view .LVU102
  448              		.loc 1 363 20 is_stmt 0 view .LVU103
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 15
 
 
  449 0044 08F54472 		add	r2, r8, #784
@@ -898,7 +898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  499              	.LVL73:
  500              		.loc 1 367 46 view .LVU123
  501 0092 FA38     		subs	r0, r0, #250
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 16
 
 
  502              		.loc 1 367 53 view .LVU124
@@ -958,7 +958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  552 0002 0646     		mov	r6, r0
   86:Core/Src/bme.c ****     i2c_read(hi2c1, 0xE9, lsb_data, 1); /* Read par_t1 LSB from reg 0xE9 */
  553              		.loc 1 86 5 is_stmt 1 view .LVU135
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 17
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 17
 
 
   86:Core/Src/bme.c ****     i2c_read(hi2c1, 0xE9, lsb_data, 1); /* Read par_t1 LSB from reg 0xE9 */
@@ -1018,7 +1018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
   93:Core/Src/bme.c ****     free(msb_data);
  596              		.loc 1 93 13 is_stmt 0 view .LVU148
  597 0034 2678     		ldrb	r6, [r4]	@ zero_extendqisi2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 18
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 18
 
 
  598              	.LVL92:
@@ -1078,7 +1078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  644 0010 8A21     		movs	r1, #138
  645 0012 3046     		mov	r0, r6
  646              	.LVL98:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 19
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 19
 
 
  101:Core/Src/bme.c ****     uint8_t data_lsb = *lsb_data;
@@ -1138,7 +1138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  687 0042 70BD     		pop	{r4, r5, r6, pc}
  111:Core/Src/bme.c **** 
  688              		.loc 1 111 1 view .LVU173
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 20
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 20
 
 
  689              		.cfi_endproc
@@ -1198,7 +1198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  117:Core/Src/bme.c **** 
  736              		.loc 1 117 5 is_stmt 1 view .LVU183
  737 001c 2046     		mov	r0, r4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 21
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 21
 
 
  738 001e FFF7FEFF 		bl	free
@@ -1258,7 +1258,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  406:Core/Src/bme.c ****     configure_reg(hi2c1, gas_heat.data, gas_heat.reg, gas_heat.start_bit, gas_heat.end_bit);
  407:Core/Src/bme.c **** 
  408:Core/Src/bme.c ****     /* NB_CONV */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 22
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 22
 
 
  409:Core/Src/bme.c ****     configure_reg(hi2c1, nb_conv.data, nb_conv.reg, nb_conv.start_bit, nb_conv.end_bit);
@@ -1318,7 +1318,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  463:Core/Src/bme.c ****     // print_decimal(hlpuart1, "Temperature Reading: ", NO_NEW_LINE, data->temp_reading, THREE_DATA
  464:Core/Src/bme.c ****     // print(hlpuart1, " | ", NO_NEW_LINE);
  465:Core/Src/bme.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 23
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 23
 
 
  466:Core/Src/bme.c ****     // print_decimal(hlpuart1, "Humidity Reading: ", NO_NEW_LINE, data->humid_reading, TWO_DATA_BYT
@@ -1378,7 +1378,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  786              	.LVL119:
  491:Core/Src/bme.c ****     int16_t  par_t2   = get_par_t2(hi2c1);      /* Reads par_t2: 0x8A (LSB) / 0x8B (MSB) */
  787              		.loc 1 491 5 is_stmt 1 view .LVU195
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 24
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 24
 
 
  788              		.loc 1 491 25 is_stmt 0 view .LVU196
@@ -1438,7 +1438,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  835              		.loc 1 498 32 view .LVU216
  836 0048 8030     		adds	r0, r0, #128
  837              		.loc 1 498 15 view .LVU217
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 25
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 25
 
 
  838 004a 0012     		asrs	r0, r0, #8
@@ -1498,7 +1498,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  128:Core/Src/bme.c ****     uint8_t data_lsb = *lsb_data;
  885              		.loc 1 128 5 is_stmt 0 view .LVU228
  886 0014 FFF7FEFF 		bl	i2c_read
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 26
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 26
 
 
  887              	.LVL135:
@@ -1558,7 +1558,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  929              		.align	1
  930              		.syntax unified
  931              		.thumb
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 27
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 27
 
 
  932              		.thumb_func
@@ -1618,7 +1618,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  146:Core/Src/bme.c ****     i2c_read(hi2c1, 0x91, msb_data, 1); /* Read par_p2 MSB from reg 0x91 */
  976              		.loc 1 146 25 is_stmt 0 view .LVU253
  977 0020 0120     		movs	r0, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 28
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 28
 
 
  978 0022 FFF7FEFF 		bl	malloc
@@ -1678,7 +1678,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1023 0000 38B5     		push	{r3, r4, r5, lr}
  1024              		.cfi_def_cfa_offset 16
  1025              		.cfi_offset 3, -16
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 29
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 29
 
 
  1026              		.cfi_offset 4, -12
@@ -1738,7 +1738,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1071              	get_par_p4:
  1072              	.LVL166:
  1073              	.LFB309:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 30
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 30
 
 
  163:Core/Src/bme.c ****     uint8_t *lsb_data = malloc(1);
@@ -1798,7 +1798,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1116              	.LVL174:
  1117 0026 0446     		mov	r4, r0
  1118              	.LVL175:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 31
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 31
 
 
  170:Core/Src/bme.c ****     uint8_t data_msb = *msb_data;
@@ -1858,7 +1858,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1164              		.cfi_offset 6, -8
  1165              		.cfi_offset 14, -4
  1166 0002 0646     		mov	r6, r0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 32
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 32
 
 
  178:Core/Src/bme.c ****     i2c_read(hi2c1, 0x96, lsb_data, 1); /* Read par_p5 LSB from reg 0x96 */
@@ -1918,7 +1918,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  185:Core/Src/bme.c ****     free(msb_data);
  1209              		.loc 1 185 5 is_stmt 1 view .LVU311
  185:Core/Src/bme.c ****     free(msb_data);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 33
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 33
 
 
  1210              		.loc 1 185 13 is_stmt 0 view .LVU312
@@ -1978,7 +1978,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1256              	.LVL197:
  193:Core/Src/bme.c ****     uint8_t par_p6 = *data;
  1257              		.loc 1 193 5 is_stmt 1 view .LVU323
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 34
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 34
 
 
  1258 000c 0123     		movs	r3, #1
@@ -2038,7 +2038,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1304              		.loc 1 201 5 is_stmt 1 view .LVU333
  201:Core/Src/bme.c ****     i2c_read(hi2c1, 0x98, data, 1); /* Read par_p7 from reg 0x98 */
  1305              		.loc 1 201 21 is_stmt 0 view .LVU334
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 35
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 35
 
 
  1306 0004 0120     		movs	r0, #1
@@ -2098,7 +2098,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  209:Core/Src/bme.c ****     uint8_t *lsb_data = malloc(1);
  1352              		.loc 1 209 53 is_stmt 0 view .LVU345
  1353 0000 70B5     		push	{r4, r5, r6, lr}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 36
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 36
 
 
  1354              		.cfi_def_cfa_offset 16
@@ -2158,7 +2158,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1397 002e 3046     		mov	r0, r6
  1398              	.LVL220:
  216:Core/Src/bme.c ****     uint8_t data_msb = *msb_data;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 37
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 37
 
 
  1399              		.loc 1 216 5 is_stmt 0 view .LVU357
@@ -2218,7 +2218,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1444              	.LVL225:
  224:Core/Src/bme.c ****     i2c_read(hi2c1, 0x9E, lsb_data, 1); /* Read par_p9 LSB from reg 0x9E */
  1445              		.loc 1 224 25 view .LVU369
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 38
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 38
 
 
  1446 0006 FFF7FEFF 		bl	malloc
@@ -2278,7 +2278,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1488 0036 2046     		mov	r0, r4
  1489 0038 FFF7FEFF 		bl	free
  1490              	.LVL237:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 39
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 39
 
 
  234:Core/Src/bme.c **** }
@@ -2338,7 +2338,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  239:Core/Src/bme.c ****     uint8_t par_p10 = *data;
  1537              		.loc 1 239 5 is_stmt 0 view .LVU392
  1538 0014 FFF7FEFF 		bl	i2c_read
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 40
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 40
 
 
  1539              	.LVL243:
@@ -2398,7 +2398,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  504:Core/Src/bme.c ****     int32_t var1, var2, var3;
  1587              		.loc 1 504 5 is_stmt 1 view .LVU401
  505:Core/Src/bme.c ****     uint32_t press_comp;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 41
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 41
 
 
  1588              		.loc 1 505 5 view .LVU402
@@ -2458,7 +2458,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1634              	.LVL259:
  514:Core/Src/bme.c ****     int8_t   par_p7    = get_par_p7(hi2c1);       /* Reads par_p7: 0x98 */
  1635              		.loc 1 514 5 is_stmt 1 view .LVU418
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 42
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 42
 
 
  1636              		.loc 1 514 26 is_stmt 0 view .LVU419
@@ -2518,7 +2518,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1683              	.LVL269:
  1684              		.loc 1 521 26 view .LVU437
  1685 0072 02FB05F5 		mul	r5, r2, r5
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 43
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 43
 
 
  1686              		.loc 1 521 45 view .LVU438
@@ -2578,7 +2578,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1734              		.loc 1 527 5 is_stmt 1 view .LVU458
  1735              		.loc 1 527 41 is_stmt 0 view .LVU459
  1736 00ac A3EB2133 		sub	r3, r3, r1, asr #12
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 44
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 44
 
 
  1737              	.LVL279:
@@ -2638,7 +2638,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1783 00de 01FB01F5 		mul	r5, r1, r1
  1784              		.loc 1 535 69 view .LVU480
  1785 00e2 05FB01F1 		mul	r1, r5, r1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 45
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 45
 
 
  1786              		.loc 1 535 98 view .LVU481
@@ -2698,7 +2698,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  250:Core/Src/bme.c ****     uint8_t *lsb_data = malloc(1);
  1835              		.loc 1 250 54 is_stmt 1 view -0
  1836              		.cfi_startproc
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 46
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 46
 
 
  1837              		@ args = 0, pretend = 0, frame = 0
@@ -2758,7 +2758,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  1879              	.LVL302:
  1880 002a 0446     		mov	r4, r0
  1881              	.LVL303:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 47
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 47
 
 
  257:Core/Src/bme.c ****     uint8_t data_msb = *msb_data;
@@ -2818,7 +2818,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  265:Core/Src/bme.c ****     i2c_read(hi2c1, 0xE2, lsb_data, 1); /* Read par_h2 LSB from reg 0xE2<7:4> */
  1928              		.loc 1 265 5 is_stmt 1 view .LVU517
  265:Core/Src/bme.c ****     i2c_read(hi2c1, 0xE2, lsb_data, 1); /* Read par_h2 LSB from reg 0xE2<7:4> */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 48
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 48
 
 
  1929              		.loc 1 265 25 is_stmt 0 view .LVU518
@@ -2878,7 +2878,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  272:Core/Src/bme.c ****     free(msb_data);
  1972              		.loc 1 272 5 is_stmt 1 view .LVU530
  272:Core/Src/bme.c ****     free(msb_data);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 49
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 49
 
 
  1973              		.loc 1 272 13 is_stmt 0 view .LVU531
@@ -2938,7 +2938,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  2019 000c 0123     		movs	r3, #1
  2020 000e 0246     		mov	r2, r0
  2021 0010 E421     		movs	r1, #228
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 50
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 50
 
 
  2022 0012 2846     		mov	r0, r5
@@ -2998,7 +2998,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  2067 0004 0120     		movs	r0, #1
  2068              	.LVL331:
  288:Core/Src/bme.c ****     i2c_read(hi2c1, 0xE5, data, 1); /* Read par_h4 from reg 0xE5 */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 51
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 51
 
 
  2069              		.loc 1 288 21 view .LVU553
@@ -3058,7 +3058,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  2115              		.cfi_def_cfa_offset 16
  2116              		.cfi_offset 3, -16
  2117              		.cfi_offset 4, -12
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 52
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 52
 
 
  2118              		.cfi_offset 5, -8
@@ -3118,7 +3118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  2163              	.LVL346:
  2164              	.LFB321:
  305:Core/Src/bme.c ****     uint8_t *data = malloc(1);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 53
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 53
 
 
  2165              		.loc 1 305 53 is_stmt 1 view -0
@@ -3178,7 +3178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  312:Core/Src/bme.c **** 
  2208              		.loc 1 312 1 view .LVU587
  2209              		.cfi_endproc
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 54
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 54
 
 
  2210              	.LFE321:
@@ -3238,7 +3238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  2256              		.loc 1 318 5 is_stmt 1 view .LVU597
  2257 001c 2046     		mov	r0, r4
  2258 001e FFF7FEFF 		bl	free
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 55
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 55
 
 
  2259              	.LVL361:
@@ -3262,11 +3262,11 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  2276              	.LFB331:
  540:Core/Src/bme.c **** 
  541:Core/Src/bme.c **** static void convert_humidity(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* conv
- 2277              		.loc 1 541 112 is_stmt 1 view -0
+ 2277              		.loc 1 541 142 is_stmt 1 view -0
  2278              		.cfi_startproc
  2279              		@ args = 0, pretend = 0, frame = 8
  2280              		@ frame_needed = 0, uses_anonymous_args = 0
- 2281              		.loc 1 541 112 is_stmt 0 view .LVU602
+ 2281              		.loc 1 541 142 is_stmt 0 view .LVU602
  2282 0000 2DE9F04F 		push	{r4, r5, r6, r7, r8, r9, r10, fp, lr}
  2283              		.cfi_def_cfa_offset 36
  2284              		.cfi_offset 4, -36
@@ -3281,1179 +3281,1246 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 1
  2293 0004 83B0     		sub	sp, sp, #12
  2294              		.cfi_def_cfa_offset 48
  2295 0006 0446     		mov	r4, r0
- 2296 0008 0D46     		mov	r5, r1
- 2297 000a 0092     		str	r2, [sp]
- 542:Core/Src/bme.c ****     int32_t var1, var2, var3, var4, var5, var6, temp_scaled, hum_comp;
- 2298              		.loc 1 542 5 is_stmt 1 view .LVU603
- 543:Core/Src/bme.c **** 
- 544:Core/Src/bme.c ****     uint16_t hum_adc  = data->humid_reading; /* Reads Field 0 hum_adc: 0x25 (MSB) / 0x26 (LSB) */
- 2299              		.loc 1 544 5 view .LVU604
- 2300              		.loc 1 544 14 is_stmt 0 view .LVU605
- 2301 000c 0E89     		ldrh	r6, [r1, #8]
- 2302              	.LVL363:
- 545:Core/Src/bme.c ****     uint16_t par_h1   = get_par_h1(hi2c1);     /* Reads par_h1: 0xE2<3:0> (LSB) / 0xE3 (MSB) */
- 2303              		.loc 1 545 5 is_stmt 1 view .LVU606
- 2304              		.loc 1 545 25 is_stmt 0 view .LVU607
- 2305 000e FFF7FEFF 		bl	get_par_h1
- 2306              	.LVL364:
- 2307              		.loc 1 545 25 view .LVU608
- 2308 0012 0190     		str	r0, [sp, #4]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 56
+ 2296 0008 1546     		mov	r5, r2
+ 542:Core/Src/bme.c ****     int32_t var1, var2;
+ 2297              		.loc 1 542 5 is_stmt 1 view .LVU603
+ 543:Core/Src/bme.c ****     int64_t var3, var4, var5, var6;
+ 2298              		.loc 1 543 5 view .LVU604
+ 544:Core/Src/bme.c ****     int32_t temp_scaled, hum_comp;
+ 2299              		.loc 1 544 5 view .LVU605
+ 545:Core/Src/bme.c **** 
+ 546:Core/Src/bme.c ****     uint16_t hum_adc  = data->humid_reading; /* Reads Field 0 hum_adc: 0x25 (MSB) / 0x26 (LSB) */
+ 2300              		.loc 1 546 5 view .LVU606
+ 2301              		.loc 1 546 14 is_stmt 0 view .LVU607
+ 2302 000a 0E89     		ldrh	r6, [r1, #8]
+ 2303              	.LVL363:
+ 547:Core/Src/bme.c ****     uint16_t par_h1   = get_par_h1(hi2c1);     /* Reads par_h1: 0xE2<3:0> (LSB) / 0xE3 (MSB) */
+ 2304              		.loc 1 547 5 is_stmt 1 view .LVU608
+ 2305              		.loc 1 547 25 is_stmt 0 view .LVU609
+ 2306 000c FFF7FEFF 		bl	get_par_h1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 56
 
 
- 2309              	.LVL365:
- 546:Core/Src/bme.c ****     uint16_t par_h2   = get_par_h2(hi2c1);     /* Reads par_h2: 0xE2<7:4> (LSB) / 0xE1 (MSB) */
- 2310              		.loc 1 546 5 is_stmt 1 view .LVU609
- 2311              		.loc 1 546 25 is_stmt 0 view .LVU610
- 2312 0014 2046     		mov	r0, r4
- 2313 0016 FFF7FEFF 		bl	get_par_h2
- 2314              	.LVL366:
- 2315 001a 8346     		mov	fp, r0
- 2316              	.LVL367:
- 547:Core/Src/bme.c ****     int8_t   par_h3   = get_par_h3(hi2c1);     /* Reads par_h3: 0xE4 */
- 2317              		.loc 1 547 5 is_stmt 1 view .LVU611
- 2318              		.loc 1 547 25 is_stmt 0 view .LVU612
- 2319 001c 2046     		mov	r0, r4
- 2320 001e FFF7FEFF 		bl	get_par_h3
- 2321              	.LVL368:
- 2322 0022 8246     		mov	r10, r0
- 2323              	.LVL369:
- 548:Core/Src/bme.c ****     int8_t   par_h4   = get_par_h4(hi2c1);     /* Reads par_h4: 0xE5 */
- 2324              		.loc 1 548 5 is_stmt 1 view .LVU613
- 2325              		.loc 1 548 25 is_stmt 0 view .LVU614
- 2326 0024 2046     		mov	r0, r4
- 2327 0026 FFF7FEFF 		bl	get_par_h4
- 2328              	.LVL370:
- 2329 002a 8146     		mov	r9, r0
- 2330              	.LVL371:
- 549:Core/Src/bme.c ****     int8_t   par_h5   = get_par_h5(hi2c1);     /* Reads par_h5: 0xE6 */
- 2331              		.loc 1 549 5 is_stmt 1 view .LVU615
- 2332              		.loc 1 549 25 is_stmt 0 view .LVU616
- 2333 002c 2046     		mov	r0, r4
- 2334 002e FFF7FEFF 		bl	get_par_h5
- 2335              	.LVL372:
- 2336 0032 8046     		mov	r8, r0
- 2337              	.LVL373:
- 550:Core/Src/bme.c ****     uint8_t  par_h6   = get_par_h6(hi2c1);     /* Reads par_h6: 0xE7 */
- 2338              		.loc 1 550 5 is_stmt 1 view .LVU617
- 2339              		.loc 1 550 25 is_stmt 0 view .LVU618
- 2340 0034 2046     		mov	r0, r4
- 2341 0036 FFF7FEFF 		bl	get_par_h6
- 2342              	.LVL374:
- 2343 003a 0746     		mov	r7, r0
- 2344              	.LVL375:
- 551:Core/Src/bme.c ****     int8_t   par_h7   = get_par_h7(hi2c1);     /* Reads par_h7: 0xE8 */
- 2345              		.loc 1 551 5 is_stmt 1 view .LVU619
- 2346              		.loc 1 551 25 is_stmt 0 view .LVU620
- 2347 003c 2046     		mov	r0, r4
- 2348 003e FFF7FEFF 		bl	get_par_h7
- 2349              	.LVL376:
- 552:Core/Src/bme.c **** 
- 553:Core/Src/bme.c ****     temp_scaled = (int32_t)(data->temp_reading);
- 2350              		.loc 1 553 5 is_stmt 1 view .LVU621
- 2351              		.loc 1 553 33 is_stmt 0 view .LVU622
- 2352 0042 6A68     		ldr	r2, [r5, #4]
- 2353              	.LVL377:
- 554:Core/Src/bme.c ****     var1 = (int32_t)hum_adc - (int32_t)((int32_t)par_h1 << 4) - (((temp_scaled * (int32_t)par_h3) /
- 2354              		.loc 1 554 5 is_stmt 1 view .LVU623
- 2355              		.loc 1 554 29 is_stmt 0 view .LVU624
- 2356 0044 0199     		ldr	r1, [sp, #4]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 57
+ 2307              	.LVL364:
+ 2308              		.loc 1 547 25 view .LVU610
+ 2309 0010 0190     		str	r0, [sp, #4]
+ 2310              	.LVL365:
+ 548:Core/Src/bme.c ****     uint16_t par_h2   = get_par_h2(hi2c1);     /* Reads par_h2: 0xE2<7:4> (LSB) / 0xE1 (MSB) */
+ 2311              		.loc 1 548 5 is_stmt 1 view .LVU611
+ 2312              		.loc 1 548 25 is_stmt 0 view .LVU612
+ 2313 0012 2046     		mov	r0, r4
+ 2314 0014 FFF7FEFF 		bl	get_par_h2
+ 2315              	.LVL366:
+ 2316 0018 8346     		mov	fp, r0
+ 2317              	.LVL367:
+ 549:Core/Src/bme.c ****     int8_t   par_h3   = get_par_h3(hi2c1);     /* Reads par_h3: 0xE4 */
+ 2318              		.loc 1 549 5 is_stmt 1 view .LVU613
+ 2319              		.loc 1 549 25 is_stmt 0 view .LVU614
+ 2320 001a 2046     		mov	r0, r4
+ 2321 001c FFF7FEFF 		bl	get_par_h3
+ 2322              	.LVL368:
+ 2323 0020 8246     		mov	r10, r0
+ 2324              	.LVL369:
+ 550:Core/Src/bme.c ****     int8_t   par_h4   = get_par_h4(hi2c1);     /* Reads par_h4: 0xE5 */
+ 2325              		.loc 1 550 5 is_stmt 1 view .LVU615
+ 2326              		.loc 1 550 25 is_stmt 0 view .LVU616
+ 2327 0022 2046     		mov	r0, r4
+ 2328 0024 FFF7FEFF 		bl	get_par_h4
+ 2329              	.LVL370:
+ 2330 0028 8146     		mov	r9, r0
+ 2331              	.LVL371:
+ 551:Core/Src/bme.c ****     int8_t   par_h5   = get_par_h5(hi2c1);     /* Reads par_h5: 0xE6 */
+ 2332              		.loc 1 551 5 is_stmt 1 view .LVU617
+ 2333              		.loc 1 551 25 is_stmt 0 view .LVU618
+ 2334 002a 2046     		mov	r0, r4
+ 2335 002c FFF7FEFF 		bl	get_par_h5
+ 2336              	.LVL372:
+ 2337 0030 8046     		mov	r8, r0
+ 2338              	.LVL373:
+ 552:Core/Src/bme.c ****     uint8_t  par_h6   = get_par_h6(hi2c1);     /* Reads par_h6: 0xE7 */
+ 2339              		.loc 1 552 5 is_stmt 1 view .LVU619
+ 2340              		.loc 1 552 25 is_stmt 0 view .LVU620
+ 2341 0032 2046     		mov	r0, r4
+ 2342 0034 FFF7FEFF 		bl	get_par_h6
+ 2343              	.LVL374:
+ 2344 0038 0746     		mov	r7, r0
+ 2345              	.LVL375:
+ 553:Core/Src/bme.c ****     int8_t   par_h7   = get_par_h7(hi2c1);     /* Reads par_h7: 0xE8 */
+ 2346              		.loc 1 553 5 is_stmt 1 view .LVU621
+ 2347              		.loc 1 553 25 is_stmt 0 view .LVU622
+ 2348 003a 2046     		mov	r0, r4
+ 2349 003c FFF7FEFF 		bl	get_par_h7
+ 2350              	.LVL376:
+ 554:Core/Src/bme.c **** 
+ 555:Core/Src/bme.c ****     temp_scaled = (int32_t)(converted_data->temp_celcius);
+ 2351              		.loc 1 555 5 is_stmt 1 view .LVU623
+ 2352              		.loc 1 555 43 is_stmt 0 view .LVU624
+ 2353 0040 2C68     		ldr	r4, [r5]
+ 2354              	.LVL377:
+ 556:Core/Src/bme.c ****     var1 = (int32_t)hum_adc - (int32_t)((int32_t)par_h1 << 4) - (((temp_scaled * (int32_t)par_h3) /
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 57
 
 
- 2357 0046 A6EB0114 		sub	r4, r6, r1, lsl #4
- 2358              	.LVL378:
- 2359              		.loc 1 554 80 view .LVU625
- 2360 004a 5346     		mov	r3, r10
- 2361 004c 02FB03F3 		mul	r3, r2, r3
- 2362              		.loc 1 554 99 view .LVU626
- 2363 0050 2249     		ldr	r1, .L65
- 2364 0052 81FB0365 		smull	r6, r5, r1, r3
- 2365              	.LVL379:
- 2366              		.loc 1 554 99 view .LVU627
- 2367 0056 DB17     		asrs	r3, r3, #31
- 2368 0058 C3EB6513 		rsb	r3, r3, r5, asr #5
- 2369              		.loc 1 554 10 view .LVU628
- 2370 005c A4EB6304 		sub	r4, r4, r3, asr #1
- 2371              	.LVL380:
- 555:Core/Src/bme.c ****     var2 = ((int32_t)par_h2 * (((temp_scaled * (int32_t)par_h4) / ((int32_t)100)) + (((temp_scaled 
- 2372              		.loc 1 555 5 is_stmt 1 view .LVU629
- 2373              		.loc 1 555 46 is_stmt 0 view .LVU630
- 2374 0060 4D46     		mov	r5, r9
- 2375 0062 02FB05F5 		mul	r5, r2, r5
- 2376              		.loc 1 555 65 view .LVU631
- 2377 0066 81FB0563 		smull	r6, r3, r1, r5
- 2378 006a ED17     		asrs	r5, r5, #31
- 2379 006c C5EB6315 		rsb	r5, r5, r3, asr #5
- 2380              		.loc 1 555 116 view .LVU632
- 2381 0070 4346     		mov	r3, r8
- 2382 0072 02FB03F3 		mul	r3, r2, r3
- 2383              		.loc 1 555 135 view .LVU633
- 2384 0076 81FB03C6 		smull	ip, r6, r1, r3
- 2385 007a DB17     		asrs	r3, r3, #31
- 2386 007c C3EB6613 		rsb	r3, r3, r6, asr #5
- 2387              		.loc 1 555 100 view .LVU634
- 2388 0080 02FB03F3 		mul	r3, r2, r3
- 2389              		.loc 1 555 154 view .LVU635
- 2390 0084 9E11     		asrs	r6, r3, #6
- 2391              		.loc 1 555 160 view .LVU636
- 2392 0086 81FB06C6 		smull	ip, r6, r1, r6
+ 2355              		.loc 1 556 5 is_stmt 1 view .LVU625
+ 2356              		.loc 1 556 29 is_stmt 0 view .LVU626
+ 2357 0042 019A     		ldr	r2, [sp, #4]
+ 2358 0044 A6EB0212 		sub	r2, r6, r2, lsl #4
+ 2359              		.loc 1 556 80 view .LVU627
+ 2360 0048 5346     		mov	r3, r10
+ 2361 004a 04FB03F3 		mul	r3, r4, r3
+ 2362              		.loc 1 556 99 view .LVU628
+ 2363 004e 364E     		ldr	r6, .L65
+ 2364              	.LVL378:
+ 2365              		.loc 1 556 99 view .LVU629
+ 2366 0050 86FB03C1 		smull	ip, r1, r6, r3
+ 2367 0054 DB17     		asrs	r3, r3, #31
+ 2368 0056 C3EB6113 		rsb	r3, r3, r1, asr #5
+ 2369              		.loc 1 556 10 view .LVU630
+ 2370 005a A2EB6302 		sub	r2, r2, r3, asr #1
+ 2371              	.LVL379:
+ 557:Core/Src/bme.c ****     var2 = ((int32_t)par_h2 * (((temp_scaled * (int32_t)par_h4) / ((int32_t)100)) + (((temp_scaled 
+ 2372              		.loc 1 557 5 is_stmt 1 view .LVU631
+ 2373              		.loc 1 557 46 is_stmt 0 view .LVU632
+ 2374 005e 4946     		mov	r1, r9
+ 2375 0060 04FB01F1 		mul	r1, r4, r1
+ 2376              		.loc 1 557 65 view .LVU633
+ 2377 0064 86FB01C3 		smull	ip, r3, r6, r1
+ 2378 0068 C917     		asrs	r1, r1, #31
+ 2379 006a C1EB6311 		rsb	r1, r1, r3, asr #5
+ 2380              		.loc 1 557 116 view .LVU634
+ 2381 006e 4346     		mov	r3, r8
+ 2382 0070 04FB03F3 		mul	r3, r4, r3
+ 2383              		.loc 1 557 135 view .LVU635
+ 2384 0074 86FB03EC 		smull	lr, ip, r6, r3
+ 2385 0078 DB17     		asrs	r3, r3, #31
+ 2386 007a C3EB6C13 		rsb	r3, r3, ip, asr #5
+ 2387              		.loc 1 557 100 view .LVU636
+ 2388 007e 04FB03F3 		mul	r3, r4, r3
+ 2389              		.loc 1 557 154 view .LVU637
+ 2390 0082 4FEAA31C 		asr	ip, r3, #6
+ 2391              		.loc 1 557 160 view .LVU638
+ 2392 0086 86FB0CEC 		smull	lr, ip, r6, ip
  2393 008a DB17     		asrs	r3, r3, #31
- 2394 008c C3EB6613 		rsb	r3, r3, r6, asr #5
- 2395              		.loc 1 555 83 view .LVU637
- 2396 0090 1D44     		add	r5, r5, r3
- 2397              		.loc 1 555 178 view .LVU638
- 2398 0092 05F58045 		add	r5, r5, #16384
- 2399              		.loc 1 555 29 view .LVU639
+ 2394 008c C3EB6C13 		rsb	r3, r3, ip, asr #5
+ 2395              		.loc 1 557 83 view .LVU639
+ 2396 0090 1944     		add	r1, r1, r3
+ 2397              		.loc 1 557 178 view .LVU640
+ 2398 0092 01F58041 		add	r1, r1, #16384
+ 2399              		.loc 1 557 29 view .LVU641
  2400 0096 5B46     		mov	r3, fp
- 2401 0098 05FB03F3 		mul	r3, r5, r3
- 2402              		.loc 1 555 10 view .LVU640
- 2403 009c 9B12     		asrs	r3, r3, #10
- 2404              	.LVL381:
- 556:Core/Src/bme.c ****     var3 = var1 * var2;
- 2405              		.loc 1 556 5 is_stmt 1 view .LVU641
- 2406              		.loc 1 556 10 is_stmt 0 view .LVU642
- 2407 009e 04FB03F3 		mul	r3, r4, r3
- 2408              	.LVL382:
- 557:Core/Src/bme.c ****     var4 = (((int32_t)par_h6 << 7) + ((temp_scaled * (int32_t)par_h7) / ((int32_t)100))) >> 4;
- 2409              		.loc 1 557 5 is_stmt 1 view .LVU643
- 2410              		.loc 1 557 52 is_stmt 0 view .LVU644
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 58
+ 2401 0098 01FB03F3 		mul	r3, r1, r3
+ 2402              		.loc 1 557 10 view .LVU642
+ 2403 009c 9912     		asrs	r1, r3, #10
+ 2404              	.LVL380:
+ 558:Core/Src/bme.c ****     var3 = var1 * var2;
+ 2405              		.loc 1 558 5 is_stmt 1 view .LVU643
+ 2406              		.loc 1 558 17 is_stmt 0 view .LVU644
+ 2407 009e 02FB01F1 		mul	r1, r2, r1
+ 2408              	.LVL381:
+ 2409              		.loc 1 558 10 view .LVU645
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 58
 
 
- 2411 00a2 02FB00F0 		mul	r0, r2, r0
- 2412              	.LVL383:
- 2413              		.loc 1 557 71 view .LVU645
- 2414 00a6 81FB0021 		smull	r2, r1, r1, r0
- 2415              	.LVL384:
- 2416              		.loc 1 557 71 view .LVU646
- 2417 00aa C217     		asrs	r2, r0, #31
- 2418 00ac C2EB6112 		rsb	r2, r2, r1, asr #5
- 2419              		.loc 1 557 36 view .LVU647
- 2420 00b0 02EBC712 		add	r2, r2, r7, lsl #7
- 2421              		.loc 1 557 10 view .LVU648
- 2422 00b4 1211     		asrs	r2, r2, #4
- 2423              	.LVL385:
- 558:Core/Src/bme.c ****     var5 = ((var3 >> 14) * (var3 >> 14)) >> 10;
- 2424              		.loc 1 558 5 is_stmt 1 view .LVU649
- 2425              		.loc 1 558 19 is_stmt 0 view .LVU650
- 2426 00b6 9913     		asrs	r1, r3, #14
- 2427              		.loc 1 558 26 view .LVU651
- 2428 00b8 01FB01F1 		mul	r1, r1, r1
- 2429              		.loc 1 558 10 view .LVU652
- 2430 00bc 8912     		asrs	r1, r1, #10
- 2431              	.LVL386:
- 559:Core/Src/bme.c ****     var6 = (var4 * var5) >> 1;
- 2432              		.loc 1 559 5 is_stmt 1 view .LVU653
- 2433              		.loc 1 559 18 is_stmt 0 view .LVU654
- 2434 00be 01FB02F2 		mul	r2, r1, r2
- 2435              	.LVL387:
- 560:Core/Src/bme.c ****     hum_comp = (var3 + var6) >> 12;
- 2436              		.loc 1 560 5 is_stmt 1 view .LVU655
- 2437              		.loc 1 560 22 is_stmt 0 view .LVU656
- 2438 00c2 03EB6203 		add	r3, r3, r2, asr #1
- 2439              	.LVL388:
- 561:Core/Src/bme.c ****     hum_comp = (((var3 + var6) >> 10) * ((int32_t)1000)) >> 12;
- 2440              		.loc 1 561 5 is_stmt 1 view .LVU657
- 2441              		.loc 1 561 32 is_stmt 0 view .LVU658
- 2442 00c6 9B12     		asrs	r3, r3, #10
- 2443              	.LVL389:
- 2444              		.loc 1 561 39 view .LVU659
- 2445 00c8 4FF47A72 		mov	r2, #1000
- 2446              	.LVL390:
- 2447              		.loc 1 561 39 view .LVU660
- 2448 00cc 02FB03F3 		mul	r3, r2, r3
- 2449              		.loc 1 561 14 view .LVU661
- 2450 00d0 1B13     		asrs	r3, r3, #12
- 2451              	.LVL391:
- 562:Core/Src/bme.c **** 
- 563:Core/Src/bme.c ****     converted_data->humid_percent = hum_comp;
- 2452              		.loc 1 563 5 is_stmt 1 view .LVU662
- 2453              		.loc 1 563 35 is_stmt 0 view .LVU663
- 2454 00d2 009A     		ldr	r2, [sp]
- 2455 00d4 9360     		str	r3, [r2, #8]
- 2456              	.LVL392:
- 564:Core/Src/bme.c **** }
- 2457              		.loc 1 564 1 view .LVU664
- 2458 00d6 03B0     		add	sp, sp, #12
- 2459              		.cfi_def_cfa_offset 36
- 2460              	.LVL393:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 59
+ 2410 00a2 CA17     		asrs	r2, r1, #31
+ 2411              	.LVL382:
+ 559:Core/Src/bme.c ****     var4 = (((int32_t)par_h6 << 7) + ((temp_scaled * (int32_t)par_h7) / ((int32_t)100))) >> 4;
+ 2412              		.loc 1 559 5 is_stmt 1 view .LVU646
+ 2413              		.loc 1 559 52 is_stmt 0 view .LVU647
+ 2414 00a4 04FB00F0 		mul	r0, r4, r0
+ 2415              	.LVL383:
+ 2416              		.loc 1 559 71 view .LVU648
+ 2417 00a8 86FB0036 		smull	r3, r6, r6, r0
+ 2418              	.LVL384:
+ 2419              		.loc 1 559 71 view .LVU649
+ 2420 00ac C017     		asrs	r0, r0, #31
+ 2421 00ae C0EB6610 		rsb	r0, r0, r6, asr #5
+ 2422              		.loc 1 559 36 view .LVU650
+ 2423 00b2 00EBC710 		add	r0, r0, r7, lsl #7
+ 2424              		.loc 1 559 90 view .LVU651
+ 2425 00b6 0611     		asrs	r6, r0, #4
+ 2426              		.loc 1 559 10 view .LVU652
+ 2427 00b8 C417     		asrs	r4, r0, #31
+ 2428              	.LVL385:
+ 560:Core/Src/bme.c ****     var5 = ((var3 >> 14) * (var3 >> 14)) >> 10;
+ 2429              		.loc 1 560 5 is_stmt 1 view .LVU653
+ 2430              		.loc 1 560 19 is_stmt 0 view .LVU654
+ 2431 00ba 8B0B     		lsrs	r3, r1, #14
+ 2432 00bc 43EA8243 		orr	r3, r3, r2, lsl #18
+ 2433              		.loc 1 560 26 view .LVU655
+ 2434 00c0 03FB02FC 		mul	ip, r3, r2
+ 2435              	.LVL386:
+ 2436              		.loc 1 560 26 view .LVU656
+ 2437 00c4 A3FB0330 		umull	r3, r0, r3, r3
+ 2438 00c8 00EB4C00 		add	r0, r0, ip, lsl #1
+ 2439              		.loc 1 560 10 view .LVU657
+ 2440 00cc 9B0A     		lsrs	r3, r3, #10
+ 2441 00ce 43EA8053 		orr	r3, r3, r0, lsl #22
+ 2442 00d2 8012     		asrs	r0, r0, #10
+ 2443              	.LVL387:
+ 561:Core/Src/bme.c ****     var6 = (var4 * var5) >> 1;
+ 2444              		.loc 1 561 5 is_stmt 1 view .LVU658
+ 2445              		.loc 1 561 18 is_stmt 0 view .LVU659
+ 2446 00d4 06FB00F0 		mul	r0, r6, r0
+ 2447              	.LVL388:
+ 2448              		.loc 1 561 18 view .LVU660
+ 2449 00d8 03FB0400 		mla	r0, r3, r4, r0
+ 2450 00dc A6FB0363 		umull	r6, r3, r6, r3
+ 2451              	.LVL389:
+ 2452              		.loc 1 561 18 view .LVU661
+ 2453 00e0 0344     		add	r3, r3, r0
+ 2454              		.loc 1 561 10 view .LVU662
+ 2455 00e2 7008     		lsrs	r0, r6, #1
+ 2456 00e4 40EAC370 		orr	r0, r0, r3, lsl #31
+ 2457              	.LVL390:
+ 562:Core/Src/bme.c ****     hum_comp = (var3 + var6) >> 12;
+ 2458              		.loc 1 562 5 is_stmt 1 view .LVU663
+ 2459              		.loc 1 562 22 is_stmt 0 view .LVU664
+ 2460 00e8 0918     		adds	r1, r1, r0
+ 2461              	.LVL391:
+ 2462              		.loc 1 562 22 view .LVU665
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 59
 
 
- 2461              		.loc 1 564 1 view .LVU665
- 2462              		@ sp needed
- 2463 00d8 BDE8F08F 		pop	{r4, r5, r6, r7, r8, r9, r10, fp, pc}
- 2464              	.LVL394:
- 2465              	.L66:
- 2466              		.loc 1 564 1 view .LVU666
- 2467              		.align	2
- 2468              	.L65:
- 2469 00dc 1F85EB51 		.word	1374389535
- 2470              		.cfi_endproc
- 2471              	.LFE331:
- 2473              		.section	.text.get_gas_range_f0,"ax",%progbits
- 2474              		.align	1
- 2475              		.syntax unified
- 2476              		.thumb
- 2477              		.thumb_func
- 2479              	get_gas_range_f0:
- 2480              	.LVL395:
- 2481              	.LFB323:
+ 2463 00ea 42EB6302 		adc	r2, r2, r3, asr #1
+ 2464              	.LVL392:
+ 563:Core/Src/bme.c ****     hum_comp = (((var3 + var6) >> 10) * ((int32_t)1000)) >> 12;
+ 2465              		.loc 1 563 5 is_stmt 1 view .LVU666
+ 2466              		.loc 1 563 32 is_stmt 0 view .LVU667
+ 2467 00ee 890A     		lsrs	r1, r1, #10
+ 2468              	.LVL393:
+ 2469              		.loc 1 563 32 view .LVU668
+ 2470 00f0 41EA8251 		orr	r1, r1, r2, lsl #22
+ 2471 00f4 9212     		asrs	r2, r2, #10
+ 2472              		.loc 1 563 39 view .LVU669
+ 2473 00f6 5001     		lsls	r0, r2, #5
+ 2474              	.LVL394:
+ 2475              		.loc 1 563 39 view .LVU670
+ 2476 00f8 40EAD160 		orr	r0, r0, r1, lsr #27
+ 2477 00fc 4B01     		lsls	r3, r1, #5
+ 2478              	.LVL395:
+ 2479              		.loc 1 563 39 view .LVU671
+ 2480 00fe 5B1A     		subs	r3, r3, r1
+ 2481 0100 60EB0200 		sbc	r0, r0, r2
+ 2482 0104 8000     		lsls	r0, r0, #2
+ 2483 0106 40EA9370 		orr	r0, r0, r3, lsr #30
+ 2484 010a 9B00     		lsls	r3, r3, #2
+ 2485 010c 5B18     		adds	r3, r3, r1
+ 2486 010e 42EB0002 		adc	r2, r2, r0
+ 2487 0112 D200     		lsls	r2, r2, #3
+ 2488 0114 42EA5372 		orr	r2, r2, r3, lsr #29
+ 2489              		.loc 1 563 58 view .LVU672
+ 2490 0118 C3F35323 		ubfx	r3, r3, #9, #20
+ 2491 011c 43EA0253 		orr	r3, r3, r2, lsl #20
+ 2492              	.LVL396:
+ 564:Core/Src/bme.c **** 
+ 565:Core/Src/bme.c ****     converted_data->humid_percent = hum_comp;
+ 2493              		.loc 1 565 5 is_stmt 1 view .LVU673
+ 2494              		.loc 1 565 35 is_stmt 0 view .LVU674
+ 2495 0120 AB60     		str	r3, [r5, #8]
+ 566:Core/Src/bme.c **** 
+ 567:Core/Src/bme.c **** //    /* Raw & calibration inputs */
+ 568:Core/Src/bme.c **** //     print_decimal(hlpuart1, "HUM_ADC: ",    NO_NEW_LINE, (int32_t)hum_adc, TWO_DATA_BYTE);
+ 569:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | PAR_H1: ",  NO_NEW_LINE, (int32_t)par_h1, TWO_DATA_BYTE);
+ 570:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | PAR_H2: ",  NO_NEW_LINE, (int32_t)par_h2, TWO_DATA_BYTE);
+ 571:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | PAR_H3: ",  NO_NEW_LINE, (int32_t)par_h3, ONE_DATA_BYTE);
+ 572:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | PAR_H4: ",  NO_NEW_LINE, (int32_t)par_h4, ONE_DATA_BYTE);
+ 573:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | PAR_H5: ",  NO_NEW_LINE, (int32_t)par_h5, ONE_DATA_BYTE);
+ 574:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | PAR_H6: ",  NO_NEW_LINE, (int32_t)par_h6, ONE_DATA_BYTE);
+ 575:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | PAR_H7: ",  NO_NEW_LINE, (int32_t)par_h7, ONE_DATA_BYTE);
+ 576:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | TEMP_SC: ", NEW_LINE, temp_scaled, FOUR_DATA_BYTE);
+ 577:Core/Src/bme.c **** 
+ 578:Core/Src/bme.c **** //     /* Intermediate & final compensated values */
+ 579:Core/Src/bme.c **** //     print_decimal(hlpuart1, "VAR1: ",       NO_NEW_LINE, var1, FOUR_DATA_BYTE);
+ 580:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | VAR2: ",     NO_NEW_LINE, var2, FOUR_DATA_BYTE);
+ 581:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | VAR3: ",     NO_NEW_LINE, var3, FOUR_DATA_BYTE);
+ 582:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | VAR4: ",     NO_NEW_LINE, var4, FOUR_DATA_BYTE);
+ 583:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | VAR5: ",     NO_NEW_LINE, var5, FOUR_DATA_BYTE);
+ 584:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | VAR6: ",     NO_NEW_LINE, var6, FOUR_DATA_BYTE);
+ 585:Core/Src/bme.c **** //     print_decimal(hlpuart1, " | HUM_COMP: ", NEW_LINE, hum_comp, FOUR_DATA_BYTE);
+ 586:Core/Src/bme.c **** }
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 60
+
+
+ 2496              		.loc 1 586 1 view .LVU675
+ 2497 0122 03B0     		add	sp, sp, #12
+ 2498              		.cfi_def_cfa_offset 36
+ 2499              		@ sp needed
+ 2500 0124 BDE8F08F 		pop	{r4, r5, r6, r7, r8, r9, r10, fp, pc}
+ 2501              	.LVL397:
+ 2502              	.L66:
+ 2503              		.loc 1 586 1 view .LVU676
+ 2504              		.align	2
+ 2505              	.L65:
+ 2506 0128 1F85EB51 		.word	1374389535
+ 2507              		.cfi_endproc
+ 2508              	.LFE331:
+ 2510              		.section	.text.get_gas_range_f0,"ax",%progbits
+ 2511              		.align	1
+ 2512              		.syntax unified
+ 2513              		.thumb
+ 2514              		.thumb_func
+ 2516              	get_gas_range_f0:
+ 2517              	.LVL398:
+ 2518              	.LFB323:
  327:Core/Src/bme.c ****     uint8_t *data = malloc(1);
- 2482              		.loc 1 327 59 is_stmt 1 view -0
- 2483              		.cfi_startproc
- 2484              		@ args = 0, pretend = 0, frame = 0
- 2485              		@ frame_needed = 0, uses_anonymous_args = 0
+ 2519              		.loc 1 327 59 is_stmt 1 view -0
+ 2520              		.cfi_startproc
+ 2521              		@ args = 0, pretend = 0, frame = 0
+ 2522              		@ frame_needed = 0, uses_anonymous_args = 0
  327:Core/Src/bme.c ****     uint8_t *data = malloc(1);
- 2486              		.loc 1 327 59 is_stmt 0 view .LVU668
- 2487 0000 38B5     		push	{r3, r4, r5, lr}
- 2488              		.cfi_def_cfa_offset 16
- 2489              		.cfi_offset 3, -16
- 2490              		.cfi_offset 4, -12
- 2491              		.cfi_offset 5, -8
- 2492              		.cfi_offset 14, -4
- 2493 0002 0546     		mov	r5, r0
+ 2523              		.loc 1 327 59 is_stmt 0 view .LVU678
+ 2524 0000 38B5     		push	{r3, r4, r5, lr}
+ 2525              		.cfi_def_cfa_offset 16
+ 2526              		.cfi_offset 3, -16
+ 2527              		.cfi_offset 4, -12
+ 2528              		.cfi_offset 5, -8
+ 2529              		.cfi_offset 14, -4
+ 2530 0002 0546     		mov	r5, r0
  328:Core/Src/bme.c ****     i2c_read(hi2c1, 0x2D, data, 1); /* Read Field 0 gas_range from reg 0x2D<3:0> */
- 2494              		.loc 1 328 5 is_stmt 1 view .LVU669
+ 2531              		.loc 1 328 5 is_stmt 1 view .LVU679
  328:Core/Src/bme.c ****     i2c_read(hi2c1, 0x2D, data, 1); /* Read Field 0 gas_range from reg 0x2D<3:0> */
- 2495              		.loc 1 328 21 is_stmt 0 view .LVU670
- 2496 0004 0120     		movs	r0, #1
- 2497              	.LVL396:
+ 2532              		.loc 1 328 21 is_stmt 0 view .LVU680
+ 2533 0004 0120     		movs	r0, #1
+ 2534              	.LVL399:
  328:Core/Src/bme.c ****     i2c_read(hi2c1, 0x2D, data, 1); /* Read Field 0 gas_range from reg 0x2D<3:0> */
- 2498              		.loc 1 328 21 view .LVU671
- 2499 0006 FFF7FEFF 		bl	malloc
- 2500              	.LVL397:
- 2501 000a 0446     		mov	r4, r0
- 2502              	.LVL398:
+ 2535              		.loc 1 328 21 view .LVU681
+ 2536 0006 FFF7FEFF 		bl	malloc
+ 2537              	.LVL400:
+ 2538 000a 0446     		mov	r4, r0
+ 2539              	.LVL401:
  329:Core/Src/bme.c ****     uint8_t gas_range = (*data) & 0x0F;
- 2503              		.loc 1 329 5 is_stmt 1 view .LVU672
- 2504 000c 0123     		movs	r3, #1
- 2505 000e 0246     		mov	r2, r0
- 2506 0010 2D21     		movs	r1, #45
- 2507 0012 2846     		mov	r0, r5
- 2508              	.LVL399:
+ 2540              		.loc 1 329 5 is_stmt 1 view .LVU682
+ 2541 000c 0123     		movs	r3, #1
+ 2542 000e 0246     		mov	r2, r0
+ 2543 0010 2D21     		movs	r1, #45
+ 2544 0012 2846     		mov	r0, r5
+ 2545              	.LVL402:
  329:Core/Src/bme.c ****     uint8_t gas_range = (*data) & 0x0F;
- 2509              		.loc 1 329 5 is_stmt 0 view .LVU673
- 2510 0014 FFF7FEFF 		bl	i2c_read
- 2511              	.LVL400:
- 330:Core/Src/bme.c ****     free(data);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 60
+ 2546              		.loc 1 329 5 is_stmt 0 view .LVU683
+ 2547 0014 FFF7FEFF 		bl	i2c_read
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 61
 
 
- 2512              		.loc 1 330 5 is_stmt 1 view .LVU674
+ 2548              	.LVL403:
  330:Core/Src/bme.c ****     free(data);
- 2513              		.loc 1 330 26 is_stmt 0 view .LVU675
- 2514 0018 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
+ 2549              		.loc 1 330 5 is_stmt 1 view .LVU684
  330:Core/Src/bme.c ****     free(data);
- 2515              		.loc 1 330 13 view .LVU676
- 2516 001a 03F00F03 		and	r3, r3, #15
- 2517 001e 1D46     		mov	r5, r3
- 2518              	.LVL401:
- 331:Core/Src/bme.c **** 
- 2519              		.loc 1 331 5 is_stmt 1 view .LVU677
- 2520 0020 2046     		mov	r0, r4
- 2521 0022 FFF7FEFF 		bl	free
- 2522              	.LVL402:
- 333:Core/Src/bme.c **** }
- 2523              		.loc 1 333 5 view .LVU678
- 334:Core/Src/bme.c **** 
- 2524              		.loc 1 334 1 is_stmt 0 view .LVU679
- 2525 0026 2846     		mov	r0, r5
- 2526 0028 38BD     		pop	{r3, r4, r5, pc}
- 334:Core/Src/bme.c **** 
- 2527              		.loc 1 334 1 view .LVU680
- 2528              		.cfi_endproc
- 2529              	.LFE323:
- 2531              		.section	.text.convert_gas,"ax",%progbits
- 2532              		.align	1
- 2533              		.syntax unified
- 2534              		.thumb
- 2535              		.thumb_func
- 2537              	convert_gas:
- 2538              	.LVL403:
- 2539              	.LFB332:
- 565:Core/Src/bme.c **** 
- 566:Core/Src/bme.c **** static void convert_gas(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted
- 2540              		.loc 1 566 107 is_stmt 1 view -0
- 2541              		.cfi_startproc
- 2542              		@ args = 0, pretend = 0, frame = 0
- 2543              		@ frame_needed = 0, uses_anonymous_args = 0
- 2544              		.loc 1 566 107 is_stmt 0 view .LVU682
- 2545 0000 38B5     		push	{r3, r4, r5, lr}
- 2546              		.cfi_def_cfa_offset 16
- 2547              		.cfi_offset 3, -16
- 2548              		.cfi_offset 4, -12
- 2549              		.cfi_offset 5, -8
- 2550              		.cfi_offset 14, -4
- 2551 0002 1546     		mov	r5, r2
- 567:Core/Src/bme.c ****     uint16_t gas_adc   = data->gas_reading;   /* Reads Field 0 gas_adc: 0x2C ([9:2]) / 0x2D<7:6> ([
- 2552              		.loc 1 567 5 is_stmt 1 view .LVU683
- 2553              		.loc 1 567 14 is_stmt 0 view .LVU684
- 2554 0004 4C89     		ldrh	r4, [r1, #10]
+ 2550              		.loc 1 330 26 is_stmt 0 view .LVU685
+ 2551 0018 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
+ 330:Core/Src/bme.c ****     free(data);
+ 2552              		.loc 1 330 13 view .LVU686
+ 2553 001a 03F00F03 		and	r3, r3, #15
+ 2554 001e 1D46     		mov	r5, r3
  2555              	.LVL404:
- 568:Core/Src/bme.c ****     uint8_t  gas_range = get_gas_range_f0(hi2c1); /* Reads Field 0 gas_range: 0x2D<3:0> */
- 2556              		.loc 1 568 5 is_stmt 1 view .LVU685
- 2557              		.loc 1 568 26 is_stmt 0 view .LVU686
- 2558 0006 FFF7FEFF 		bl	get_gas_range_f0
+ 331:Core/Src/bme.c **** 
+ 2556              		.loc 1 331 5 is_stmt 1 view .LVU687
+ 2557 0020 2046     		mov	r0, r4
+ 2558 0022 FFF7FEFF 		bl	free
  2559              	.LVL405:
- 569:Core/Src/bme.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 61
+ 333:Core/Src/bme.c **** }
+ 2560              		.loc 1 333 5 view .LVU688
+ 334:Core/Src/bme.c **** 
+ 2561              		.loc 1 334 1 is_stmt 0 view .LVU689
+ 2562 0026 2846     		mov	r0, r5
+ 2563 0028 38BD     		pop	{r3, r4, r5, pc}
+ 334:Core/Src/bme.c **** 
+ 2564              		.loc 1 334 1 view .LVU690
+ 2565              		.cfi_endproc
+ 2566              	.LFE323:
+ 2568              		.section	.text.convert_gas,"ax",%progbits
+ 2569              		.align	1
+ 2570              		.syntax unified
+ 2571              		.thumb
+ 2572              		.thumb_func
+ 2574              	convert_gas:
+ 2575              	.LVL406:
+ 2576              	.LFB332:
+ 587:Core/Src/bme.c **** 
+ 588:Core/Src/bme.c **** static void convert_gas(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted
+ 2577              		.loc 1 588 107 is_stmt 1 view -0
+ 2578              		.cfi_startproc
+ 2579              		@ args = 0, pretend = 0, frame = 0
+ 2580              		@ frame_needed = 0, uses_anonymous_args = 0
+ 2581              		.loc 1 588 107 is_stmt 0 view .LVU692
+ 2582 0000 38B5     		push	{r3, r4, r5, lr}
+ 2583              		.cfi_def_cfa_offset 16
+ 2584              		.cfi_offset 3, -16
+ 2585              		.cfi_offset 4, -12
+ 2586              		.cfi_offset 5, -8
+ 2587              		.cfi_offset 14, -4
+ 2588 0002 1546     		mov	r5, r2
+ 589:Core/Src/bme.c ****     uint16_t gas_adc   = data->gas_reading;   /* Reads Field 0 gas_adc: 0x2C ([9:2]) / 0x2D<7:6> ([
+ 2589              		.loc 1 589 5 is_stmt 1 view .LVU693
+ 2590              		.loc 1 589 14 is_stmt 0 view .LVU694
+ 2591 0004 4C89     		ldrh	r4, [r1, #10]
+ 2592              	.LVL407:
+ 590:Core/Src/bme.c ****     uint8_t  gas_range = get_gas_range_f0(hi2c1); /* Reads Field 0 gas_range: 0x2D<3:0> */
+ 2593              		.loc 1 590 5 is_stmt 1 view .LVU695
+ 2594              		.loc 1 590 26 is_stmt 0 view .LVU696
+ 2595 0006 FFF7FEFF 		bl	get_gas_range_f0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 62
 
 
- 570:Core/Src/bme.c ****     uint32_t var1 = UINT32_C(262144) >> gas_range;
- 2560              		.loc 1 570 5 is_stmt 1 view .LVU687
- 2561              		.loc 1 570 14 is_stmt 0 view .LVU688
- 2562 000a 4FF48023 		mov	r3, #262144
- 2563 000e C340     		lsrs	r3, r3, r0
- 2564              	.LVL406:
- 571:Core/Src/bme.c ****     int32_t var2 = (int32_t)gas_adc - INT32_C(512);
- 2565              		.loc 1 571 5 is_stmt 1 view .LVU689
- 2566              		.loc 1 571 13 is_stmt 0 view .LVU690
- 2567 0010 A4F50071 		sub	r1, r4, #512
- 2568              	.LVL407:
- 572:Core/Src/bme.c ****     var2 *= INT32_C(3);
- 2569              		.loc 1 572 5 is_stmt 1 view .LVU691
- 2570              		.loc 1 572 10 is_stmt 0 view .LVU692
- 2571 0014 01EB4101 		add	r1, r1, r1, lsl #1
- 2572              	.LVL408:
- 573:Core/Src/bme.c ****     var2 = INT32_C(4096) + var2;
- 2573              		.loc 1 573 5 is_stmt 1 view .LVU693
- 2574              		.loc 1 573 10 is_stmt 0 view .LVU694
- 2575 0018 01F58051 		add	r1, r1, #4096
- 2576              	.LVL409:
- 574:Core/Src/bme.c **** 
- 575:Core/Src/bme.c ****     /* multiplying 10000 then dividing then multiplying by 100 instead of multiplying by 1000000 to
- 576:Core/Src/bme.c ****     uint32_t calc_gas_res = (UINT32_C(10000) * var1) / (uint32_t)var2;
- 2577              		.loc 1 576 5 is_stmt 1 view .LVU695
- 2578              		.loc 1 576 46 is_stmt 0 view .LVU696
- 2579 001c 42F21072 		movw	r2, #10000
- 2580 0020 02FB03F3 		mul	r3, r2, r3
- 2581              	.LVL410:
- 2582              		.loc 1 576 14 view .LVU697
- 2583 0024 B3FBF1F3 		udiv	r3, r3, r1
- 2584              	.LVL411:
- 577:Core/Src/bme.c ****     uint32_t gas_res = calc_gas_res * 100;
- 2585              		.loc 1 577 5 is_stmt 1 view .LVU698
- 2586              		.loc 1 577 14 is_stmt 0 view .LVU699
- 2587 0028 6422     		movs	r2, #100
- 2588 002a 02FB03F3 		mul	r3, r2, r3
- 2589              	.LVL412:
- 578:Core/Src/bme.c **** 
- 579:Core/Src/bme.c ****     converted_data->gas_ohms = gas_res;
- 2590              		.loc 1 579 5 is_stmt 1 view .LVU700
- 2591              		.loc 1 579 30 is_stmt 0 view .LVU701
- 2592 002e EB60     		str	r3, [r5, #12]
- 580:Core/Src/bme.c **** }
- 2593              		.loc 1 580 1 view .LVU702
- 2594 0030 38BD     		pop	{r3, r4, r5, pc}
- 2595              		.loc 1 580 1 view .LVU703
- 2596              		.cfi_endproc
- 2597              	.LFE332:
- 2599              		.section	.text.i2c_write,"ax",%progbits
- 2600              		.align	1
- 2601              		.syntax unified
- 2602              		.thumb
- 2603              		.thumb_func
- 2605              	i2c_write:
- 2606              	.LVL413:
- 2607              	.LFB297:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 62
+ 2596              	.LVL408:
+ 591:Core/Src/bme.c **** 
+ 592:Core/Src/bme.c ****     uint32_t var1 = UINT32_C(262144) >> gas_range;
+ 2597              		.loc 1 592 5 is_stmt 1 view .LVU697
+ 2598              		.loc 1 592 14 is_stmt 0 view .LVU698
+ 2599 000a 4FF48023 		mov	r3, #262144
+ 2600 000e C340     		lsrs	r3, r3, r0
+ 2601              	.LVL409:
+ 593:Core/Src/bme.c ****     int32_t var2 = (int32_t)gas_adc - INT32_C(512);
+ 2602              		.loc 1 593 5 is_stmt 1 view .LVU699
+ 2603              		.loc 1 593 13 is_stmt 0 view .LVU700
+ 2604 0010 A4F50071 		sub	r1, r4, #512
+ 2605              	.LVL410:
+ 594:Core/Src/bme.c ****     var2 *= INT32_C(3);
+ 2606              		.loc 1 594 5 is_stmt 1 view .LVU701
+ 2607              		.loc 1 594 10 is_stmt 0 view .LVU702
+ 2608 0014 01EB4101 		add	r1, r1, r1, lsl #1
+ 2609              	.LVL411:
+ 595:Core/Src/bme.c ****     var2 = INT32_C(4096) + var2;
+ 2610              		.loc 1 595 5 is_stmt 1 view .LVU703
+ 2611              		.loc 1 595 10 is_stmt 0 view .LVU704
+ 2612 0018 01F58051 		add	r1, r1, #4096
+ 2613              	.LVL412:
+ 596:Core/Src/bme.c **** 
+ 597:Core/Src/bme.c ****     /* multiplying 10000 then dividing then multiplying by 100 instead of multiplying by 1000000 to
+ 598:Core/Src/bme.c ****     uint32_t calc_gas_res = (UINT32_C(10000) * var1) / (uint32_t)var2;
+ 2614              		.loc 1 598 5 is_stmt 1 view .LVU705
+ 2615              		.loc 1 598 46 is_stmt 0 view .LVU706
+ 2616 001c 42F21072 		movw	r2, #10000
+ 2617 0020 02FB03F3 		mul	r3, r2, r3
+ 2618              	.LVL413:
+ 2619              		.loc 1 598 14 view .LVU707
+ 2620 0024 B3FBF1F3 		udiv	r3, r3, r1
+ 2621              	.LVL414:
+ 599:Core/Src/bme.c ****     uint32_t gas_res = calc_gas_res * 100;
+ 2622              		.loc 1 599 5 is_stmt 1 view .LVU708
+ 2623              		.loc 1 599 14 is_stmt 0 view .LVU709
+ 2624 0028 6422     		movs	r2, #100
+ 2625 002a 02FB03F3 		mul	r3, r2, r3
+ 2626              	.LVL415:
+ 600:Core/Src/bme.c **** 
+ 601:Core/Src/bme.c ****     converted_data->gas_ohms = gas_res;
+ 2627              		.loc 1 601 5 is_stmt 1 view .LVU710
+ 2628              		.loc 1 601 30 is_stmt 0 view .LVU711
+ 2629 002e EB60     		str	r3, [r5, #12]
+ 602:Core/Src/bme.c **** }
+ 2630              		.loc 1 602 1 view .LVU712
+ 2631 0030 38BD     		pop	{r3, r4, r5, pc}
+ 2632              		.loc 1 602 1 view .LVU713
+ 2633              		.cfi_endproc
+ 2634              	.LFE332:
+ 2636              		.section	.text.i2c_write,"ax",%progbits
+ 2637              		.align	1
+ 2638              		.syntax unified
+ 2639              		.thumb
+ 2640              		.thumb_func
+ 2642              	i2c_write:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 63
 
 
+ 2643              	.LVL416:
+ 2644              	.LFB297:
   17:Core/Src/bme.c ****     HAL_I2C_Mem_Write(hi2c1, (uint16_t)(BME_CHIP << 1U), (uint16_t)(bme_reg), I2C_MEMADD_SIZE_8BIT,
- 2608              		.loc 1 17 102 is_stmt 1 view -0
- 2609              		.cfi_startproc
- 2610              		@ args = 0, pretend = 0, frame = 0
- 2611              		@ frame_needed = 0, uses_anonymous_args = 0
+ 2645              		.loc 1 17 102 is_stmt 1 view -0
+ 2646              		.cfi_startproc
+ 2647              		@ args = 0, pretend = 0, frame = 0
+ 2648              		@ frame_needed = 0, uses_anonymous_args = 0
   17:Core/Src/bme.c ****     HAL_I2C_Mem_Write(hi2c1, (uint16_t)(BME_CHIP << 1U), (uint16_t)(bme_reg), I2C_MEMADD_SIZE_8BIT,
- 2612              		.loc 1 17 102 is_stmt 0 view .LVU705
- 2613 0000 00B5     		push	{lr}
- 2614              		.cfi_def_cfa_offset 4
- 2615              		.cfi_offset 14, -4
- 2616 0002 85B0     		sub	sp, sp, #20
- 2617              		.cfi_def_cfa_offset 24
+ 2649              		.loc 1 17 102 is_stmt 0 view .LVU715
+ 2650 0000 00B5     		push	{lr}
+ 2651              		.cfi_def_cfa_offset 4
+ 2652              		.cfi_offset 14, -4
+ 2653 0002 85B0     		sub	sp, sp, #20
+ 2654              		.cfi_def_cfa_offset 24
   18:Core/Src/bme.c **** }
- 2618              		.loc 1 18 5 is_stmt 1 view .LVU706
- 2619 0004 4FF0FF3C 		mov	ip, #-1
- 2620 0008 CDF808C0 		str	ip, [sp, #8]
- 2621 000c 0193     		str	r3, [sp, #4]
- 2622 000e 0092     		str	r2, [sp]
- 2623 0010 0123     		movs	r3, #1
- 2624              	.LVL414:
+ 2655              		.loc 1 18 5 is_stmt 1 view .LVU716
+ 2656 0004 4FF0FF3C 		mov	ip, #-1
+ 2657 0008 CDF808C0 		str	ip, [sp, #8]
+ 2658 000c 0193     		str	r3, [sp, #4]
+ 2659 000e 0092     		str	r2, [sp]
+ 2660 0010 0123     		movs	r3, #1
+ 2661              	.LVL417:
   18:Core/Src/bme.c **** }
- 2625              		.loc 1 18 5 is_stmt 0 view .LVU707
- 2626 0012 0A46     		mov	r2, r1
- 2627              	.LVL415:
+ 2662              		.loc 1 18 5 is_stmt 0 view .LVU717
+ 2663 0012 0A46     		mov	r2, r1
+ 2664              	.LVL418:
   18:Core/Src/bme.c **** }
- 2628              		.loc 1 18 5 view .LVU708
- 2629 0014 EC21     		movs	r1, #236
- 2630              	.LVL416:
+ 2665              		.loc 1 18 5 view .LVU718
+ 2666 0014 EC21     		movs	r1, #236
+ 2667              	.LVL419:
   18:Core/Src/bme.c **** }
- 2631              		.loc 1 18 5 view .LVU709
- 2632 0016 FFF7FEFF 		bl	HAL_I2C_Mem_Write
- 2633              	.LVL417:
+ 2668              		.loc 1 18 5 view .LVU719
+ 2669 0016 FFF7FEFF 		bl	HAL_I2C_Mem_Write
+ 2670              	.LVL420:
   19:Core/Src/bme.c **** 
- 2634              		.loc 1 19 1 view .LVU710
- 2635 001a 05B0     		add	sp, sp, #20
- 2636              		.cfi_def_cfa_offset 4
- 2637              		@ sp needed
- 2638 001c 00BD     		pop	{pc}
- 2639              		.cfi_endproc
- 2640              	.LFE297:
- 2642              		.section	.text.configure_reg,"ax",%progbits
- 2643              		.align	1
- 2644              		.syntax unified
- 2645              		.thumb
- 2646              		.thumb_func
- 2648              	configure_reg:
- 2649              	.LVL418:
- 2650              	.LFB324:
+ 2671              		.loc 1 19 1 view .LVU720
+ 2672 001a 05B0     		add	sp, sp, #20
+ 2673              		.cfi_def_cfa_offset 4
+ 2674              		@ sp needed
+ 2675 001c 00BD     		pop	{pc}
+ 2676              		.cfi_endproc
+ 2677              	.LFE297:
+ 2679              		.section	.text.configure_reg,"ax",%progbits
+ 2680              		.align	1
+ 2681              		.syntax unified
+ 2682              		.thumb
+ 2683              		.thumb_func
+ 2685              	configure_reg:
+ 2686              	.LVL421:
+ 2687              	.LFB324:
  337:Core/Src/bme.c ****     uint8_t* reg_segment = malloc(1);
- 2651              		.loc 1 337 127 is_stmt 1 view -0
- 2652              		.cfi_startproc
- 2653              		@ args = 4, pretend = 0, frame = 8
- 2654              		@ frame_needed = 0, uses_anonymous_args = 0
+ 2688              		.loc 1 337 127 is_stmt 1 view -0
+ 2689              		.cfi_startproc
+ 2690              		@ args = 4, pretend = 0, frame = 8
+ 2691              		@ frame_needed = 0, uses_anonymous_args = 0
  337:Core/Src/bme.c ****     uint8_t* reg_segment = malloc(1);
- 2655              		.loc 1 337 127 is_stmt 0 view .LVU712
- 2656 0000 2DE9F041 		push	{r4, r5, r6, r7, r8, lr}
- 2657              		.cfi_def_cfa_offset 24
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 63
+ 2692              		.loc 1 337 127 is_stmt 0 view .LVU722
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 64
 
 
- 2658              		.cfi_offset 4, -24
- 2659              		.cfi_offset 5, -20
- 2660              		.cfi_offset 6, -16
- 2661              		.cfi_offset 7, -12
- 2662              		.cfi_offset 8, -8
- 2663              		.cfi_offset 14, -4
- 2664 0004 82B0     		sub	sp, sp, #8
- 2665              		.cfi_def_cfa_offset 32
- 2666 0006 0646     		mov	r6, r0
- 2667 0008 8846     		mov	r8, r1
- 2668 000a 1746     		mov	r7, r2
- 2669 000c 1C46     		mov	r4, r3
+ 2693 0000 2DE9F041 		push	{r4, r5, r6, r7, r8, lr}
+ 2694              		.cfi_def_cfa_offset 24
+ 2695              		.cfi_offset 4, -24
+ 2696              		.cfi_offset 5, -20
+ 2697              		.cfi_offset 6, -16
+ 2698              		.cfi_offset 7, -12
+ 2699              		.cfi_offset 8, -8
+ 2700              		.cfi_offset 14, -4
+ 2701 0004 82B0     		sub	sp, sp, #8
+ 2702              		.cfi_def_cfa_offset 32
+ 2703 0006 0646     		mov	r6, r0
+ 2704 0008 8846     		mov	r8, r1
+ 2705 000a 1746     		mov	r7, r2
+ 2706 000c 1C46     		mov	r4, r3
  338:Core/Src/bme.c ****     i2c_read(hi2c1, bme_reg, reg_segment, 1);
- 2670              		.loc 1 338 5 is_stmt 1 view .LVU713
+ 2707              		.loc 1 338 5 is_stmt 1 view .LVU723
  338:Core/Src/bme.c ****     i2c_read(hi2c1, bme_reg, reg_segment, 1);
- 2671              		.loc 1 338 28 is_stmt 0 view .LVU714
- 2672 000e 0120     		movs	r0, #1
- 2673              	.LVL419:
+ 2708              		.loc 1 338 28 is_stmt 0 view .LVU724
+ 2709 000e 0120     		movs	r0, #1
+ 2710              	.LVL422:
  338:Core/Src/bme.c ****     i2c_read(hi2c1, bme_reg, reg_segment, 1);
- 2674              		.loc 1 338 28 view .LVU715
- 2675 0010 FFF7FEFF 		bl	malloc
- 2676              	.LVL420:
+ 2711              		.loc 1 338 28 view .LVU725
+ 2712 0010 FFF7FEFF 		bl	malloc
+ 2713              	.LVL423:
  338:Core/Src/bme.c ****     i2c_read(hi2c1, bme_reg, reg_segment, 1);
- 2677              		.loc 1 338 28 view .LVU716
- 2678 0014 0546     		mov	r5, r0
- 2679              	.LVL421:
+ 2714              		.loc 1 338 28 view .LVU726
+ 2715 0014 0546     		mov	r5, r0
+ 2716              	.LVL424:
  339:Core/Src/bme.c ****     uint8_t reg_edit = *reg_segment;
- 2680              		.loc 1 339 5 is_stmt 1 view .LVU717
- 2681 0016 0123     		movs	r3, #1
- 2682 0018 0246     		mov	r2, r0
- 2683 001a 3946     		mov	r1, r7
- 2684 001c 3046     		mov	r0, r6
- 2685              	.LVL422:
+ 2717              		.loc 1 339 5 is_stmt 1 view .LVU727
+ 2718 0016 0123     		movs	r3, #1
+ 2719 0018 0246     		mov	r2, r0
+ 2720 001a 3946     		mov	r1, r7
+ 2721 001c 3046     		mov	r0, r6
+ 2722              	.LVL425:
  339:Core/Src/bme.c ****     uint8_t reg_edit = *reg_segment;
- 2686              		.loc 1 339 5 is_stmt 0 view .LVU718
- 2687 001e FFF7FEFF 		bl	i2c_read
- 2688              	.LVL423:
+ 2723              		.loc 1 339 5 is_stmt 0 view .LVU728
+ 2724 001e FFF7FEFF 		bl	i2c_read
+ 2725              	.LVL426:
  340:Core/Src/bme.c ****     free(reg_segment);
- 2689              		.loc 1 340 5 is_stmt 1 view .LVU719
+ 2726              		.loc 1 340 5 is_stmt 1 view .LVU729
  340:Core/Src/bme.c ****     free(reg_segment);
- 2690              		.loc 1 340 24 is_stmt 0 view .LVU720
- 2691 0022 2B78     		ldrb	r3, [r5]	@ zero_extendqisi2
+ 2727              		.loc 1 340 24 is_stmt 0 view .LVU730
+ 2728 0022 2B78     		ldrb	r3, [r5]	@ zero_extendqisi2
  340:Core/Src/bme.c ****     free(reg_segment);
- 2692              		.loc 1 340 13 view .LVU721
- 2693 0024 8DF80730 		strb	r3, [sp, #7]
+ 2729              		.loc 1 340 13 view .LVU731
+ 2730 0024 8DF80730 		strb	r3, [sp, #7]
  341:Core/Src/bme.c **** 
- 2694              		.loc 1 341 5 is_stmt 1 view .LVU722
- 2695 0028 2846     		mov	r0, r5
- 2696 002a FFF7FEFF 		bl	free
- 2697              	.LVL424:
+ 2731              		.loc 1 341 5 is_stmt 1 view .LVU732
+ 2732 0028 2846     		mov	r0, r5
+ 2733 002a FFF7FEFF 		bl	free
+ 2734              	.LVL427:
  344:Core/Src/bme.c ****     reg_edit &= ~(reg_bitmask);
- 2698              		.loc 1 344 5 view .LVU723
+ 2735              		.loc 1 344 5 view .LVU733
  344:Core/Src/bme.c ****     reg_edit &= ~(reg_bitmask);
- 2699              		.loc 1 344 27 is_stmt 0 view .LVU724
- 2700 002e 9DF82010 		ldrb	r1, [sp, #32]	@ zero_extendqisi2
- 2701 0032 2046     		mov	r0, r4
- 2702 0034 FFF7FEFF 		bl	make_mask_u8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 64
+ 2736              		.loc 1 344 27 is_stmt 0 view .LVU734
+ 2737 002e 9DF82010 		ldrb	r1, [sp, #32]	@ zero_extendqisi2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 65
 
 
- 2703              	.LVL425:
+ 2738 0032 2046     		mov	r0, r4
+ 2739 0034 FFF7FEFF 		bl	make_mask_u8
+ 2740              	.LVL428:
  345:Core/Src/bme.c ****     reg_edit |= (data << bit_start);
- 2704              		.loc 1 345 5 is_stmt 1 view .LVU725
+ 2741              		.loc 1 345 5 is_stmt 1 view .LVU735
  345:Core/Src/bme.c ****     reg_edit |= (data << bit_start);
- 2705              		.loc 1 345 14 is_stmt 0 view .LVU726
- 2706 0038 6FEA000E 		mvn	lr, r0
- 2707 003c 4FFA8EFE 		sxtb	lr, lr
- 2708 0040 9DF807C0 		ldrb	ip, [sp, #7]	@ zero_extendqisi2
- 2709 0044 0CEA0E0C 		and	ip, ip, lr
- 2710 0048 8DF807C0 		strb	ip, [sp, #7]
+ 2742              		.loc 1 345 14 is_stmt 0 view .LVU736
+ 2743 0038 6FEA000E 		mvn	lr, r0
+ 2744 003c 4FFA8EFE 		sxtb	lr, lr
+ 2745 0040 9DF807C0 		ldrb	ip, [sp, #7]	@ zero_extendqisi2
+ 2746 0044 0CEA0E0C 		and	ip, ip, lr
+ 2747 0048 8DF807C0 		strb	ip, [sp, #7]
  346:Core/Src/bme.c **** 
- 2711              		.loc 1 346 5 is_stmt 1 view .LVU727
+ 2748              		.loc 1 346 5 is_stmt 1 view .LVU737
  346:Core/Src/bme.c **** 
- 2712              		.loc 1 346 23 is_stmt 0 view .LVU728
- 2713 004c 4346     		mov	r3, r8
- 2714 004e A340     		lsls	r3, r3, r4
+ 2749              		.loc 1 346 23 is_stmt 0 view .LVU738
+ 2750 004c 4346     		mov	r3, r8
+ 2751 004e A340     		lsls	r3, r3, r4
  346:Core/Src/bme.c **** 
- 2715              		.loc 1 346 14 view .LVU729
- 2716 0050 4CEA030C 		orr	ip, ip, r3
- 2717 0054 8DF807C0 		strb	ip, [sp, #7]
+ 2752              		.loc 1 346 14 view .LVU739
+ 2753 0050 4CEA030C 		orr	ip, ip, r3
+ 2754 0054 8DF807C0 		strb	ip, [sp, #7]
  348:Core/Src/bme.c **** }
- 2718              		.loc 1 348 5 is_stmt 1 view .LVU730
- 2719 0058 0123     		movs	r3, #1
- 2720 005a 0DF10702 		add	r2, sp, #7
- 2721 005e 3946     		mov	r1, r7
- 2722 0060 3046     		mov	r0, r6
- 2723              	.LVL426:
+ 2755              		.loc 1 348 5 is_stmt 1 view .LVU740
+ 2756 0058 0123     		movs	r3, #1
+ 2757 005a 0DF10702 		add	r2, sp, #7
+ 2758 005e 3946     		mov	r1, r7
+ 2759 0060 3046     		mov	r0, r6
+ 2760              	.LVL429:
  348:Core/Src/bme.c **** }
- 2724              		.loc 1 348 5 is_stmt 0 view .LVU731
- 2725 0062 FFF7FEFF 		bl	i2c_write
- 2726              	.LVL427:
+ 2761              		.loc 1 348 5 is_stmt 0 view .LVU741
+ 2762 0062 FFF7FEFF 		bl	i2c_write
+ 2763              	.LVL430:
  349:Core/Src/bme.c **** 
- 2727              		.loc 1 349 1 view .LVU732
- 2728 0066 02B0     		add	sp, sp, #8
- 2729              		.cfi_def_cfa_offset 24
- 2730              		@ sp needed
- 2731 0068 BDE8F081 		pop	{r4, r5, r6, r7, r8, pc}
+ 2764              		.loc 1 349 1 view .LVU742
+ 2765 0066 02B0     		add	sp, sp, #8
+ 2766              		.cfi_def_cfa_offset 24
+ 2767              		@ sp needed
+ 2768 0068 BDE8F081 		pop	{r4, r5, r6, r7, r8, pc}
  349:Core/Src/bme.c **** 
- 2732              		.loc 1 349 1 view .LVU733
- 2733              		.cfi_endproc
- 2734              	.LFE324:
- 2736              		.section	.text.trigger_forced_mode_measurement,"ax",%progbits
- 2737              		.align	1
- 2738              		.syntax unified
- 2739              		.thumb
- 2740              		.thumb_func
- 2742              	trigger_forced_mode_measurement:
- 2743              	.LVL428:
- 2744              	.LFB327:
+ 2769              		.loc 1 349 1 view .LVU743
+ 2770              		.cfi_endproc
+ 2771              	.LFE324:
+ 2773              		.section	.text.trigger_forced_mode_measurement,"ax",%progbits
+ 2774              		.align	1
+ 2775              		.syntax unified
+ 2776              		.thumb
+ 2777              		.thumb_func
+ 2779              	trigger_forced_mode_measurement:
+ 2780              	.LVL431:
+ 2781              	.LFB327:
  417:Core/Src/bme.c ****     configure_reg(hi2c1, 0b01, TEMP_PRESSURE_OVERSAMPLING_CONTROL, 0, 1);
- 2745              		.loc 1 417 71 is_stmt 1 view -0
- 2746              		.cfi_startproc
- 2747              		@ args = 0, pretend = 0, frame = 0
- 2748              		@ frame_needed = 0, uses_anonymous_args = 0
+ 2782              		.loc 1 417 71 is_stmt 1 view -0
+ 2783              		.cfi_startproc
+ 2784              		@ args = 0, pretend = 0, frame = 0
+ 2785              		@ frame_needed = 0, uses_anonymous_args = 0
  417:Core/Src/bme.c ****     configure_reg(hi2c1, 0b01, TEMP_PRESSURE_OVERSAMPLING_CONTROL, 0, 1);
- 2749              		.loc 1 417 71 is_stmt 0 view .LVU735
- 2750 0000 00B5     		push	{lr}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 65
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 66
 
 
- 2751              		.cfi_def_cfa_offset 4
- 2752              		.cfi_offset 14, -4
- 2753 0002 83B0     		sub	sp, sp, #12
- 2754              		.cfi_def_cfa_offset 16
+ 2786              		.loc 1 417 71 is_stmt 0 view .LVU745
+ 2787 0000 00B5     		push	{lr}
+ 2788              		.cfi_def_cfa_offset 4
+ 2789              		.cfi_offset 14, -4
+ 2790 0002 83B0     		sub	sp, sp, #12
+ 2791              		.cfi_def_cfa_offset 16
  418:Core/Src/bme.c **** }
- 2755              		.loc 1 418 5 is_stmt 1 view .LVU736
- 2756 0004 0121     		movs	r1, #1
- 2757 0006 0091     		str	r1, [sp]
- 2758 0008 0023     		movs	r3, #0
- 2759 000a 7422     		movs	r2, #116
- 2760 000c FFF7FEFF 		bl	configure_reg
- 2761              	.LVL429:
+ 2792              		.loc 1 418 5 is_stmt 1 view .LVU746
+ 2793 0004 0121     		movs	r1, #1
+ 2794 0006 0091     		str	r1, [sp]
+ 2795 0008 0023     		movs	r3, #0
+ 2796 000a 7422     		movs	r2, #116
+ 2797 000c FFF7FEFF 		bl	configure_reg
+ 2798              	.LVL432:
  419:Core/Src/bme.c **** 
- 2762              		.loc 1 419 1 is_stmt 0 view .LVU737
- 2763 0010 03B0     		add	sp, sp, #12
- 2764              		.cfi_def_cfa_offset 4
- 2765              		@ sp needed
- 2766 0012 00BD     		pop	{pc}
- 2767              		.cfi_endproc
- 2768              	.LFE327:
- 2770              		.section	.text.bme_init,"ax",%progbits
- 2771              		.align	1
- 2772              		.global	bme_init
- 2773              		.syntax unified
- 2774              		.thumb
- 2775              		.thumb_func
- 2777              	bme_init:
- 2778              	.LVL430:
- 2779              	.LFB326:
+ 2799              		.loc 1 419 1 is_stmt 0 view .LVU747
+ 2800 0010 03B0     		add	sp, sp, #12
+ 2801              		.cfi_def_cfa_offset 4
+ 2802              		@ sp needed
+ 2803 0012 00BD     		pop	{pc}
+ 2804              		.cfi_endproc
+ 2805              	.LFE327:
+ 2807              		.section	.text.bme_init,"ax",%progbits
+ 2808              		.align	1
+ 2809              		.global	bme_init
+ 2810              		.syntax unified
+ 2811              		.thumb
+ 2812              		.thumb_func
+ 2814              	bme_init:
+ 2815              	.LVL433:
+ 2816              	.LFB326:
  373:Core/Src/bme.c ****     // read the chip ID register
- 2780              		.loc 1 373 92 is_stmt 1 view -0
- 2781              		.cfi_startproc
- 2782              		@ args = 40, pretend = 16, frame = 24
- 2783              		@ frame_needed = 0, uses_anonymous_args = 0
+ 2817              		.loc 1 373 92 is_stmt 1 view -0
+ 2818              		.cfi_startproc
+ 2819              		@ args = 40, pretend = 16, frame = 24
+ 2820              		@ frame_needed = 0, uses_anonymous_args = 0
  373:Core/Src/bme.c ****     // read the chip ID register
- 2784              		.loc 1 373 92 is_stmt 0 view .LVU739
- 2785 0000 84B0     		sub	sp, sp, #16
- 2786              		.cfi_def_cfa_offset 16
- 2787 0002 70B5     		push	{r4, r5, r6, lr}
- 2788              		.cfi_def_cfa_offset 32
- 2789              		.cfi_offset 4, -32
- 2790              		.cfi_offset 5, -28
- 2791              		.cfi_offset 6, -24
- 2792              		.cfi_offset 14, -20
- 2793 0004 88B0     		sub	sp, sp, #32
- 2794              		.cfi_def_cfa_offset 64
- 2795 0006 0446     		mov	r4, r0
- 2796 0008 0DA8     		add	r0, sp, #52
- 2797              	.LVL431:
+ 2821              		.loc 1 373 92 is_stmt 0 view .LVU749
+ 2822 0000 84B0     		sub	sp, sp, #16
+ 2823              		.cfi_def_cfa_offset 16
+ 2824 0002 70B5     		push	{r4, r5, r6, lr}
+ 2825              		.cfi_def_cfa_offset 32
+ 2826              		.cfi_offset 4, -32
+ 2827              		.cfi_offset 5, -28
+ 2828              		.cfi_offset 6, -24
+ 2829              		.cfi_offset 14, -20
+ 2830 0004 88B0     		sub	sp, sp, #32
+ 2831              		.cfi_def_cfa_offset 64
+ 2832 0006 0446     		mov	r4, r0
+ 2833 0008 0DA8     		add	r0, sp, #52
+ 2834              	.LVL434:
  373:Core/Src/bme.c ****     // read the chip ID register
- 2798              		.loc 1 373 92 view .LVU740
- 2799 000a 80E80E00 		stm	r0, {r1, r2, r3}
+ 2835              		.loc 1 373 92 view .LVU750
+ 2836 000a 80E80E00 		stm	r0, {r1, r2, r3}
  375:Core/Src/bme.c ****     i2c_read(hi2c1, CHIP_ID, data, I2C_MEMADD_SIZE_8BIT);
- 2800              		.loc 1 375 5 is_stmt 1 view .LVU741
+ 2837              		.loc 1 375 5 is_stmt 1 view .LVU751
  375:Core/Src/bme.c ****     i2c_read(hi2c1, CHIP_ID, data, I2C_MEMADD_SIZE_8BIT);
- 2801              		.loc 1 375 21 is_stmt 0 view .LVU742
- 2802 000e 0120     		movs	r0, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 66
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 67
 
 
- 2803 0010 FFF7FEFF 		bl	malloc
- 2804              	.LVL432:
- 2805 0014 0546     		mov	r5, r0
- 2806              	.LVL433:
+ 2838              		.loc 1 375 21 is_stmt 0 view .LVU752
+ 2839 000e 0120     		movs	r0, #1
+ 2840 0010 FFF7FEFF 		bl	malloc
+ 2841              	.LVL435:
+ 2842 0014 0546     		mov	r5, r0
+ 2843              	.LVL436:
  376:Core/Src/bme.c ****     if (*data != CHIP_ID_VERIFICATION_VALUE) {
- 2807              		.loc 1 376 5 is_stmt 1 view .LVU743
- 2808 0016 0123     		movs	r3, #1
- 2809 0018 0246     		mov	r2, r0
- 2810 001a D021     		movs	r1, #208
- 2811 001c 2046     		mov	r0, r4
- 2812              	.LVL434:
+ 2844              		.loc 1 376 5 is_stmt 1 view .LVU753
+ 2845 0016 0123     		movs	r3, #1
+ 2846 0018 0246     		mov	r2, r0
+ 2847 001a D021     		movs	r1, #208
+ 2848 001c 2046     		mov	r0, r4
+ 2849              	.LVL437:
  376:Core/Src/bme.c ****     if (*data != CHIP_ID_VERIFICATION_VALUE) {
- 2813              		.loc 1 376 5 is_stmt 0 view .LVU744
- 2814 001e FFF7FEFF 		bl	i2c_read
- 2815              	.LVL435:
+ 2850              		.loc 1 376 5 is_stmt 0 view .LVU754
+ 2851 001e FFF7FEFF 		bl	i2c_read
+ 2852              	.LVL438:
  377:Core/Src/bme.c ****         return false;
- 2816              		.loc 1 377 5 is_stmt 1 view .LVU745
+ 2853              		.loc 1 377 5 is_stmt 1 view .LVU755
  377:Core/Src/bme.c ****         return false;
- 2817              		.loc 1 377 9 is_stmt 0 view .LVU746
- 2818 0022 2B78     		ldrb	r3, [r5]	@ zero_extendqisi2
+ 2854              		.loc 1 377 9 is_stmt 0 view .LVU756
+ 2855 0022 2B78     		ldrb	r3, [r5]	@ zero_extendqisi2
  377:Core/Src/bme.c ****         return false;
- 2819              		.loc 1 377 8 view .LVU747
- 2820 0024 612B     		cmp	r3, #97
- 2821 0026 05D0     		beq	.L81
+ 2856              		.loc 1 377 8 view .LVU757
+ 2857 0024 612B     		cmp	r3, #97
+ 2858 0026 05D0     		beq	.L81
  378:Core/Src/bme.c ****     }
- 2822              		.loc 1 378 16 view .LVU748
- 2823 0028 0020     		movs	r0, #0
- 2824              	.LVL436:
- 2825              	.L78:
+ 2859              		.loc 1 378 16 view .LVU758
+ 2860 0028 0020     		movs	r0, #0
+ 2861              	.LVL439:
+ 2862              	.L78:
  415:Core/Src/bme.c **** 
- 2826              		.loc 1 415 1 view .LVU749
- 2827 002a 08B0     		add	sp, sp, #32
- 2828              		.cfi_remember_state
- 2829              		.cfi_def_cfa_offset 32
- 2830              		@ sp needed
- 2831 002c BDE87040 		pop	{r4, r5, r6, lr}
- 2832              		.cfi_restore 14
- 2833              		.cfi_restore 6
- 2834              		.cfi_restore 5
- 2835              		.cfi_restore 4
- 2836              		.cfi_def_cfa_offset 16
- 2837              	.LVL437:
+ 2863              		.loc 1 415 1 view .LVU759
+ 2864 002a 08B0     		add	sp, sp, #32
+ 2865              		.cfi_remember_state
+ 2866              		.cfi_def_cfa_offset 32
+ 2867              		@ sp needed
+ 2868 002c BDE87040 		pop	{r4, r5, r6, lr}
+ 2869              		.cfi_restore 14
+ 2870              		.cfi_restore 6
+ 2871              		.cfi_restore 5
+ 2872              		.cfi_restore 4
+ 2873              		.cfi_def_cfa_offset 16
+ 2874              	.LVL440:
  415:Core/Src/bme.c **** 
- 2838              		.loc 1 415 1 view .LVU750
- 2839 0030 04B0     		add	sp, sp, #16
- 2840              		.cfi_def_cfa_offset 0
- 2841 0032 7047     		bx	lr
- 2842              	.LVL438:
- 2843              	.L81:
- 2844              		.cfi_restore_state
+ 2875              		.loc 1 415 1 view .LVU760
+ 2876 0030 04B0     		add	sp, sp, #16
+ 2877              		.cfi_def_cfa_offset 0
+ 2878 0032 7047     		bx	lr
+ 2879              	.LVL441:
+ 2880              	.L81:
+ 2881              		.cfi_restore_state
  382:Core/Src/bme.c ****     uint8_t target_temp = settings.target_temp;
- 2845              		.loc 1 382 5 is_stmt 1 view .LVU751
+ 2882              		.loc 1 382 5 is_stmt 1 view .LVU761
  382:Core/Src/bme.c ****     uint8_t target_temp = settings.target_temp;
- 2846              		.loc 1 382 13 is_stmt 0 view .LVU752
- 2847 0034 9DF85050 		ldrb	r5, [sp, #80]	@ zero_extendqisi2
- 2848              	.LVL439:
- 383:Core/Src/bme.c ****     reg_config_s humid_os = settings.humid_os;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 67
+ 2883              		.loc 1 382 13 is_stmt 0 view .LVU762
+ 2884 0034 9DF85050 		ldrb	r5, [sp, #80]	@ zero_extendqisi2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 68
 
 
- 2849              		.loc 1 383 5 is_stmt 1 view .LVU753
+ 2885              	.LVL442:
  383:Core/Src/bme.c ****     reg_config_s humid_os = settings.humid_os;
- 2850              		.loc 1 383 35 is_stmt 0 view .LVU754
- 2851 0038 BDF84E60 		ldrh	r6, [sp, #78]
- 2852              	.LVL440:
+ 2886              		.loc 1 383 5 is_stmt 1 view .LVU763
+ 383:Core/Src/bme.c ****     reg_config_s humid_os = settings.humid_os;
+ 2887              		.loc 1 383 35 is_stmt 0 view .LVU764
+ 2888 0038 BDF84E60 		ldrh	r6, [sp, #78]
+ 2889              	.LVL443:
  384:Core/Src/bme.c ****     reg_config_s temp_pressure_os = settings.temp_pressure_os;
- 2853              		.loc 1 384 5 is_stmt 1 view .LVU755
+ 2890              		.loc 1 384 5 is_stmt 1 view .LVU765
  384:Core/Src/bme.c ****     reg_config_s temp_pressure_os = settings.temp_pressure_os;
- 2854              		.loc 1 384 18 is_stmt 0 view .LVU756
- 2855 003c DDF83500 		ldr	r0, [sp, #53]	@ unaligned
- 2856 0040 0790     		str	r0, [sp, #28]
+ 2891              		.loc 1 384 18 is_stmt 0 view .LVU766
+ 2892 003c DDF83500 		ldr	r0, [sp, #53]	@ unaligned
+ 2893 0040 0790     		str	r0, [sp, #28]
  385:Core/Src/bme.c ****     reg_config_s gas_wait = settings.gas_wait;
- 2857              		.loc 1 385 5 is_stmt 1 view .LVU757
+ 2894              		.loc 1 385 5 is_stmt 1 view .LVU767
  385:Core/Src/bme.c ****     reg_config_s gas_wait = settings.gas_wait;
- 2858              		.loc 1 385 18 is_stmt 0 view .LVU758
- 2859 0042 DDF83900 		ldr	r0, [sp, #57]	@ unaligned
- 2860 0046 0690     		str	r0, [sp, #24]
+ 2895              		.loc 1 385 18 is_stmt 0 view .LVU768
+ 2896 0042 DDF83900 		ldr	r0, [sp, #57]	@ unaligned
+ 2897 0046 0690     		str	r0, [sp, #24]
  386:Core/Src/bme.c ****     reg_config_s gas_heat = settings.gas_heat;
- 2861              		.loc 1 386 5 is_stmt 1 view .LVU759
+ 2898              		.loc 1 386 5 is_stmt 1 view .LVU769
  386:Core/Src/bme.c ****     reg_config_s gas_heat = settings.gas_heat;
- 2862              		.loc 1 386 18 is_stmt 0 view .LVU760
- 2863 0048 DDF83D00 		ldr	r0, [sp, #61]	@ unaligned
- 2864 004c 0590     		str	r0, [sp, #20]
+ 2899              		.loc 1 386 18 is_stmt 0 view .LVU770
+ 2900 0048 DDF83D00 		ldr	r0, [sp, #61]	@ unaligned
+ 2901 004c 0590     		str	r0, [sp, #20]
  387:Core/Src/bme.c ****     reg_config_s nb_conv = settings.nb_conv;
- 2865              		.loc 1 387 5 is_stmt 1 view .LVU761
+ 2902              		.loc 1 387 5 is_stmt 1 view .LVU771
  387:Core/Src/bme.c ****     reg_config_s nb_conv = settings.nb_conv;
- 2866              		.loc 1 387 18 is_stmt 0 view .LVU762
- 2867 004e DDF84100 		ldr	r0, [sp, #65]	@ unaligned
- 2868 0052 0490     		str	r0, [sp, #16]
+ 2903              		.loc 1 387 18 is_stmt 0 view .LVU772
+ 2904 004e DDF84100 		ldr	r0, [sp, #65]	@ unaligned
+ 2905 0052 0490     		str	r0, [sp, #16]
  388:Core/Src/bme.c ****     reg_config_s run_gas = settings.run_gas;
- 2869              		.loc 1 388 5 is_stmt 1 view .LVU763
+ 2906              		.loc 1 388 5 is_stmt 1 view .LVU773
  388:Core/Src/bme.c ****     reg_config_s run_gas = settings.run_gas;
- 2870              		.loc 1 388 18 is_stmt 0 view .LVU764
- 2871 0054 DDF84500 		ldr	r0, [sp, #69]	@ unaligned
- 2872 0058 0390     		str	r0, [sp, #12]
+ 2907              		.loc 1 388 18 is_stmt 0 view .LVU774
+ 2908 0054 DDF84500 		ldr	r0, [sp, #69]	@ unaligned
+ 2909 0058 0390     		str	r0, [sp, #12]
  389:Core/Src/bme.c **** 
- 2873              		.loc 1 389 5 is_stmt 1 view .LVU765
+ 2910              		.loc 1 389 5 is_stmt 1 view .LVU775
  389:Core/Src/bme.c **** 
- 2874              		.loc 1 389 18 is_stmt 0 view .LVU766
- 2875 005a DDF84900 		ldr	r0, [sp, #73]	@ unaligned
- 2876 005e 0290     		str	r0, [sp, #8]
+ 2911              		.loc 1 389 18 is_stmt 0 view .LVU776
+ 2912 005a DDF84900 		ldr	r0, [sp, #73]	@ unaligned
+ 2913 005e 0290     		str	r0, [sp, #8]
  394:Core/Src/bme.c **** 
- 2877              		.loc 1 394 5 is_stmt 1 view .LVU767
- 2878 0060 9DF81D30 		ldrb	r3, [sp, #29]	@ zero_extendqisi2
- 2879 0064 0093     		str	r3, [sp]
- 2880 0066 9DF81C30 		ldrb	r3, [sp, #28]	@ zero_extendqisi2
- 2881 006a 9DF81F20 		ldrb	r2, [sp, #31]	@ zero_extendqisi2
- 2882 006e 9DF81E10 		ldrb	r1, [sp, #30]	@ zero_extendqisi2
- 2883 0072 2046     		mov	r0, r4
- 2884 0074 FFF7FEFF 		bl	configure_reg
- 2885              	.LVL441:
+ 2914              		.loc 1 394 5 is_stmt 1 view .LVU777
+ 2915 0060 9DF81D30 		ldrb	r3, [sp, #29]	@ zero_extendqisi2
+ 2916 0064 0093     		str	r3, [sp]
+ 2917 0066 9DF81C30 		ldrb	r3, [sp, #28]	@ zero_extendqisi2
+ 2918 006a 9DF81F20 		ldrb	r2, [sp, #31]	@ zero_extendqisi2
+ 2919 006e 9DF81E10 		ldrb	r1, [sp, #30]	@ zero_extendqisi2
+ 2920 0072 2046     		mov	r0, r4
+ 2921 0074 FFF7FEFF 		bl	configure_reg
+ 2922              	.LVL444:
  397:Core/Src/bme.c **** 
- 2886              		.loc 1 397 5 view .LVU768
- 2887 0078 9DF81930 		ldrb	r3, [sp, #25]	@ zero_extendqisi2
- 2888 007c 0093     		str	r3, [sp]
- 2889 007e 9DF81830 		ldrb	r3, [sp, #24]	@ zero_extendqisi2
- 2890 0082 9DF81B20 		ldrb	r2, [sp, #27]	@ zero_extendqisi2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 68
+ 2923              		.loc 1 397 5 view .LVU778
+ 2924 0078 9DF81930 		ldrb	r3, [sp, #25]	@ zero_extendqisi2
+ 2925 007c 0093     		str	r3, [sp]
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 69
 
 
- 2891 0086 9DF81A10 		ldrb	r1, [sp, #26]	@ zero_extendqisi2
- 2892 008a 2046     		mov	r0, r4
- 2893 008c FFF7FEFF 		bl	configure_reg
- 2894              	.LVL442:
+ 2926 007e 9DF81830 		ldrb	r3, [sp, #24]	@ zero_extendqisi2
+ 2927 0082 9DF81B20 		ldrb	r2, [sp, #27]	@ zero_extendqisi2
+ 2928 0086 9DF81A10 		ldrb	r1, [sp, #26]	@ zero_extendqisi2
+ 2929 008a 2046     		mov	r0, r4
+ 2930 008c FFF7FEFF 		bl	configure_reg
+ 2931              	.LVL445:
  400:Core/Src/bme.c **** 
- 2895              		.loc 1 400 5 view .LVU769
- 2896 0090 9DF81530 		ldrb	r3, [sp, #21]	@ zero_extendqisi2
- 2897 0094 0093     		str	r3, [sp]
- 2898 0096 9DF81430 		ldrb	r3, [sp, #20]	@ zero_extendqisi2
- 2899 009a 9DF81720 		ldrb	r2, [sp, #23]	@ zero_extendqisi2
- 2900 009e 9DF81610 		ldrb	r1, [sp, #22]	@ zero_extendqisi2
- 2901 00a2 2046     		mov	r0, r4
- 2902 00a4 FFF7FEFF 		bl	configure_reg
- 2903              	.LVL443:
+ 2932              		.loc 1 400 5 view .LVU779
+ 2933 0090 9DF81530 		ldrb	r3, [sp, #21]	@ zero_extendqisi2
+ 2934 0094 0093     		str	r3, [sp]
+ 2935 0096 9DF81430 		ldrb	r3, [sp, #20]	@ zero_extendqisi2
+ 2936 009a 9DF81720 		ldrb	r2, [sp, #23]	@ zero_extendqisi2
+ 2937 009e 9DF81610 		ldrb	r1, [sp, #22]	@ zero_extendqisi2
+ 2938 00a2 2046     		mov	r0, r4
+ 2939 00a4 FFF7FEFF 		bl	configure_reg
+ 2940              	.LVL446:
  403:Core/Src/bme.c ****     gas_heat.data = res_heat;
- 2904              		.loc 1 403 5 view .LVU770
+ 2941              		.loc 1 403 5 view .LVU780
  403:Core/Src/bme.c ****     gas_heat.data = res_heat;
- 2905              		.loc 1 403 24 is_stmt 0 view .LVU771
- 2906 00a8 2A46     		mov	r2, r5
- 2907 00aa F1B2     		uxtb	r1, r6
- 2908 00ac 2046     		mov	r0, r4
- 2909 00ae FFF7FEFF 		bl	calculate_res_heat
- 2910              	.LVL444:
- 2911 00b2 0146     		mov	r1, r0
- 2912              	.LVL445:
+ 2942              		.loc 1 403 24 is_stmt 0 view .LVU781
+ 2943 00a8 2A46     		mov	r2, r5
+ 2944 00aa F1B2     		uxtb	r1, r6
+ 2945 00ac 2046     		mov	r0, r4
+ 2946 00ae FFF7FEFF 		bl	calculate_res_heat
+ 2947              	.LVL447:
+ 2948 00b2 0146     		mov	r1, r0
+ 2949              	.LVL448:
  404:Core/Src/bme.c **** 
- 2913              		.loc 1 404 5 is_stmt 1 view .LVU772
+ 2950              		.loc 1 404 5 is_stmt 1 view .LVU782
  404:Core/Src/bme.c **** 
- 2914              		.loc 1 404 19 is_stmt 0 view .LVU773
- 2915 00b4 8DF81200 		strb	r0, [sp, #18]
+ 2951              		.loc 1 404 19 is_stmt 0 view .LVU783
+ 2952 00b4 8DF81200 		strb	r0, [sp, #18]
  406:Core/Src/bme.c **** 
- 2916              		.loc 1 406 5 is_stmt 1 view .LVU774
- 2917 00b8 9DF81130 		ldrb	r3, [sp, #17]	@ zero_extendqisi2
- 2918 00bc 0093     		str	r3, [sp]
- 2919 00be 9DF81030 		ldrb	r3, [sp, #16]	@ zero_extendqisi2
- 2920 00c2 9DF81320 		ldrb	r2, [sp, #19]	@ zero_extendqisi2
- 2921 00c6 2046     		mov	r0, r4
- 2922              	.LVL446:
+ 2953              		.loc 1 406 5 is_stmt 1 view .LVU784
+ 2954 00b8 9DF81130 		ldrb	r3, [sp, #17]	@ zero_extendqisi2
+ 2955 00bc 0093     		str	r3, [sp]
+ 2956 00be 9DF81030 		ldrb	r3, [sp, #16]	@ zero_extendqisi2
+ 2957 00c2 9DF81320 		ldrb	r2, [sp, #19]	@ zero_extendqisi2
+ 2958 00c6 2046     		mov	r0, r4
+ 2959              	.LVL449:
  406:Core/Src/bme.c **** 
- 2923              		.loc 1 406 5 is_stmt 0 view .LVU775
- 2924 00c8 FFF7FEFF 		bl	configure_reg
- 2925              	.LVL447:
+ 2960              		.loc 1 406 5 is_stmt 0 view .LVU785
+ 2961 00c8 FFF7FEFF 		bl	configure_reg
+ 2962              	.LVL450:
  409:Core/Src/bme.c **** 
- 2926              		.loc 1 409 5 is_stmt 1 view .LVU776
- 2927 00cc 9DF80D30 		ldrb	r3, [sp, #13]	@ zero_extendqisi2
- 2928 00d0 0093     		str	r3, [sp]
- 2929 00d2 9DF80C30 		ldrb	r3, [sp, #12]	@ zero_extendqisi2
- 2930 00d6 9DF80F20 		ldrb	r2, [sp, #15]	@ zero_extendqisi2
- 2931 00da 9DF80E10 		ldrb	r1, [sp, #14]	@ zero_extendqisi2
- 2932 00de 2046     		mov	r0, r4
- 2933 00e0 FFF7FEFF 		bl	configure_reg
- 2934              	.LVL448:
+ 2963              		.loc 1 409 5 is_stmt 1 view .LVU786
+ 2964 00cc 9DF80D30 		ldrb	r3, [sp, #13]	@ zero_extendqisi2
+ 2965 00d0 0093     		str	r3, [sp]
+ 2966 00d2 9DF80C30 		ldrb	r3, [sp, #12]	@ zero_extendqisi2
+ 2967 00d6 9DF80F20 		ldrb	r2, [sp, #15]	@ zero_extendqisi2
+ 2968 00da 9DF80E10 		ldrb	r1, [sp, #14]	@ zero_extendqisi2
+ 2969 00de 2046     		mov	r0, r4
+ 2970 00e0 FFF7FEFF 		bl	configure_reg
+ 2971              	.LVL451:
  412:Core/Src/bme.c **** 
- 2935              		.loc 1 412 5 view .LVU777
- 2936 00e4 9DF80930 		ldrb	r3, [sp, #9]	@ zero_extendqisi2
- 2937 00e8 0093     		str	r3, [sp]
- 2938 00ea 9DF80830 		ldrb	r3, [sp, #8]	@ zero_extendqisi2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 69
+ 2972              		.loc 1 412 5 view .LVU787
+ 2973 00e4 9DF80930 		ldrb	r3, [sp, #9]	@ zero_extendqisi2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 70
 
 
- 2939 00ee 9DF80B20 		ldrb	r2, [sp, #11]	@ zero_extendqisi2
- 2940 00f2 9DF80A10 		ldrb	r1, [sp, #10]	@ zero_extendqisi2
- 2941 00f6 2046     		mov	r0, r4
- 2942 00f8 FFF7FEFF 		bl	configure_reg
- 2943              	.LVL449:
+ 2974 00e8 0093     		str	r3, [sp]
+ 2975 00ea 9DF80830 		ldrb	r3, [sp, #8]	@ zero_extendqisi2
+ 2976 00ee 9DF80B20 		ldrb	r2, [sp, #11]	@ zero_extendqisi2
+ 2977 00f2 9DF80A10 		ldrb	r1, [sp, #10]	@ zero_extendqisi2
+ 2978 00f6 2046     		mov	r0, r4
+ 2979 00f8 FFF7FEFF 		bl	configure_reg
+ 2980              	.LVL452:
  414:Core/Src/bme.c **** }
- 2944              		.loc 1 414 5 view .LVU778
+ 2981              		.loc 1 414 5 view .LVU788
  414:Core/Src/bme.c **** }
- 2945              		.loc 1 414 12 is_stmt 0 view .LVU779
- 2946 00fc 0120     		movs	r0, #1
- 2947 00fe 94E7     		b	.L78
- 2948              		.cfi_endproc
- 2949              	.LFE326:
- 2951              		.section	.text.read_data,"ax",%progbits
- 2952              		.align	1
- 2953              		.global	read_data
- 2954              		.syntax unified
- 2955              		.thumb
- 2956              		.thumb_func
- 2958              	read_data:
- 2959              	.LVL450:
- 2960              	.LFB328:
+ 2982              		.loc 1 414 12 is_stmt 0 view .LVU789
+ 2983 00fc 0120     		movs	r0, #1
+ 2984 00fe 94E7     		b	.L78
+ 2985              		.cfi_endproc
+ 2986              	.LFE326:
+ 2988              		.section	.text.read_data,"ax",%progbits
+ 2989              		.align	1
+ 2990              		.global	read_data
+ 2991              		.syntax unified
+ 2992              		.thumb
+ 2993              		.thumb_func
+ 2995              	read_data:
+ 2996              	.LVL453:
+ 2997              	.LFB328:
  421:Core/Src/bme.c **** 
- 2961              		.loc 1 421 90 is_stmt 1 view -0
- 2962              		.cfi_startproc
- 2963              		@ args = 0, pretend = 0, frame = 0
- 2964              		@ frame_needed = 0, uses_anonymous_args = 0
+ 2998              		.loc 1 421 90 is_stmt 1 view -0
+ 2999              		.cfi_startproc
+ 3000              		@ args = 0, pretend = 0, frame = 0
+ 3001              		@ frame_needed = 0, uses_anonymous_args = 0
  421:Core/Src/bme.c **** 
- 2965              		.loc 1 421 90 is_stmt 0 view .LVU781
- 2966 0000 2DE9F843 		push	{r3, r4, r5, r6, r7, r8, r9, lr}
- 2967              		.cfi_def_cfa_offset 32
- 2968              		.cfi_offset 3, -32
- 2969              		.cfi_offset 4, -28
- 2970              		.cfi_offset 5, -24
- 2971              		.cfi_offset 6, -20
- 2972              		.cfi_offset 7, -16
- 2973              		.cfi_offset 8, -12
- 2974              		.cfi_offset 9, -8
- 2975              		.cfi_offset 14, -4
- 2976 0004 0646     		mov	r6, r0
- 2977 0006 0D46     		mov	r5, r1
+ 3002              		.loc 1 421 90 is_stmt 0 view .LVU791
+ 3003 0000 2DE9F843 		push	{r3, r4, r5, r6, r7, r8, r9, lr}
+ 3004              		.cfi_def_cfa_offset 32
+ 3005              		.cfi_offset 3, -32
+ 3006              		.cfi_offset 4, -28
+ 3007              		.cfi_offset 5, -24
+ 3008              		.cfi_offset 6, -20
+ 3009              		.cfi_offset 7, -16
+ 3010              		.cfi_offset 8, -12
+ 3011              		.cfi_offset 9, -8
+ 3012              		.cfi_offset 14, -4
+ 3013 0004 0646     		mov	r6, r0
+ 3014 0006 0D46     		mov	r5, r1
  429:Core/Src/bme.c **** 
- 2978              		.loc 1 429 5 is_stmt 1 view .LVU782
- 2979 0008 FFF7FEFF 		bl	trigger_forced_mode_measurement
- 2980              	.LVL451:
+ 3015              		.loc 1 429 5 is_stmt 1 view .LVU792
+ 3016 0008 FFF7FEFF 		bl	trigger_forced_mode_measurement
+ 3017              	.LVL454:
  432:Core/Src/bme.c ****     i2c_read(hi2c1, MEASURE_STATUS, bme_data, I2C_BME_DATA_BURST_READ);
- 2981              		.loc 1 432 5 view .LVU783
+ 3018              		.loc 1 432 5 view .LVU793
  432:Core/Src/bme.c ****     i2c_read(hi2c1, MEASURE_STATUS, bme_data, I2C_BME_DATA_BURST_READ);
- 2982              		.loc 1 432 25 is_stmt 0 view .LVU784
- 2983 000c 1120     		movs	r0, #17
- 2984 000e FFF7FEFF 		bl	malloc
- 2985              	.LVL452:
- 2986 0012 0446     		mov	r4, r0
- 2987              	.LVL453:
+ 3019              		.loc 1 432 25 is_stmt 0 view .LVU794
+ 3020 000c 1120     		movs	r0, #17
+ 3021 000e FFF7FEFF 		bl	malloc
+ 3022              	.LVL455:
+ 3023 0012 0446     		mov	r4, r0
+ 3024              	.LVL456:
  433:Core/Src/bme.c **** 
- 2988              		.loc 1 433 5 is_stmt 1 view .LVU785
- 2989 0014 1123     		movs	r3, #17
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 70
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 71
 
 
- 2990 0016 0246     		mov	r2, r0
- 2991 0018 1D21     		movs	r1, #29
- 2992 001a 3046     		mov	r0, r6
- 2993              	.LVL454:
+ 3025              		.loc 1 433 5 is_stmt 1 view .LVU795
+ 3026 0014 1123     		movs	r3, #17
+ 3027 0016 0246     		mov	r2, r0
+ 3028 0018 1D21     		movs	r1, #29
+ 3029 001a 3046     		mov	r0, r6
+ 3030              	.LVL457:
  433:Core/Src/bme.c **** 
- 2994              		.loc 1 433 5 is_stmt 0 view .LVU786
- 2995 001c FFF7FEFF 		bl	i2c_read
- 2996              	.LVL455:
+ 3031              		.loc 1 433 5 is_stmt 0 view .LVU796
+ 3032 001c FFF7FEFF 		bl	i2c_read
+ 3033              	.LVL458:
  444:Core/Src/bme.c ****     uint32_t pressure_reading_lsb = (uint32_t)(bme_data[PRESSURE_BYTE_INDEX_START + 1]);
- 2997              		.loc 1 444 5 is_stmt 1 view .LVU787
+ 3034              		.loc 1 444 5 is_stmt 1 view .LVU797
  444:Core/Src/bme.c ****     uint32_t pressure_reading_lsb = (uint32_t)(bme_data[PRESSURE_BYTE_INDEX_START + 1]);
- 2998              		.loc 1 444 56 is_stmt 0 view .LVU788
- 2999 0020 94F80290 		ldrb	r9, [r4, #2]	@ zero_extendqisi2
- 3000              	.LVL456:
+ 3035              		.loc 1 444 56 is_stmt 0 view .LVU798
+ 3036 0020 94F80290 		ldrb	r9, [r4, #2]	@ zero_extendqisi2
+ 3037              	.LVL459:
  445:Core/Src/bme.c ****     uint32_t pressure_reading_xlsb = (uint32_t)(bme_data[PRESSURE_BYTE_INDEX_START + 2]);
- 3001              		.loc 1 445 5 is_stmt 1 view .LVU789
+ 3038              		.loc 1 445 5 is_stmt 1 view .LVU799
  445:Core/Src/bme.c ****     uint32_t pressure_reading_xlsb = (uint32_t)(bme_data[PRESSURE_BYTE_INDEX_START + 2]);
- 3002              		.loc 1 445 56 is_stmt 0 view .LVU790
- 3003 0024 E278     		ldrb	r2, [r4, #3]	@ zero_extendqisi2
- 3004              	.LVL457:
+ 3039              		.loc 1 445 56 is_stmt 0 view .LVU800
+ 3040 0024 E278     		ldrb	r2, [r4, #3]	@ zero_extendqisi2
+ 3041              	.LVL460:
  446:Core/Src/bme.c ****     uint32_t temp_reading_msb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START]);
- 3005              		.loc 1 446 5 is_stmt 1 view .LVU791
+ 3042              		.loc 1 446 5 is_stmt 1 view .LVU801
  446:Core/Src/bme.c ****     uint32_t temp_reading_msb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START]);
- 3006              		.loc 1 446 57 is_stmt 0 view .LVU792
- 3007 0026 94F80480 		ldrb	r8, [r4, #4]	@ zero_extendqisi2
- 3008              	.LVL458:
+ 3043              		.loc 1 446 57 is_stmt 0 view .LVU802
+ 3044 0026 94F80480 		ldrb	r8, [r4, #4]	@ zero_extendqisi2
+ 3045              	.LVL461:
  447:Core/Src/bme.c ****     uint32_t temp_reading_lsb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START + 1]);
- 3009              		.loc 1 447 5 is_stmt 1 view .LVU793
+ 3046              		.loc 1 447 5 is_stmt 1 view .LVU803
  447:Core/Src/bme.c ****     uint32_t temp_reading_lsb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START + 1]);
- 3010              		.loc 1 447 52 is_stmt 0 view .LVU794
- 3011 002a 6779     		ldrb	r7, [r4, #5]	@ zero_extendqisi2
- 3012              	.LVL459:
+ 3047              		.loc 1 447 52 is_stmt 0 view .LVU804
+ 3048 002a 6779     		ldrb	r7, [r4, #5]	@ zero_extendqisi2
+ 3049              	.LVL462:
  448:Core/Src/bme.c ****     uint32_t temp_reading_xlsb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START + 2]);
- 3013              		.loc 1 448 5 is_stmt 1 view .LVU795
+ 3050              		.loc 1 448 5 is_stmt 1 view .LVU805
  448:Core/Src/bme.c ****     uint32_t temp_reading_xlsb = (uint32_t)(bme_data[TEMP_BYTE_INDEX_START + 2]);
- 3014              		.loc 1 448 52 is_stmt 0 view .LVU796
- 3015 002c A379     		ldrb	r3, [r4, #6]	@ zero_extendqisi2
- 3016              	.LVL460:
+ 3051              		.loc 1 448 52 is_stmt 0 view .LVU806
+ 3052 002c A379     		ldrb	r3, [r4, #6]	@ zero_extendqisi2
+ 3053              	.LVL463:
  449:Core/Src/bme.c ****     uint16_t humid_reading_msb = (uint16_t)(bme_data[HUMID_BYTE_INDEX_START]);
- 3017              		.loc 1 449 5 is_stmt 1 view .LVU797
+ 3054              		.loc 1 449 5 is_stmt 1 view .LVU807
  449:Core/Src/bme.c ****     uint16_t humid_reading_msb = (uint16_t)(bme_data[HUMID_BYTE_INDEX_START]);
- 3018              		.loc 1 449 53 is_stmt 0 view .LVU798
- 3019 002e E679     		ldrb	r6, [r4, #7]	@ zero_extendqisi2
- 3020              	.LVL461:
+ 3055              		.loc 1 449 53 is_stmt 0 view .LVU808
+ 3056 002e E679     		ldrb	r6, [r4, #7]	@ zero_extendqisi2
+ 3057              	.LVL464:
  450:Core/Src/bme.c ****     uint16_t humid_reading_lsb = (uint16_t)(bme_data[HUMID_BYTE_INDEX_START + 1]);
- 3021              		.loc 1 450 5 is_stmt 1 view .LVU799
+ 3058              		.loc 1 450 5 is_stmt 1 view .LVU809
  450:Core/Src/bme.c ****     uint16_t humid_reading_lsb = (uint16_t)(bme_data[HUMID_BYTE_INDEX_START + 1]);
- 3022              		.loc 1 450 53 is_stmt 0 view .LVU800
- 3023 0030 94F808E0 		ldrb	lr, [r4, #8]	@ zero_extendqisi2
- 3024              	.LVL462:
+ 3059              		.loc 1 450 53 is_stmt 0 view .LVU810
+ 3060 0030 94F808E0 		ldrb	lr, [r4, #8]	@ zero_extendqisi2
+ 3061              	.LVL465:
  451:Core/Src/bme.c ****     uint16_t gas_reading_msb = (uint16_t)(bme_data[GAS_BYTE_INDEX_START]);
- 3025              		.loc 1 451 5 is_stmt 1 view .LVU801
+ 3062              		.loc 1 451 5 is_stmt 1 view .LVU811
  451:Core/Src/bme.c ****     uint16_t gas_reading_msb = (uint16_t)(bme_data[GAS_BYTE_INDEX_START]);
- 3026              		.loc 1 451 53 is_stmt 0 view .LVU802
- 3027 0034 94F809C0 		ldrb	ip, [r4, #9]	@ zero_extendqisi2
- 3028              	.LVL463:
+ 3063              		.loc 1 451 53 is_stmt 0 view .LVU812
+ 3064 0034 94F809C0 		ldrb	ip, [r4, #9]	@ zero_extendqisi2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 72
+
+
+ 3065              	.LVL466:
  452:Core/Src/bme.c ****     uint16_t gas_reading_lsb = (uint16_t)(bme_data[GAS_BYTE_INDEX_START + 1]);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 71
-
-
- 3029              		.loc 1 452 5 is_stmt 1 view .LVU803
+ 3066              		.loc 1 452 5 is_stmt 1 view .LVU813
  452:Core/Src/bme.c ****     uint16_t gas_reading_lsb = (uint16_t)(bme_data[GAS_BYTE_INDEX_START + 1]);
- 3030              		.loc 1 452 51 is_stmt 0 view .LVU804
- 3031 0038 E17B     		ldrb	r1, [r4, #15]	@ zero_extendqisi2
- 3032              	.LVL464:
+ 3067              		.loc 1 452 51 is_stmt 0 view .LVU814
+ 3068 0038 E17B     		ldrb	r1, [r4, #15]	@ zero_extendqisi2
+ 3069              	.LVL467:
  453:Core/Src/bme.c **** 
- 3033              		.loc 1 453 5 is_stmt 1 view .LVU805
+ 3070              		.loc 1 453 5 is_stmt 1 view .LVU815
  453:Core/Src/bme.c **** 
- 3034              		.loc 1 453 51 is_stmt 0 view .LVU806
- 3035 003a 207C     		ldrb	r0, [r4, #16]	@ zero_extendqisi2
- 3036              	.LVL465:
+ 3071              		.loc 1 453 51 is_stmt 0 view .LVU816
+ 3072 003a 207C     		ldrb	r0, [r4, #16]	@ zero_extendqisi2
+ 3073              	.LVL468:
  455:Core/Src/bme.c ****     data->temp_reading = (temp_reading_msb << (ONE_BYTE + HALF_BYTE)) | (temp_reading_lsb << HALF_B
- 3037              		.loc 1 455 5 is_stmt 1 view .LVU807
+ 3074              		.loc 1 455 5 is_stmt 1 view .LVU817
  455:Core/Src/bme.c ****     data->temp_reading = (temp_reading_msb << (ONE_BYTE + HALF_BYTE)) | (temp_reading_lsb << HALF_B
- 3038              		.loc 1 455 103 is_stmt 0 view .LVU808
- 3039 003c 1201     		lsls	r2, r2, #4
- 3040              	.LVL466:
+ 3075              		.loc 1 455 103 is_stmt 0 view .LVU818
+ 3076 003c 1201     		lsls	r2, r2, #4
+ 3077              	.LVL469:
  455:Core/Src/bme.c ****     data->temp_reading = (temp_reading_msb << (ONE_BYTE + HALF_BYTE)) | (temp_reading_lsb << HALF_B
- 3041              		.loc 1 455 79 view .LVU809
- 3042 003e 42EA0932 		orr	r2, r2, r9, lsl #12
+ 3078              		.loc 1 455 79 view .LVU819
+ 3079 003e 42EA0932 		orr	r2, r2, r9, lsl #12
  455:Core/Src/bme.c ****     data->temp_reading = (temp_reading_msb << (ONE_BYTE + HALF_BYTE)) | (temp_reading_lsb << HALF_B
- 3043              		.loc 1 455 117 view .LVU810
- 3044 0042 42EA1812 		orr	r2, r2, r8, lsr #4
+ 3080              		.loc 1 455 117 view .LVU820
+ 3081 0042 42EA1812 		orr	r2, r2, r8, lsr #4
  455:Core/Src/bme.c ****     data->temp_reading = (temp_reading_msb << (ONE_BYTE + HALF_BYTE)) | (temp_reading_lsb << HALF_B
- 3045              		.loc 1 455 28 view .LVU811
- 3046 0046 2A60     		str	r2, [r5]
- 3047              	.LVL467:
+ 3082              		.loc 1 455 28 view .LVU821
+ 3083 0046 2A60     		str	r2, [r5]
+ 3084              	.LVL470:
  456:Core/Src/bme.c ****     data->humid_reading = (humid_reading_msb << ONE_BYTE) | (humid_reading_lsb);
- 3048              		.loc 1 456 5 is_stmt 1 view .LVU812
+ 3085              		.loc 1 456 5 is_stmt 1 view .LVU822
  456:Core/Src/bme.c ****     data->humid_reading = (humid_reading_msb << ONE_BYTE) | (humid_reading_lsb);
- 3049              		.loc 1 456 91 is_stmt 0 view .LVU813
- 3050 0048 1B01     		lsls	r3, r3, #4
- 3051              	.LVL468:
+ 3086              		.loc 1 456 91 is_stmt 0 view .LVU823
+ 3087 0048 1B01     		lsls	r3, r3, #4
+ 3088              	.LVL471:
  456:Core/Src/bme.c ****     data->humid_reading = (humid_reading_msb << ONE_BYTE) | (humid_reading_lsb);
- 3052              		.loc 1 456 71 view .LVU814
- 3053 004a 43EA0733 		orr	r3, r3, r7, lsl #12
+ 3089              		.loc 1 456 71 view .LVU824
+ 3090 004a 43EA0733 		orr	r3, r3, r7, lsl #12
  456:Core/Src/bme.c ****     data->humid_reading = (humid_reading_msb << ONE_BYTE) | (humid_reading_lsb);
- 3054              		.loc 1 456 105 view .LVU815
- 3055 004e 43EA1613 		orr	r3, r3, r6, lsr #4
+ 3091              		.loc 1 456 105 view .LVU825
+ 3092 004e 43EA1613 		orr	r3, r3, r6, lsr #4
  456:Core/Src/bme.c ****     data->humid_reading = (humid_reading_msb << ONE_BYTE) | (humid_reading_lsb);
- 3056              		.loc 1 456 24 view .LVU816
- 3057 0052 6B60     		str	r3, [r5, #4]
+ 3093              		.loc 1 456 24 view .LVU826
+ 3094 0052 6B60     		str	r3, [r5, #4]
  457:Core/Src/bme.c ****     data->gas_reading = (gas_reading_msb << 2) | (gas_reading_lsb >> (ONE_BYTE - 2));
- 3058              		.loc 1 457 5 is_stmt 1 view .LVU817
+ 3095              		.loc 1 457 5 is_stmt 1 view .LVU827
  457:Core/Src/bme.c ****     data->gas_reading = (gas_reading_msb << 2) | (gas_reading_lsb >> (ONE_BYTE - 2));
- 3059              		.loc 1 457 59 is_stmt 0 view .LVU818
- 3060 0054 4CEA0E23 		orr	r3, ip, lr, lsl #8
+ 3096              		.loc 1 457 59 is_stmt 0 view .LVU828
+ 3097 0054 4CEA0E23 		orr	r3, ip, lr, lsl #8
  457:Core/Src/bme.c ****     data->gas_reading = (gas_reading_msb << 2) | (gas_reading_lsb >> (ONE_BYTE - 2));
- 3061              		.loc 1 457 25 view .LVU819
- 3062 0058 2B81     		strh	r3, [r5, #8]	@ movhi
+ 3098              		.loc 1 457 25 view .LVU829
+ 3099 0058 2B81     		strh	r3, [r5, #8]	@ movhi
  458:Core/Src/bme.c **** 
- 3063              		.loc 1 458 5 is_stmt 1 view .LVU820
+ 3100              		.loc 1 458 5 is_stmt 1 view .LVU830
  458:Core/Src/bme.c **** 
- 3064              		.loc 1 458 48 is_stmt 0 view .LVU821
- 3065 005a 8B00     		lsls	r3, r1, #2
- 3066 005c 43EA9013 		orr	r3, r3, r0, lsr #6
- 458:Core/Src/bme.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 72
+ 3101              		.loc 1 458 48 is_stmt 0 view .LVU831
+ 3102 005a 8B00     		lsls	r3, r1, #2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 73
 
 
- 3067              		.loc 1 458 23 view .LVU822
- 3068 0060 6B81     		strh	r3, [r5, #10]	@ movhi
+ 3103 005c 43EA9013 		orr	r3, r3, r0, lsr #6
+ 458:Core/Src/bme.c **** 
+ 3104              		.loc 1 458 23 view .LVU832
+ 3105 0060 6B81     		strh	r3, [r5, #10]	@ movhi
  475:Core/Src/bme.c **** 
- 3069              		.loc 1 475 5 is_stmt 1 view .LVU823
- 3070 0062 2046     		mov	r0, r4
- 3071              	.LVL469:
+ 3106              		.loc 1 475 5 is_stmt 1 view .LVU833
+ 3107 0062 2046     		mov	r0, r4
+ 3108              	.LVL472:
  475:Core/Src/bme.c **** 
- 3072              		.loc 1 475 5 is_stmt 0 view .LVU824
- 3073 0064 FFF7FEFF 		bl	free
- 3074              	.LVL470:
+ 3109              		.loc 1 475 5 is_stmt 0 view .LVU834
+ 3110 0064 FFF7FEFF 		bl	free
+ 3111              	.LVL473:
  477:Core/Src/bme.c **** }
- 3075              		.loc 1 477 5 is_stmt 1 view .LVU825
+ 3112              		.loc 1 477 5 is_stmt 1 view .LVU835
  478:Core/Src/bme.c **** 
- 3076              		.loc 1 478 1 is_stmt 0 view .LVU826
- 3077 0068 0120     		movs	r0, #1
- 3078 006a BDE8F883 		pop	{r3, r4, r5, r6, r7, r8, r9, pc}
+ 3113              		.loc 1 478 1 is_stmt 0 view .LVU836
+ 3114 0068 0120     		movs	r0, #1
+ 3115 006a BDE8F883 		pop	{r3, r4, r5, r6, r7, r8, r9, pc}
  478:Core/Src/bme.c **** 
- 3079              		.loc 1 478 1 view .LVU827
- 3080              		.cfi_endproc
- 3081              	.LFE328:
- 3083              		.section	.text.convert_data,"ax",%progbits
- 3084              		.align	1
- 3085              		.global	convert_data
- 3086              		.syntax unified
- 3087              		.thumb
- 3088              		.thumb_func
- 3090              	convert_data:
- 3091              	.LVL471:
- 3092              	.LFB333:
- 581:Core/Src/bme.c **** 
- 582:Core/Src/bme.c **** void convert_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data)
- 3093              		.loc 1 582 101 is_stmt 1 view -0
- 3094              		.cfi_startproc
- 3095              		@ args = 0, pretend = 0, frame = 8
- 3096              		@ frame_needed = 0, uses_anonymous_args = 0
- 3097              		.loc 1 582 101 is_stmt 0 view .LVU829
- 3098 0000 F0B5     		push	{r4, r5, r6, r7, lr}
- 3099              		.cfi_def_cfa_offset 20
- 3100              		.cfi_offset 4, -20
- 3101              		.cfi_offset 5, -16
- 3102              		.cfi_offset 6, -12
- 3103              		.cfi_offset 7, -8
- 3104              		.cfi_offset 14, -4
- 3105 0002 83B0     		sub	sp, sp, #12
- 3106              		.cfi_def_cfa_offset 32
- 3107 0004 0446     		mov	r4, r0
- 3108 0006 0D46     		mov	r5, r1
- 3109 0008 1646     		mov	r6, r2
- 583:Core/Src/bme.c ****     uint32_t t_fine = 0;
- 3110              		.loc 1 583 5 is_stmt 1 view .LVU830
- 3111              		.loc 1 583 14 is_stmt 0 view .LVU831
- 3112 000a 0023     		movs	r3, #0
- 3113 000c 0193     		str	r3, [sp, #4]
- 584:Core/Src/bme.c **** 
- 585:Core/Src/bme.c ****     convert_temp(hi2c1, data, converted_data, &t_fine);
- 3114              		.loc 1 585 5 is_stmt 1 view .LVU832
- 3115 000e 01AF     		add	r7, sp, #4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 73
+ 3116              		.loc 1 478 1 view .LVU837
+ 3117              		.cfi_endproc
+ 3118              	.LFE328:
+ 3120              		.section	.text.convert_data,"ax",%progbits
+ 3121              		.align	1
+ 3122              		.global	convert_data
+ 3123              		.syntax unified
+ 3124              		.thumb
+ 3125              		.thumb_func
+ 3127              	convert_data:
+ 3128              	.LVL474:
+ 3129              	.LFB333:
+ 603:Core/Src/bme.c **** 
+ 604:Core/Src/bme.c **** void convert_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data,
+ 3130              		.loc 1 604 131 is_stmt 1 view -0
+ 3131              		.cfi_startproc
+ 3132              		@ args = 0, pretend = 0, frame = 8
+ 3133              		@ frame_needed = 0, uses_anonymous_args = 0
+ 3134              		.loc 1 604 131 is_stmt 0 view .LVU839
+ 3135 0000 2DE9F041 		push	{r4, r5, r6, r7, r8, lr}
+ 3136              		.cfi_def_cfa_offset 24
+ 3137              		.cfi_offset 4, -24
+ 3138              		.cfi_offset 5, -20
+ 3139              		.cfi_offset 6, -16
+ 3140              		.cfi_offset 7, -12
+ 3141              		.cfi_offset 8, -8
+ 3142              		.cfi_offset 14, -4
+ 3143 0004 82B0     		sub	sp, sp, #8
+ 3144              		.cfi_def_cfa_offset 32
+ 3145 0006 0446     		mov	r4, r0
+ 3146 0008 0D46     		mov	r5, r1
+ 3147 000a 1646     		mov	r6, r2
+ 3148 000c 9846     		mov	r8, r3
+ 605:Core/Src/bme.c ****     int32_t t_fine = 0;
+ 3149              		.loc 1 605 5 is_stmt 1 view .LVU840
+ 3150              		.loc 1 605 13 is_stmt 0 view .LVU841
+ 3151 000e 0023     		movs	r3, #0
+ 3152              	.LVL475:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 74
 
 
- 3116 0010 3B46     		mov	r3, r7
- 3117 0012 FFF7FEFF 		bl	convert_temp
- 3118              	.LVL472:
- 586:Core/Src/bme.c ****     convert_pressure(hi2c1, data, converted_data, &t_fine);
- 3119              		.loc 1 586 5 view .LVU833
- 3120 0016 3B46     		mov	r3, r7
- 3121 0018 3246     		mov	r2, r6
- 3122 001a 2946     		mov	r1, r5
- 3123 001c 2046     		mov	r0, r4
- 3124 001e FFF7FEFF 		bl	convert_pressure
- 3125              	.LVL473:
- 587:Core/Src/bme.c ****     convert_humidity(hi2c1, data, converted_data);
- 3126              		.loc 1 587 5 view .LVU834
- 3127 0022 3246     		mov	r2, r6
- 3128 0024 2946     		mov	r1, r5
- 3129 0026 2046     		mov	r0, r4
- 3130 0028 FFF7FEFF 		bl	convert_humidity
- 3131              	.LVL474:
- 588:Core/Src/bme.c ****     convert_gas(hi2c1, data, converted_data);
- 3132              		.loc 1 588 5 view .LVU835
- 3133 002c 3246     		mov	r2, r6
- 3134 002e 2946     		mov	r1, r5
- 3135 0030 2046     		mov	r0, r4
- 3136 0032 FFF7FEFF 		bl	convert_gas
- 3137              	.LVL475:
- 589:Core/Src/bme.c **** }...
- 3138              		.loc 1 589 1 is_stmt 0 view .LVU836
- 3139 0036 03B0     		add	sp, sp, #12
- 3140              		.cfi_def_cfa_offset 20
- 3141              		@ sp needed
- 3142 0038 F0BD     		pop	{r4, r5, r6, r7, pc}
- 3143              		.loc 1 589 1 view .LVU837
- 3144              		.cfi_endproc
- 3145              	.LFE333:
- 3147              		.text
- 3148              	.Letext0:
- 3149              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
- 3150              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
- 3151              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
- 3152              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h"
- 3153              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
- 3154              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h"
- 3155              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h"
- 3156              		.file 9 "Core/Inc/bme.h"
- 3157              		.file 10 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
- 3158              		.file 11 "Core/Inc/common.h"
- 3159              		.file 12 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 74
+ 3153              		.loc 1 605 13 view .LVU842
+ 3154 0010 0193     		str	r3, [sp, #4]
+ 606:Core/Src/bme.c **** 
+ 607:Core/Src/bme.c ****     convert_temp(hi2c1, data, converted_data, &t_fine);
+ 3155              		.loc 1 607 5 is_stmt 1 view .LVU843
+ 3156 0012 01AF     		add	r7, sp, #4
+ 3157 0014 3B46     		mov	r3, r7
+ 3158 0016 FFF7FEFF 		bl	convert_temp
+ 3159              	.LVL476:
+ 608:Core/Src/bme.c ****     convert_pressure(hi2c1, data, converted_data, &t_fine);
+ 3160              		.loc 1 608 5 view .LVU844
+ 3161 001a 3B46     		mov	r3, r7
+ 3162 001c 3246     		mov	r2, r6
+ 3163 001e 2946     		mov	r1, r5
+ 3164 0020 2046     		mov	r0, r4
+ 3165 0022 FFF7FEFF 		bl	convert_pressure
+ 3166              	.LVL477:
+ 609:Core/Src/bme.c ****     convert_humidity(hi2c1, data, converted_data, hlpuart1);
+ 3167              		.loc 1 609 5 view .LVU845
+ 3168 0026 4346     		mov	r3, r8
+ 3169 0028 3246     		mov	r2, r6
+ 3170 002a 2946     		mov	r1, r5
+ 3171 002c 2046     		mov	r0, r4
+ 3172 002e FFF7FEFF 		bl	convert_humidity
+ 3173              	.LVL478:
+ 610:Core/Src/bme.c ****     convert_gas(hi2c1, data, converted_data);
+ 3174              		.loc 1 610 5 view .LVU846
+ 3175 0032 3246     		mov	r2, r6
+ 3176 0034 2946     		mov	r1, r5
+ 3177 0036 2046     		mov	r0, r4
+ 3178 0038 FFF7FEFF 		bl	convert_gas
+ 3179              	.LVL479:
+ 611:Core/Src/bme.c **** }...
+ 3180              		.loc 1 611 1 is_stmt 0 view .LVU847
+ 3181 003c 02B0     		add	sp, sp, #8
+ 3182              		.cfi_def_cfa_offset 24
+ 3183              		@ sp needed
+ 3184 003e BDE8F081 		pop	{r4, r5, r6, r7, r8, pc}
+ 3185              		.loc 1 611 1 view .LVU848
+ 3186              		.cfi_endproc
+ 3187              	.LFE333:
+ 3189              		.text
+ 3190              	.Letext0:
+ 3191              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 3192              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 3193              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
+ 3194              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h"
+ 3195              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
+ 3196              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h"
+ 3197              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h"
+ 3198              		.file 9 "Core/Inc/bme.h"
+ 3199              		.file 10 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ 3200              		.file 11 "Core/Inc/common.h"
+ 3201              		.file 12 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 75
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 bme.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:21     .text.i2c_read:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:26     .text.i2c_read:00000000 i2c_read
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:64     .text.get_par_g1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:69     .text.get_par_g1:00000000 get_par_g1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:120    .text.get_par_g2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:125    .text.get_par_g2:00000000 get_par_g2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:202    .text.get_par_g3:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:207    .text.get_par_g3:00000000 get_par_g3
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:258    .text.get_res_heat_range:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:263    .text.get_res_heat_range:00000000 get_res_heat_range
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:314    .text.get_res_heat_value:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:319    .text.get_res_heat_value:00000000 get_res_heat_value
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:370    .text.calculate_res_heat:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:375    .text.calculate_res_heat:00000000 calculate_res_heat
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:527    .text.calculate_res_heat:000000ac $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:533    .text.get_par_t1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:538    .text.get_par_t1:00000000 get_par_t1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:612    .text.get_par_t2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:617    .text.get_par_t2:00000000 get_par_t2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:693    .text.get_par_t3:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:698    .text.get_par_t3:00000000 get_par_t3
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:749    .text.convert_temp:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:754    .text.convert_temp:00000000 convert_temp
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:850    .text.get_par_p1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:855    .text.get_par_p1:00000000 get_par_p1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:929    .text.get_par_p2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:934    .text.get_par_p2:00000000 get_par_p2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1010   .text.get_par_p3:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1015   .text.get_par_p3:00000000 get_par_p3
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1066   .text.get_par_p4:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1071   .text.get_par_p4:00000000 get_par_p4
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1147   .text.get_par_p5:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1152   .text.get_par_p5:00000000 get_par_p5
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1228   .text.get_par_p6:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1233   .text.get_par_p6:00000000 get_par_p6
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1284   .text.get_par_p7:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1289   .text.get_par_p7:00000000 get_par_p7
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1340   .text.get_par_p8:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1345   .text.get_par_p8:00000000 get_par_p8
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1421   .text.get_par_p9:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1426   .text.get_par_p9:00000000 get_par_p9
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1502   .text.get_par_p10:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1507   .text.get_par_p10:00000000 get_par_p10
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1558   .text.convert_pressure:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1563   .text.convert_pressure:00000000 convert_pressure
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1827   .text.get_par_h1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1832   .text.get_par_h1:00000000 get_par_h1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1908   .text.get_par_h2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1913   .text.get_par_h2:00000000 get_par_h2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1989   .text.get_par_h3:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:1994   .text.get_par_h3:00000000 get_par_h3
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2045   .text.get_par_h4:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2050   .text.get_par_h4:00000000 get_par_h4
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2101   .text.get_par_h5:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2106   .text.get_par_h5:00000000 get_par_h5
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s 			page 75
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:21     .text.i2c_read:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:26     .text.i2c_read:00000000 i2c_read
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:64     .text.get_par_g1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:69     .text.get_par_g1:00000000 get_par_g1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:120    .text.get_par_g2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:125    .text.get_par_g2:00000000 get_par_g2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:202    .text.get_par_g3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:207    .text.get_par_g3:00000000 get_par_g3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:258    .text.get_res_heat_range:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:263    .text.get_res_heat_range:00000000 get_res_heat_range
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:314    .text.get_res_heat_value:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:319    .text.get_res_heat_value:00000000 get_res_heat_value
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:370    .text.calculate_res_heat:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:375    .text.calculate_res_heat:00000000 calculate_res_heat
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:527    .text.calculate_res_heat:000000ac $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:533    .text.get_par_t1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:538    .text.get_par_t1:00000000 get_par_t1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:612    .text.get_par_t2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:617    .text.get_par_t2:00000000 get_par_t2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:693    .text.get_par_t3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:698    .text.get_par_t3:00000000 get_par_t3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:749    .text.convert_temp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:754    .text.convert_temp:00000000 convert_temp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:850    .text.get_par_p1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:855    .text.get_par_p1:00000000 get_par_p1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:929    .text.get_par_p2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:934    .text.get_par_p2:00000000 get_par_p2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1010   .text.get_par_p3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1015   .text.get_par_p3:00000000 get_par_p3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1066   .text.get_par_p4:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1071   .text.get_par_p4:00000000 get_par_p4
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1147   .text.get_par_p5:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1152   .text.get_par_p5:00000000 get_par_p5
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1228   .text.get_par_p6:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1233   .text.get_par_p6:00000000 get_par_p6
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1284   .text.get_par_p7:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1289   .text.get_par_p7:00000000 get_par_p7
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1340   .text.get_par_p8:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1345   .text.get_par_p8:00000000 get_par_p8
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1421   .text.get_par_p9:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1426   .text.get_par_p9:00000000 get_par_p9
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1502   .text.get_par_p10:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1507   .text.get_par_p10:00000000 get_par_p10
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1558   .text.convert_pressure:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1563   .text.convert_pressure:00000000 convert_pressure
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1827   .text.get_par_h1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1832   .text.get_par_h1:00000000 get_par_h1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1908   .text.get_par_h2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1913   .text.get_par_h2:00000000 get_par_h2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1989   .text.get_par_h3:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:1994   .text.get_par_h3:00000000 get_par_h3
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2045   .text.get_par_h4:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2050   .text.get_par_h4:00000000 get_par_h4
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2101   .text.get_par_h5:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2106   .text.get_par_h5:00000000 get_par_h5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s 			page 76
 
 
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2157   .text.get_par_h6:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2162   .text.get_par_h6:00000000 get_par_h6
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2213   .text.get_par_h7:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2218   .text.get_par_h7:00000000 get_par_h7
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2269   .text.convert_humidity:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2274   .text.convert_humidity:00000000 convert_humidity
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2469   .text.convert_humidity:000000dc $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2474   .text.get_gas_range_f0:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2479   .text.get_gas_range_f0:00000000 get_gas_range_f0
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2532   .text.convert_gas:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2537   .text.convert_gas:00000000 convert_gas
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2600   .text.i2c_write:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2605   .text.i2c_write:00000000 i2c_write
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2643   .text.configure_reg:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2648   .text.configure_reg:00000000 configure_reg
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2737   .text.trigger_forced_mode_measurement:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2742   .text.trigger_forced_mode_measurement:00000000 trigger_forced_mode_measurement
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2771   .text.bme_init:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2777   .text.bme_init:00000000 bme_init
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2952   .text.read_data:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:2958   .text.read_data:00000000 read_data
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:3084   .text.convert_data:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYFYjWr.s:3090   .text.convert_data:00000000 convert_data
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2157   .text.get_par_h6:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2162   .text.get_par_h6:00000000 get_par_h6
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2213   .text.get_par_h7:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2218   .text.get_par_h7:00000000 get_par_h7
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2269   .text.convert_humidity:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2274   .text.convert_humidity:00000000 convert_humidity
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2506   .text.convert_humidity:00000128 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2511   .text.get_gas_range_f0:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2516   .text.get_gas_range_f0:00000000 get_gas_range_f0
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2569   .text.convert_gas:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2574   .text.convert_gas:00000000 convert_gas
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2637   .text.i2c_write:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2642   .text.i2c_write:00000000 i2c_write
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2680   .text.configure_reg:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2685   .text.configure_reg:00000000 configure_reg
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2774   .text.trigger_forced_mode_measurement:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2779   .text.trigger_forced_mode_measurement:00000000 trigger_forced_mode_measurement
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2808   .text.bme_init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2814   .text.bme_init:00000000 bme_init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2989   .text.read_data:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:2995   .text.read_data:00000000 read_data
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:3121   .text.convert_data:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc6izNiC.s:3127   .text.convert_data:00000000 convert_data
 
 UNDEFINED SYMBOLS
 HAL_I2C_Mem_Read

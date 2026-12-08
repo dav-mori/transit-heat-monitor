@@ -538,8 +538,10 @@ static void convert_pressure(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_con
     converted_data->pressure_pascals = press_comp;
 }
 
-static void convert_humidity(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data) {
-    int32_t var1, var2, var3, var4, var5, var6, temp_scaled, hum_comp;
+static void convert_humidity(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data, UART_HandleTypeDef *hlpuart1) {
+    int32_t var1, var2;
+    int64_t var3, var4, var5, var6;
+    int32_t temp_scaled, hum_comp;
 
     uint16_t hum_adc  = data->humid_reading; /* Reads Field 0 hum_adc: 0x25 (MSB) / 0x26 (LSB) */
     uint16_t par_h1   = get_par_h1(hi2c1);     /* Reads par_h1: 0xE2<3:0> (LSB) / 0xE3 (MSB) */
@@ -550,7 +552,7 @@ static void convert_humidity(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_con
     uint8_t  par_h6   = get_par_h6(hi2c1);     /* Reads par_h6: 0xE7 */
     int8_t   par_h7   = get_par_h7(hi2c1);     /* Reads par_h7: 0xE8 */
 
-    temp_scaled = (int32_t)(data->temp_reading);
+    temp_scaled = (int32_t)(converted_data->temp_celcius);
     var1 = (int32_t)hum_adc - (int32_t)((int32_t)par_h1 << 4) - (((temp_scaled * (int32_t)par_h3) / ((int32_t)100)) >> 1);
     var2 = ((int32_t)par_h2 * (((temp_scaled * (int32_t)par_h4) / ((int32_t)100)) + (((temp_scaled * ((temp_scaled * (int32_t)par_h5) / ((int32_t)100))) >> 6) / ((int32_t)100)) + ((int32_t)(1 << 14)))) >> 10;
     var3 = var1 * var2;
@@ -561,6 +563,26 @@ static void convert_humidity(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_con
     hum_comp = (((var3 + var6) >> 10) * ((int32_t)1000)) >> 12;
 
     converted_data->humid_percent = hum_comp;
+
+//    /* Raw & calibration inputs */
+//     print_decimal(hlpuart1, "HUM_ADC: ",    NO_NEW_LINE, (int32_t)hum_adc, TWO_DATA_BYTE);
+//     print_decimal(hlpuart1, " | PAR_H1: ",  NO_NEW_LINE, (int32_t)par_h1, TWO_DATA_BYTE);
+//     print_decimal(hlpuart1, " | PAR_H2: ",  NO_NEW_LINE, (int32_t)par_h2, TWO_DATA_BYTE);
+//     print_decimal(hlpuart1, " | PAR_H3: ",  NO_NEW_LINE, (int32_t)par_h3, ONE_DATA_BYTE);
+//     print_decimal(hlpuart1, " | PAR_H4: ",  NO_NEW_LINE, (int32_t)par_h4, ONE_DATA_BYTE);
+//     print_decimal(hlpuart1, " | PAR_H5: ",  NO_NEW_LINE, (int32_t)par_h5, ONE_DATA_BYTE);
+//     print_decimal(hlpuart1, " | PAR_H6: ",  NO_NEW_LINE, (int32_t)par_h6, ONE_DATA_BYTE);
+//     print_decimal(hlpuart1, " | PAR_H7: ",  NO_NEW_LINE, (int32_t)par_h7, ONE_DATA_BYTE);
+//     print_decimal(hlpuart1, " | TEMP_SC: ", NEW_LINE, temp_scaled, FOUR_DATA_BYTE);
+
+//     /* Intermediate & final compensated values */
+//     print_decimal(hlpuart1, "VAR1: ",       NO_NEW_LINE, var1, FOUR_DATA_BYTE);
+//     print_decimal(hlpuart1, " | VAR2: ",     NO_NEW_LINE, var2, FOUR_DATA_BYTE);
+//     print_decimal(hlpuart1, " | VAR3: ",     NO_NEW_LINE, var3, FOUR_DATA_BYTE);
+//     print_decimal(hlpuart1, " | VAR4: ",     NO_NEW_LINE, var4, FOUR_DATA_BYTE);
+//     print_decimal(hlpuart1, " | VAR5: ",     NO_NEW_LINE, var5, FOUR_DATA_BYTE);
+//     print_decimal(hlpuart1, " | VAR6: ",     NO_NEW_LINE, var6, FOUR_DATA_BYTE);
+//     print_decimal(hlpuart1, " | HUM_COMP: ", NEW_LINE, hum_comp, FOUR_DATA_BYTE);
 }
 
 static void convert_gas(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data) {
@@ -579,11 +601,11 @@ static void convert_gas(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converte
     converted_data->gas_ohms = gas_res;
 }
 
-void convert_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data) {
-    uint32_t t_fine = 0;
+void convert_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data, UART_HandleTypeDef *hlpuart1) {
+    int32_t t_fine = 0;
 
     convert_temp(hi2c1, data, converted_data, &t_fine);
     convert_pressure(hi2c1, data, converted_data, &t_fine);
-    convert_humidity(hi2c1, data, converted_data);
+    convert_humidity(hi2c1, data, converted_data, hlpuart1);
     convert_gas(hi2c1, data, converted_data);
 }

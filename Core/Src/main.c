@@ -173,7 +173,7 @@ int main(void)
     read_data(&hi2c1, data, &hlpuart1);
 
     bme_converted_data_s* converted_data = malloc(sizeof(bme_converted_data_s));
-    convert_data(&hi2c1, data, converted_data);
+    convert_data(&hi2c1, data, converted_data, &hlpuart1);
 
     print_decimal(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, converted_data->pressure_pascals, FOUR_DATA_BYTE);
     print(&hlpuart1, " Pascals | ", NO_NEW_LINE);
@@ -187,6 +187,19 @@ int main(void)
     print_decimal(&hlpuart1, "Gas Reading: ", NO_NEW_LINE, converted_data->gas_ohms, FOUR_DATA_BYTE);
     print(&hlpuart1, " Ohms", NO_NEW_LINE);
     print(&hlpuart1, "", NEW_LINE);
+
+    // print_binary(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, converted_data->pressure_pascals, 32);
+    // print(&hlpuart1, " Pascals | ", NO_NEW_LINE);
+
+    // print_binary(&hlpuart1, "Temperature Reading: ", NO_NEW_LINE, converted_data->temp_celcius, 32);
+    // print(&hlpuart1, " Celcius | ", NO_NEW_LINE);
+
+    // print_binary(&hlpuart1, "Humidity Reading: ", NO_NEW_LINE, converted_data->humid_percent, 32);
+    // print(&hlpuart1, "% | ", NO_NEW_LINE);
+
+    // print_binary(&hlpuart1, "Gas Reading: ", NO_NEW_LINE, converted_data->gas_ohms, 32);
+    // print(&hlpuart1, " Ohms", NO_NEW_LINE);
+    // print(&hlpuart1, "", NEW_LINE);
 
     toggle_and_wait();
 

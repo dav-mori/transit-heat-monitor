@@ -162,7 +162,7 @@ print_error_e print_binary(UART_HandleTypeDef *hlpuart1, const char* str, print_
     char* data_str = malloc(num_bits);
     
     for (size_t i = 0; i < num_bits; i++) {
-        uint8_t position_mask = make_mask_u8(num_bits - i - 1, num_bits - i - 1);
+        uint32_t position_mask = make_mask_u32(num_bits - i - 1, num_bits - i - 1);
         data_str[i] = ((data & position_mask) >> (num_bits - 1 - i)) + '0';
     }   
 
