@@ -169,11 +169,11 @@ int main(void)
   while (1)
   {
     bme_data_s* data = malloc(sizeof(bme_data_s));
-    bme_init(&hi2c1, QUICK_START_FORCED, &hlpuart1);
-    read_data(&hi2c1, data, &hlpuart1);
+    bme_init(&hi2c1, QUICK_START_FORCED);
+    read_data(&hi2c1, data);
 
     bme_converted_data_s* converted_data = malloc(sizeof(bme_converted_data_s));
-    convert_data(&hi2c1, data, converted_data, &hlpuart1);
+    convert_data(&hi2c1, data, converted_data);
 
     print_decimal(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, converted_data->pressure_pascals, FOUR_DATA_BYTE);
     print(&hlpuart1, " Pascals | ", NO_NEW_LINE);
@@ -188,53 +188,10 @@ int main(void)
     print(&hlpuart1, " Ohms", NO_NEW_LINE);
     print(&hlpuart1, "", NEW_LINE);
 
-    // print_binary(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, converted_data->pressure_pascals, 32);
-    // print(&hlpuart1, " Pascals | ", NO_NEW_LINE);
-
-    // print_binary(&hlpuart1, "Temperature Reading: ", NO_NEW_LINE, converted_data->temp_celcius, 32);
-    // print(&hlpuart1, " Celcius | ", NO_NEW_LINE);
-
-    // print_binary(&hlpuart1, "Humidity Reading: ", NO_NEW_LINE, converted_data->humid_percent, 32);
-    // print(&hlpuart1, "% | ", NO_NEW_LINE);
-
-    // print_binary(&hlpuart1, "Gas Reading: ", NO_NEW_LINE, converted_data->gas_ohms, 32);
-    // print(&hlpuart1, " Ohms", NO_NEW_LINE);
-    // print(&hlpuart1, "", NEW_LINE);
-
     toggle_and_wait();
 
     free(data);
     free(converted_data);
-
-    // print_binary(&hlpuart1, "hi ", NEW_LINE, 0b10001000, 8);
-    // toggle_and_wait();
-
-    // bme_data_s* data = malloc(sizeof(bme_data_s));
-
-    // bme_init(&hi2c1, QUICK_START_FORCED);
-    // read_data(&hi2c1, data);
-
-    // print_data(&hlpuart1, "PRESSURE: ", NO_NEW_LINE, data->pressure_reading, THREE_DATA_BYTE);
-    // print(&hlpuart1, "      ", NO_NEW_LINE);
-
-    // print_data(&hlpuart1, "HUMID: ", NO_NEW_LINE, data->humid_reading, TWO_DATA_BYTE);
-    // print(&hlpuart1, "      ", NO_NEW_LINE);
-
-    // print_data(&hlpuart1, "TEMP: ", NO_NEW_LINE, data->temp_reading, THREE_DATA_BYTE);
-    // print(&hlpuart1, "      ", NO_NEW_LINE);
-
-    // print_data(&hlpuart1, "GAS: ", NEW_LINE, data->gas_reading, TWO_DATA_BYTE);
-
-    //toggle_and_wait();
-
-    // if (bme_init(&hi2c1, QUICK_START_FORCED)) {
-    //   HAL_GPIO_TogglePin(GPIOB, 128);
-    //   #define BIG_NUMBER 1000000
-      
-    //   for (volatile int i = 0; i < BIG_NUMBER; i++) {
-    //     i++;
-    //   }
-    // }
   }
   /* USER CODE END 3 */
 }

@@ -153,8 +153,8 @@ typedef struct {
 
 // Functions
 
-bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings, UART_HandleTypeDef *hlpuart1);
-bool read_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, UART_HandleTypeDef *hlpuart1);
-void convert_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data, UART_HandleTypeDef *hlpuart1);
+bool bme_init(I2C_HandleTypeDef *hi2c1, settings_s settings);
+bool read_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data);
+void convert_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data, bme_converted_data_s* converted_data);
 
 #endif
