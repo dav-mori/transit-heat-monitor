@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -28,7 +28,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
   25              		.thumb_func
   27              	HAL_I2CEx_ConfigAnalogFilter:
   28              	.LVL0:
-  29              	.LFB293:
+  29              	.LFB453:
    1:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** /**
    2:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   ******************************************************************************
    3:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   * @file    stm32l4xx_hal_i2c_ex.c
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
   27:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
   28:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   [..] Comparing to other previous devices, the I2C interface for STM32L4xx
   29:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****        devices contains the following additional features
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 2
 
 
   30:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
   84:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
   85:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** @endverbatim
   86:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   * @{
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 3
 
 
   87:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   */
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
   60              	.LVL1:
   61              		.loc 1 110 5 is_stmt 0 view .LVU14
   62 0020 0268     		ldr	r2, [r0]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 4
 
 
   63 0022 22F00102 		bic	r2, r2, #1
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  126:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   }
  127:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   else
  128:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 5
 
 
  129:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     return HAL_BUSY;
@@ -258,7 +258,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  112              		.loc 1 131 1 view .LVU35
  113 0058 7047     		bx	lr
  114              		.cfi_endproc
- 115              	.LFE293:
+ 115              	.LFE453:
  117              		.section	.text.HAL_I2CEx_ConfigDigitalFilter,"ax",%progbits
  118              		.align	1
  119              		.global	HAL_I2CEx_ConfigDigitalFilter
@@ -267,7 +267,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  122              		.thumb_func
  124              	HAL_I2CEx_ConfigDigitalFilter:
  125              	.LVL7:
- 126              	.LFB294:
+ 126              	.LFB454:
  132:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
  133:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** /**
  134:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   * @brief  Configure I2C Digital noise filter.
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  137              		.loc 1 148 3 view .LVU41
  138              		.loc 1 148 11 is_stmt 0 view .LVU42
  139 0002 90F84120 		ldrb	r2, [r0, #65]	@ zero_extendqisi2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 6
 
 
  140              		.loc 1 148 6 view .LVU43
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  166:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
  167:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     /* Store the new register value */
  168:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     hi2c->Instance->CR1 = tmpreg;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 7
 
 
  177              		.loc 1 168 5 is_stmt 1 view .LVU59
@@ -417,8 +417,8 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  214              		.loc 1 183 1 view .LVU74
  215 0054 7047     		bx	lr
  216              		.cfi_endproc
- 217              	.LFE294:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 8
+ 217              	.LFE454:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 8
 
 
  219              		.section	.text.HAL_I2CEx_EnableWakeUp,"ax",%progbits
@@ -429,7 +429,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  224              		.thumb_func
  226              	HAL_I2CEx_EnableWakeUp:
  227              	.LVL19:
- 228              	.LFB295:
+ 228              	.LFB455:
  184:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** /**
  185:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   * @}
  186:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   */
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  215:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     /* Process Locked */
  216:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     __HAL_LOCK(hi2c);
  243              		.loc 1 216 5 is_stmt 1 view .LVU81
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 9
 
 
  244              		.loc 1 216 5 view .LVU82
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  283 0044 83F84000 		strb	r0, [r3, #64]
  284              		.loc 1 231 5 is_stmt 1 view .LVU98
  232:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 10
 
 
  233:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     return HAL_OK;
@@ -567,7 +567,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  300              		.loc 1 239 1 view .LVU104
  301 0050 7047     		bx	lr
  302              		.cfi_endproc
- 303              	.LFE295:
+ 303              	.LFE455:
  305              		.section	.text.HAL_I2CEx_DisableWakeUp,"ax",%progbits
  306              		.align	1
  307              		.global	HAL_I2CEx_DisableWakeUp
@@ -576,7 +576,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  310              		.thumb_func
  312              	HAL_I2CEx_DisableWakeUp:
  313              	.LVL25:
- 314              	.LFB296:
+ 314              	.LFB456:
  240:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
  241:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** /**
  242:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   * @brief  Disable I2C wakeup from Stop mode(s).
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  322              		.loc 1 250 3 is_stmt 1 view .LVU107
  251:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
  252:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   if (hi2c->State == HAL_I2C_STATE_READY)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 11
 
 
  323              		.loc 1 252 3 view .LVU108
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  362 003c 2022     		movs	r2, #32
  363 003e 80F84120 		strb	r2, [r0, #65]
  268:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 12
 
 
  269:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     /* Process Unlocked */
@@ -697,7 +697,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  386              		.loc 1 278 1 view .LVU134
  387 0050 7047     		bx	lr
  388              		.cfi_endproc
- 389              	.LFE296:
+ 389              	.LFE456:
  391              		.section	.text.HAL_I2CEx_EnableFastModePlus,"ax",%progbits
  392              		.align	1
  393              		.global	HAL_I2CEx_EnableFastModePlus
@@ -706,7 +706,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  396              		.thumb_func
  398              	HAL_I2CEx_EnableFastModePlus:
  399              	.LVL31:
- 400              	.LFB297:
+ 400              	.LFB457:
  279:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** /**
  280:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   * @}
  281:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   */
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  287:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****  ===============================================================================
  288:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****                       ##### Fast Mode Plus Functions #####
  289:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****  ===============================================================================
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 13
 
 
  290:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****     [..] This section provides functions allowing to:
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  424              	.LBE2:
  425              		.loc 1 320 3 view .LVU143
  321:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 14
 
 
  322:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   /* Enable fast mode plus driving capability for selected pin */
@@ -800,7 +800,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  439 0024 00100240 		.word	1073876992
  440 0028 00000140 		.word	1073807360
  441              		.cfi_endproc
- 442              	.LFE297:
+ 442              	.LFE457:
  444              		.section	.text.HAL_I2CEx_DisableFastModePlus,"ax",%progbits
  445              		.align	1
  446              		.global	HAL_I2CEx_DisableFastModePlus
@@ -809,7 +809,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  449              		.thumb_func
  451              	HAL_I2CEx_DisableFastModePlus:
  452              	.LVL32:
- 453              	.LFB298:
+ 453              	.LFB458:
  325:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** 
  326:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c **** /**
  327:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   * @brief Disable the I2C fast mode plus driving capability.
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  459              		.loc 1 344 1 is_stmt 0 view .LVU147
  460 0000 82B0     		sub	sp, sp, #8
  461              		.cfi_def_cfa_offset 8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 15
 
 
  345:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c ****   /* Check the parameter */
@@ -883,7 +883,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  492 0024 00100240 		.word	1073876992
  493 0028 00000140 		.word	1073807360
  494              		.cfi_endproc
- 495              	.LFE298:
+ 495              	.LFE458:
  497              		.text
  498              	.Letext0:
  499              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
@@ -893,24 +893,24 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 1
  503              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
  504              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h"
  505              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s 			page 16
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_i2c_ex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:21     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:27     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 HAL_I2CEx_ConfigAnalogFilter
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:118    .text.HAL_I2CEx_ConfigDigitalFilter:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:124    .text.HAL_I2CEx_ConfigDigitalFilter:00000000 HAL_I2CEx_ConfigDigitalFilter
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:220    .text.HAL_I2CEx_EnableWakeUp:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:226    .text.HAL_I2CEx_EnableWakeUp:00000000 HAL_I2CEx_EnableWakeUp
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:306    .text.HAL_I2CEx_DisableWakeUp:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:312    .text.HAL_I2CEx_DisableWakeUp:00000000 HAL_I2CEx_DisableWakeUp
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:392    .text.HAL_I2CEx_EnableFastModePlus:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:398    .text.HAL_I2CEx_EnableFastModePlus:00000000 HAL_I2CEx_EnableFastModePlus
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:439    .text.HAL_I2CEx_EnableFastModePlus:00000024 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:445    .text.HAL_I2CEx_DisableFastModePlus:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:451    .text.HAL_I2CEx_DisableFastModePlus:00000000 HAL_I2CEx_DisableFastModePlus
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccOJx2Xq.s:492    .text.HAL_I2CEx_DisableFastModePlus:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:21     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:27     .text.HAL_I2CEx_ConfigAnalogFilter:00000000 HAL_I2CEx_ConfigAnalogFilter
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:118    .text.HAL_I2CEx_ConfigDigitalFilter:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:124    .text.HAL_I2CEx_ConfigDigitalFilter:00000000 HAL_I2CEx_ConfigDigitalFilter
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:220    .text.HAL_I2CEx_EnableWakeUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:226    .text.HAL_I2CEx_EnableWakeUp:00000000 HAL_I2CEx_EnableWakeUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:306    .text.HAL_I2CEx_DisableWakeUp:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:312    .text.HAL_I2CEx_DisableWakeUp:00000000 HAL_I2CEx_DisableWakeUp
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:392    .text.HAL_I2CEx_EnableFastModePlus:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:398    .text.HAL_I2CEx_EnableFastModePlus:00000000 HAL_I2CEx_EnableFastModePlus
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:439    .text.HAL_I2CEx_EnableFastModePlus:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:445    .text.HAL_I2CEx_DisableFastModePlus:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:451    .text.HAL_I2CEx_DisableFastModePlus:00000000 HAL_I2CEx_DisableFastModePlus
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cc2saZvI.s:492    .text.HAL_I2CEx_DisableFastModePlus:00000024 $d
 
 NO UNDEFINED SYMBOLS

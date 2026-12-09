@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -28,7 +28,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
   25              		.thumb_func
   27              	make_mask_u8:
   28              	.LVL0:
-  29              	.LFB293:
+  29              	.LFB453:
    1:Core/Src/common.c **** #include "common.h"
    2:Core/Src/common.c **** 
    3:Core/Src/common.c **** /* Note that this function was AI generated. Initially, I tried to create my own mask function, but
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
   50 000c DBB2     		uxtb	r3, r3
   51              	.LVL3:
    7:Core/Src/common.c ****     return (uint8_t)(mask_in_lsb << bit_start);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s 			page 2
 
 
   52              		.loc 1 7 5 is_stmt 1 view .LVU8
@@ -70,7 +70,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
   57 0012 C0B2     		uxtb	r0, r0
   58 0014 7047     		bx	lr
   59              		.cfi_endproc
-  60              	.LFE293:
+  60              	.LFE453:
   62              		.section	.text.make_mask_u32,"ax",%progbits
   63              		.align	1
   64              		.global	make_mask_u32
@@ -79,7 +79,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
   67              		.thumb_func
   69              	make_mask_u32:
   70              	.LVL5:
-  71              	.LFB294:
+  71              	.LFB454:
    9:Core/Src/common.c **** 
   10:Core/Src/common.c **** uint32_t make_mask_u32(unsigned bit_start, unsigned bit_end) {
   72              		.loc 1 10 62 is_stmt 1 view -0
@@ -112,19 +112,19 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
   95              		.loc 1 14 1 view .LVU20
   96 000e 7047     		bx	lr
   97              		.cfi_endproc
-  98              	.LFE294:
+  98              	.LFE454:
  100              		.section	.text.get_bit_flag,"ax",%progbits
  101              		.align	1
  102              		.global	get_bit_flag
  103              		.syntax unified
  104              		.thumb
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s 			page 3
 
 
  105              		.thumb_func
  107              	get_bit_flag:
  108              	.LVL10:
- 109              	.LFB295:
+ 109              	.LFB455:
   15:Core/Src/common.c **** 
   16:Core/Src/common.c **** bool get_bit_flag(unsigned bit_index, uint8_t value) {
  110              		.loc 1 16 54 is_stmt 1 view -0
@@ -142,7 +142,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
  120 0004 00F00100 		and	r0, r0, #1
  121 0008 7047     		bx	lr
  122              		.cfi_endproc
- 123              	.LFE295:
+ 123              	.LFE455:
  125              		.section	.text.toggle_and_wait,"ax",%progbits
  126              		.align	1
  127              		.global	toggle_and_wait
@@ -150,7 +150,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
  129              		.thumb
  130              		.thumb_func
  132              	toggle_and_wait:
- 133              	.LFB296:
+ 133              	.LFB456:
   19:Core/Src/common.c **** 
   20:Core/Src/common.c **** void toggle_and_wait(void) {
  134              		.loc 1 20 28 is_stmt 1 view -0
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
  153 000e 0193     		str	r3, [sp, #4]
  154              		.loc 1 23 5 view .LVU30
  155 0010 05E0     		b	.L5
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s 			page 4
 
 
  156              	.L6:
@@ -214,7 +214,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
  181 002c 00040048 		.word	1207960576
  182 0030 3F420F00 		.word	999999
  183              		.cfi_endproc
- 184              	.LFE296:
+ 184              	.LFE456:
  186              		.text
  187              	.Letext0:
  188              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
@@ -222,20 +222,20 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 1
  190              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
  191              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
  192              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s 			page 5
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 common.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:21     .text.make_mask_u8:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:27     .text.make_mask_u8:00000000 make_mask_u8
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:63     .text.make_mask_u32:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:69     .text.make_mask_u32:00000000 make_mask_u32
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:101    .text.get_bit_flag:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:107    .text.get_bit_flag:00000000 get_bit_flag
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:126    .text.toggle_and_wait:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:132    .text.toggle_and_wait:00000000 toggle_and_wait
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccDDM8MA.s:181    .text.toggle_and_wait:0000002c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:21     .text.make_mask_u8:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:27     .text.make_mask_u8:00000000 make_mask_u8
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:63     .text.make_mask_u32:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:69     .text.make_mask_u32:00000000 make_mask_u32
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:101    .text.get_bit_flag:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:107    .text.get_bit_flag:00000000 get_bit_flag
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:126    .text.toggle_and_wait:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:132    .text.toggle_and_wait:00000000 toggle_and_wait
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZdOeq.s:181    .text.toggle_and_wait:0000002c $d
 
 UNDEFINED SYMBOLS
 HAL_GPIO_TogglePin

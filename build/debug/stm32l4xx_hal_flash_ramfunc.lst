@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -27,7 +27,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
   24              		.thumb
   25              		.thumb_func
   27              	HAL_FLASHEx_EnableRunPowerDown:
-  28              	.LFB293:
+  28              	.LFB453:
    1:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** /**
    2:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   ******************************************************************************
    3:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   * @file    stm32l4xx_hal_flash_ramfunc.c
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
   28:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** 
   29:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****     *** GNU Compiler ***
   30:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****     --------------------
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 2
 
 
   31:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****     [..] RAM functions are defined using a specific toolchain attribute
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
   85:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** 
   86:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** /**
   87:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   * @brief   Enable the Power down in Run Mode
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 3
 
 
   88:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   * @note    This function should be called and executed from SRAM memory
@@ -161,14 +161,14 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
   55 001c 37261504 		.word	68494903
   56 0020 FDFCFBFA 		.word	-84148995
   57              		.cfi_endproc
-  58              	.LFE293:
+  58              	.LFE453:
   60              		.align	1
   61              		.global	HAL_FLASHEx_DisableRunPowerDown
   62              		.syntax unified
   63              		.thumb
   64              		.thumb_func
   66              	HAL_FLASHEx_DisableRunPowerDown:
-  67              	.LFB294:
+  67              	.LFB454:
   99:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** 
  100:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** /**
  101:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   * @brief   Disable the Power down in Run Mode
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  105:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** __RAM_FUNC HAL_StatusTypeDef HAL_FLASHEx_DisableRunPowerDown(void)
  106:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** {
   68              		.loc 1 106 1 is_stmt 1 view -0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 4
 
 
   69              		.cfi_startproc
@@ -214,7 +214,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
   94 0040 37261504 		.word	68494903
   95 0044 FDFCFBFA 		.word	-84148995
   96              		.cfi_endproc
-  97              	.LFE294:
+  97              	.LFE454:
   99              		.align	1
  100              		.global	HAL_FLASHEx_OB_DBankConfig
  101              		.syntax unified
@@ -222,7 +222,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  103              		.thumb_func
  105              	HAL_FLASHEx_OB_DBankConfig:
  106              	.LVL0:
- 107              	.LFB295:
+ 107              	.LFB455:
  112:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** 
  113:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** #if defined (STM32L4P5xx) || defined (STM32L4Q5xx) || defined (STM32L4R5xx) || defined (STM32L4R7xx
  114:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** /**
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  124:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   *            @arg OB_DBANK_128_BITS: Single-bank with 128-bits data
  125:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   *            @arg OB_DBANK_64_BITS: Dual-bank with 64-bits data
  126:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   *
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 5
 
 
  127:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****   * @retval HAL status
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  146 006a 9342     		cmp	r3, r2
  147 006c 80F08480 		bcs	.L9
  143:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****     {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 6
 
 
  144:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****       /* Disable Flash prefetch */
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  186 00a8 1A68     		ldr	r2, [r3]
  187 00aa 22F48062 		bic	r2, r2, #1024
  188 00ae 1A60     		str	r2, [r3]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 7
 
 
  160:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c **** 
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  226              		.loc 1 175 7 is_stmt 1 view .LVU60
  227              		.loc 1 175 44 is_stmt 0 view .LVU61
  228 00e0 DAB2     		uxtb	r2, r3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 8
 
 
  176:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****           ((reg & FLASH_WRP1BR_WRP1B_END) >> FLASH_WRP1BR_WRP1B_END_Pos))
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  266 0116 1B6D     		ldr	r3, [r3, #80]
  267              	.LVL10:
  191:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****       if (((reg & FLASH_WRP2BR_WRP2B_STRT) >> FLASH_WRP2BR_WRP2B_STRT_Pos) <=
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 9
 
 
  268              		.loc 1 191 7 is_stmt 1 view .LVU74
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  306              		.loc 1 206 7 is_stmt 1 view .LVU84
  207:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****       {
  208:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c ****         if (count == 0U)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 10
 
 
  307              		.loc 1 208 9 view .LVU85
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  343 017e 0120     		movs	r0, #1
  344              	.LVL16:
  345              		.loc 1 226 10 view .LVU100
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 11
 
 
  346 0180 7047     		bx	lr
@@ -619,7 +619,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  359 0190 00000000 		.word	SystemCoreClock
  360 0194 D34D6210 		.word	274877907
  361              		.cfi_endproc
- 362              	.LFE295:
+ 362              	.LFE455:
  364              		.text
  365              	.Letext0:
  366              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
@@ -630,20 +630,20 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 1
  371              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h"
  372              		.file 8 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h"
  373              		.file 9 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s 			page 12
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_flash_ramfunc.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:21     .RamFunc:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:27     .RamFunc:00000000 HAL_FLASHEx_EnableRunPowerDown
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:54     .RamFunc:00000018 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:60     .RamFunc:00000024 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:66     .RamFunc:00000024 HAL_FLASHEx_DisableRunPowerDown
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:93     .RamFunc:0000003c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:99     .RamFunc:00000048 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:105    .RamFunc:00000048 HAL_FLASHEx_OB_DBankConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cco3TRUk.s:357    .RamFunc:00000188 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:21     .RamFunc:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:27     .RamFunc:00000000 HAL_FLASHEx_EnableRunPowerDown
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:54     .RamFunc:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:60     .RamFunc:00000024 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:66     .RamFunc:00000024 HAL_FLASHEx_DisableRunPowerDown
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:93     .RamFunc:0000003c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:99     .RamFunc:00000048 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:105    .RamFunc:00000048 HAL_FLASHEx_OB_DBankConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccgOZsiu.s:357    .RamFunc:00000188 $d
 
 UNDEFINED SYMBOLS
 pFlash

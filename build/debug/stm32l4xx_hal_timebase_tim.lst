@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -28,7 +28,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
   25              		.thumb_func
   27              	HAL_InitTick:
   28              	.LVL0:
-  29              	.LFB293:
+  29              	.LFB453:
    1:Core/Src/stm32l4xx_hal_timebase_tim.c **** /* USER CODE BEGIN Header */
    2:Core/Src/stm32l4xx_hal_timebase_tim.c **** /**
    3:Core/Src/stm32l4xx_hal_timebase_tim.c ****   ******************************************************************************
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
   27:Core/Src/stm32l4xx_hal_timebase_tim.c **** /* Private variables ---------------------------------------------------------*/
   28:Core/Src/stm32l4xx_hal_timebase_tim.c **** TIM_HandleTypeDef        htim6;
   29:Core/Src/stm32l4xx_hal_timebase_tim.c **** /* Private function prototypes -----------------------------------------------*/
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 2
 
 
   30:Core/Src/stm32l4xx_hal_timebase_tim.c **** /* Private functions ---------------------------------------------------------*/
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
   62 0018 019B     		ldr	r3, [sp, #4]
   63              	.LBE2:
   64              		.loc 1 51 3 view .LVU12
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 3
 
 
   52:Core/Src/stm32l4xx_hal_timebase_tim.c **** 
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
   98              		.loc 1 72 18 is_stmt 0 view .LVU27
   99 0036 1848     		ldr	r0, .L9+8
  100 0038 184A     		ldr	r2, .L9+12
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 4
 
 
  101 003a 0260     		str	r2, [r0]
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
   97:Core/Src/stm32l4xx_hal_timebase_tim.c ****     {
   98:Core/Src/stm32l4xx_hal_timebase_tim.c ****     /* Enable the TIM6 global Interrupt */
   99:Core/Src/stm32l4xx_hal_timebase_tim.c ****         HAL_NVIC_EnableIRQ(TIM6_DAC_IRQn);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 5
 
 
  100:Core/Src/stm32l4xx_hal_timebase_tim.c ****       /* Configure the SysTick IRQ priority */
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  160 0068 0546     		mov	r5, r0
  161 006a 0028     		cmp	r0, #0
  162 006c F2D1     		bne	.L4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 6
 
 
   99:Core/Src/stm32l4xx_hal_timebase_tim.c ****       /* Configure the SysTick IRQ priority */
@@ -348,7 +348,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  198 009c 00100040 		.word	1073745920
  199 00a0 00000000 		.word	uwTickPrio
  200              		.cfi_endproc
- 201              	.LFE293:
+ 201              	.LFE453:
  203              		.section	.text.HAL_SuspendTick,"ax",%progbits
  204              		.align	1
  205              		.global	HAL_SuspendTick
@@ -356,9 +356,9 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  207              		.thumb
  208              		.thumb_func
  210              	HAL_SuspendTick:
- 211              	.LFB294:
+ 211              	.LFB454:
  117:Core/Src/stm32l4xx_hal_timebase_tim.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 7
 
 
  118:Core/Src/stm32l4xx_hal_timebase_tim.c **** /**
@@ -390,7 +390,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  227              	.L12:
  228 0010 00000000 		.word	htim6
  229              		.cfi_endproc
- 230              	.LFE294:
+ 230              	.LFE454:
  232              		.section	.text.HAL_ResumeTick,"ax",%progbits
  233              		.align	1
  234              		.global	HAL_ResumeTick
@@ -398,7 +398,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  236              		.thumb
  237              		.thumb_func
  239              	HAL_ResumeTick:
- 240              	.LFB295:
+ 240              	.LFB455:
  129:Core/Src/stm32l4xx_hal_timebase_tim.c **** 
  130:Core/Src/stm32l4xx_hal_timebase_tim.c **** /**
  131:Core/Src/stm32l4xx_hal_timebase_tim.c ****   * @brief  Resume Tick increment.
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  246              		.loc 1 139 3 view .LVU66
  247 0000 034B     		ldr	r3, .L15
  248 0002 1A68     		ldr	r2, [r3]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 8
 
 
  249 0004 D368     		ldr	r3, [r2, #12]
@@ -432,7 +432,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  256              	.L15:
  257 0010 00000000 		.word	htim6
  258              		.cfi_endproc
- 259              	.LFE295:
+ 259              	.LFE455:
  261              		.global	htim6
  262              		.section	.bss.htim6,"aw",%nobits
  263              		.align	2
@@ -454,22 +454,22 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 1
  277              		.file 9 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h"
  278              		.file 10 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h"
  279              		.file 11 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s 			page 9
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_timebase_tim.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:21     .text.HAL_InitTick:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:27     .text.HAL_InitTick:00000000 HAL_InitTick
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:195    .text.HAL_InitTick:00000090 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:266    .bss.htim6:00000000 htim6
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:204    .text.HAL_SuspendTick:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:210    .text.HAL_SuspendTick:00000000 HAL_SuspendTick
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:228    .text.HAL_SuspendTick:00000010 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:233    .text.HAL_ResumeTick:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:239    .text.HAL_ResumeTick:00000000 HAL_ResumeTick
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:257    .text.HAL_ResumeTick:00000010 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQKE2dN.s:263    .bss.htim6:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:21     .text.HAL_InitTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:27     .text.HAL_InitTick:00000000 HAL_InitTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:195    .text.HAL_InitTick:00000090 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:266    .bss.htim6:00000000 htim6
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:204    .text.HAL_SuspendTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:210    .text.HAL_SuspendTick:00000000 HAL_SuspendTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:228    .text.HAL_SuspendTick:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:233    .text.HAL_ResumeTick:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:239    .text.HAL_ResumeTick:00000000 HAL_ResumeTick
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:257    .text.HAL_ResumeTick:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPbZpvc.s:263    .bss.htim6:00000000 $d
 
 UNDEFINED SYMBOLS
 HAL_RCC_GetClockConfig

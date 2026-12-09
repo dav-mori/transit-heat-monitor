@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -28,7 +28,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
   25              		.thumb_func
   27              	HAL_DMAEx_ConfigMuxSync:
   28              	.LVL0:
-  29              	.LFB293:
+  29              	.LFB453:
    1:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** /**
    2:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   ******************************************************************************
    3:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   * @file    stm32l4xx_hal_dma_ex.c
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
   27:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   @endverbatim
   28:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   ******************************************************************************
   29:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   * @attention
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 2
 
 
   30:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   *
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
   84:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
   85:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** @endverbatim
   86:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   * @{
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 3
 
 
   87:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   */
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
   57 0012 0123     		movs	r3, #1
   58 0014 80F82430 		strb	r3, [r0, #36]
   59              		.loc 1 112 5 view .LVU14
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 4
 
 
  113:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
   92              		.cfi_restore 4
   93              		.cfi_restore 14
  129:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 5
 
 
   94              		.loc 1 129 5 is_stmt 1 view .LVU23
@@ -264,7 +264,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  109              		.loc 1 134 1 view .LVU29
  110 005a 7047     		bx	lr
  111              		.cfi_endproc
- 112              	.LFE293:
+ 112              	.LFE453:
  114              		.section	.text.HAL_DMAEx_ConfigMuxRequestGenerator,"ax",%progbits
  115              		.align	1
  116              		.global	HAL_DMAEx_ConfigMuxRequestGenerator
@@ -273,7 +273,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  119              		.thumb_func
  121              	HAL_DMAEx_ConfigMuxRequestGenerator:
  122              	.LVL7:
- 123              	.LFB294:
+ 123              	.LFB454:
  135:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
  136:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** /**
  137:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   * @brief Configure the DMAMUX request generator block used by the given DMA channel (instance).
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  130              		.loc 1 149 3 view .LVU32
  131              		.loc 1 149 24 is_stmt 0 view .LVU33
  132 0000 90F82530 		ldrb	r3, [r0, #37]	@ zero_extendqisi2
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 6
 
 
  133              	.LVL8:
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  183:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
  184:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****     return HAL_OK;
  185:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 7
 
 
  186:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   else
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  147:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   HAL_StatusTypeDef status;
  191              		.loc 1 147 1 view .LVU60
  192 0030 10B4     		push	{r4}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 8
 
 
  193              		.cfi_def_cfa_offset 4
@@ -478,12 +478,12 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  231 0056 0220     		movs	r0, #2
  232              	.LVL21:
  233              		.loc 1 196 1 view .LVU77
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 9
 
 
  234 0058 7047     		bx	lr
  235              		.cfi_endproc
- 236              	.LFE294:
+ 236              	.LFE454:
  238              		.section	.text.HAL_DMAEx_EnableMuxRequestGenerator,"ax",%progbits
  239              		.align	1
  240              		.global	HAL_DMAEx_EnableMuxRequestGenerator
@@ -492,7 +492,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  243              		.thumb_func
  245              	HAL_DMAEx_EnableMuxRequestGenerator:
  246              	.LVL22:
- 247              	.LFB295:
+ 247              	.LFB455:
  197:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
  198:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** /**
  199:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   * @brief Enable the DMAMUX request generator block used by the given DMA channel (instance).
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  218:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****     return HAL_OK;
  269              		.loc 1 218 5 is_stmt 1 view .LVU88
  270              		.loc 1 218 12 is_stmt 0 view .LVU89
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 10
 
 
  271 0012 0020     		movs	r0, #0
@@ -566,7 +566,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  287              		.loc 1 224 1 view .LVU94
  288 001c 7047     		bx	lr
  289              		.cfi_endproc
- 290              	.LFE295:
+ 290              	.LFE455:
  292              		.section	.text.HAL_DMAEx_DisableMuxRequestGenerator,"ax",%progbits
  293              		.align	1
  294              		.global	HAL_DMAEx_DisableMuxRequestGenerator
@@ -575,7 +575,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  297              		.thumb_func
  299              	HAL_DMAEx_DisableMuxRequestGenerator:
  300              	.LVL28:
- 301              	.LFB296:
+ 301              	.LFB456:
  225:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
  226:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** /**
  227:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   * @brief Disable the DMAMUX request generator block used by the given DMA channel (instance).
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  238:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****      and DMA is using a DMAMUX request generator block
  239:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   */
  240:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   if ((hdma->State != HAL_DMA_STATE_RESET) && (hdma->DMAmuxRequestGen != 0))
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 11
 
 
  308              		.loc 1 240 3 view .LVU97
@@ -649,7 +649,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  341              		.loc 1 252 1 view .LVU111
  342 001c 7047     		bx	lr
  343              		.cfi_endproc
- 344              	.LFE296:
+ 344              	.LFE456:
  346              		.section	.text.HAL_DMAEx_MUX_IRQHandler,"ax",%progbits
  347              		.align	1
  348              		.global	HAL_DMAEx_MUX_IRQHandler
@@ -658,10 +658,10 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  351              		.thumb_func
  353              	HAL_DMAEx_MUX_IRQHandler:
  354              	.LVL34:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 12
 
 
- 355              	.LFB297:
+ 355              	.LFB457:
  253:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** 
  254:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c **** /**
  255:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****   * @brief Handles DMAMUX interrupt request.
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  271:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****     /* Update error code */
  272:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c ****     hdma->ErrorCode |= HAL_DMA_ERROR_SYNC;
  391              		.loc 1 272 5 is_stmt 1 view .LVU127
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 13
 
 
  392              		.loc 1 272 9 is_stmt 0 view .LVU128
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  428              		.loc 1 290 11 is_stmt 0 view .LVU146
  429 0042 A36D     		ldr	r3, [r4, #88]
  430              		.loc 1 290 49 view .LVU147
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 14
 
 
  431 0044 E26D     		ldr	r2, [r4, #92]
@@ -816,7 +816,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  451 0058 10BD     		pop	{r4, pc}
  452              		.loc 1 302 1 view .LVU157
  453              		.cfi_endproc
- 454              	.LFE297:
+ 454              	.LFE457:
  456              		.text
  457              	.Letext0:
  458              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
@@ -827,20 +827,20 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 1
  463              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
  464              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h"
  465              		.file 9 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s 			page 15
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_dma_ex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:21     .text.HAL_DMAEx_ConfigMuxSync:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:27     .text.HAL_DMAEx_ConfigMuxSync:00000000 HAL_DMAEx_ConfigMuxSync
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:115    .text.HAL_DMAEx_ConfigMuxRequestGenerator:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:121    .text.HAL_DMAEx_ConfigMuxRequestGenerator:00000000 HAL_DMAEx_ConfigMuxRequestGenerator
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:239    .text.HAL_DMAEx_EnableMuxRequestGenerator:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:245    .text.HAL_DMAEx_EnableMuxRequestGenerator:00000000 HAL_DMAEx_EnableMuxRequestGenerator
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:293    .text.HAL_DMAEx_DisableMuxRequestGenerator:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:299    .text.HAL_DMAEx_DisableMuxRequestGenerator:00000000 HAL_DMAEx_DisableMuxRequestGenerator
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:347    .text.HAL_DMAEx_MUX_IRQHandler:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccPR6jno.s:353    .text.HAL_DMAEx_MUX_IRQHandler:00000000 HAL_DMAEx_MUX_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:21     .text.HAL_DMAEx_ConfigMuxSync:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:27     .text.HAL_DMAEx_ConfigMuxSync:00000000 HAL_DMAEx_ConfigMuxSync
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:115    .text.HAL_DMAEx_ConfigMuxRequestGenerator:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:121    .text.HAL_DMAEx_ConfigMuxRequestGenerator:00000000 HAL_DMAEx_ConfigMuxRequestGenerator
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:239    .text.HAL_DMAEx_EnableMuxRequestGenerator:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:245    .text.HAL_DMAEx_EnableMuxRequestGenerator:00000000 HAL_DMAEx_EnableMuxRequestGenerator
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:293    .text.HAL_DMAEx_DisableMuxRequestGenerator:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:299    .text.HAL_DMAEx_DisableMuxRequestGenerator:00000000 HAL_DMAEx_DisableMuxRequestGenerator
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:347    .text.HAL_DMAEx_MUX_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccBCF1CP.s:353    .text.HAL_DMAEx_MUX_IRQHandler:00000000 HAL_DMAEx_MUX_IRQHandler
 
 NO UNDEFINED SYMBOLS

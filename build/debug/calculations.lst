@@ -1,0 +1,519 @@
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 1
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"calculations.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.file 1 "Core/Src/calculations.c"
+  20              		.section	.text.saturation_vapor_pressure,"ax",%progbits
+  21              		.align	1
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	saturation_vapor_pressure:
+  27              	.LVL0:
+  28              	.LFB456:
+   1:Core/Src/calculations.c **** #include "calculations.h"
+   2:Core/Src/calculations.c **** 
+   3:Core/Src/calculations.c **** /* Note that the wet_bulb calculation code was AI-generated. It was a formula I found online. */
+   4:Core/Src/calculations.c **** 
+   5:Core/Src/calculations.c **** #include <math.h>
+   6:Core/Src/calculations.c **** #include <stdio.h>
+   7:Core/Src/calculations.c **** 
+   8:Core/Src/calculations.c **** // Saturation vapor pressure in hPa using the Magnus formula (T in Celsius)
+   9:Core/Src/calculations.c **** static double saturation_vapor_pressure(double T) {
+  29              		.loc 1 9 51 view -0
+  30              		.cfi_startproc
+  31              		@ args = 0, pretend = 0, frame = 0
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+  33              		.loc 1 9 51 is_stmt 0 view .LVU1
+  34 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
+  35              		.cfi_def_cfa_offset 24
+  36              		.cfi_offset 3, -24
+  37              		.cfi_offset 4, -20
+  38              		.cfi_offset 5, -16
+  39              		.cfi_offset 6, -12
+  40              		.cfi_offset 7, -8
+  41              		.cfi_offset 14, -4
+  42 0002 55EC104B 		vmov	r4, r5, d0
+  10:Core/Src/calculations.c ****     return 6.112 * exp((17.67 * T) / (T + 243.5));
+  43              		.loc 1 10 5 is_stmt 1 view .LVU2
+  44              		.loc 1 10 31 is_stmt 0 view .LVU3
+  45 0006 12A3     		adr	r3, .L3
+  46 0008 D3E90023 		ldrd	r2, [r3]
+  47 000c 2046     		mov	r0, r4
+  48 000e 2946     		mov	r1, r5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 2
+
+
+  49 0010 FFF7FEFF 		bl	__aeabi_dmul
+  50              	.LVL1:
+  51              		.loc 1 10 31 view .LVU4
+  52 0014 0646     		mov	r6, r0
+  53 0016 0F46     		mov	r7, r1
+  54              		.loc 1 10 41 view .LVU5
+  55 0018 0FA3     		adr	r3, .L3+8
+  56 001a D3E90023 		ldrd	r2, [r3]
+  57 001e 2046     		mov	r0, r4
+  58 0020 2946     		mov	r1, r5
+  59 0022 FFF7FEFF 		bl	__aeabi_dadd
+  60              	.LVL2:
+  61 0026 0246     		mov	r2, r0
+  62 0028 0B46     		mov	r3, r1
+  63              		.loc 1 10 20 view .LVU6
+  64 002a 3046     		mov	r0, r6
+  65 002c 3946     		mov	r1, r7
+  66 002e FFF7FEFF 		bl	__aeabi_ddiv
+  67              	.LVL3:
+  68 0032 41EC100B 		vmov	d0, r0, r1
+  69 0036 FFF7FEFF 		bl	exp
+  70              	.LVL4:
+  71 003a 51EC100B 		vmov	r0, r1, d0
+  72              		.loc 1 10 18 discriminator 1 view .LVU7
+  73 003e 08A3     		adr	r3, .L3+16
+  74 0040 D3E90023 		ldrd	r2, [r3]
+  75 0044 FFF7FEFF 		bl	__aeabi_dmul
+  76              	.LVL5:
+  11:Core/Src/calculations.c **** }
+  77              		.loc 1 11 1 view .LVU8
+  78 0048 41EC100B 		vmov	d0, r0, r1
+  79 004c F8BD     		pop	{r3, r4, r5, r6, r7, pc}
+  80              	.LVL6:
+  81              	.L4:
+  82              		.loc 1 11 1 view .LVU9
+  83 004e 00BF     		.align	3
+  84              	.L3:
+  85 0050 EC51B81E 		.word	515396076
+  86 0054 85AB3140 		.word	1076996997
+  87 0058 00000000 		.word	0
+  88 005c 00706E40 		.word	1080979456
+  89 0060 A69BC420 		.word	549755814
+  90 0064 B0721840 		.word	1075344048
+  91              		.cfi_endproc
+  92              	.LFE456:
+  94              		.section	.text.calculate_wet_bulb,"ax",%progbits
+  95              		.align	1
+  96              		.syntax unified
+  97              		.thumb
+  98              		.thumb_func
+ 100              	calculate_wet_bulb:
+ 101              	.LVL7:
+ 102              	.LFB457:
+  12:Core/Src/calculations.c **** 
+  13:Core/Src/calculations.c **** // Calculates Wet-Bulb Temperature in Celsius
+  14:Core/Src/calculations.c **** // T_c: Air temperature in Celsius
+  15:Core/Src/calculations.c **** // rh: Relative humidity in percent (0.0 to 100.0)
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 3
+
+
+  16:Core/Src/calculations.c **** // pressure_pa: Atmospheric pressure in Pascals
+  17:Core/Src/calculations.c **** static double calculate_wet_bulb(double T_c, double rh, double pressure_pa) {
+ 103              		.loc 1 17 77 is_stmt 1 view -0
+ 104              		.cfi_startproc
+ 105              		@ args = 0, pretend = 0, frame = 40
+ 106              		@ frame_needed = 0, uses_anonymous_args = 0
+ 107              		.loc 1 17 77 is_stmt 0 view .LVU11
+ 108 0000 2DE9F047 		push	{r4, r5, r6, r7, r8, r9, r10, lr}
+ 109              		.cfi_def_cfa_offset 32
+ 110              		.cfi_offset 4, -32
+ 111              		.cfi_offset 5, -28
+ 112              		.cfi_offset 6, -24
+ 113              		.cfi_offset 7, -20
+ 114              		.cfi_offset 8, -16
+ 115              		.cfi_offset 9, -12
+ 116              		.cfi_offset 10, -8
+ 117              		.cfi_offset 14, -4
+ 118 0004 8AB0     		sub	sp, sp, #40
+ 119              		.cfi_def_cfa_offset 72
+ 120 0006 57EC106B 		vmov	r6, r7, d0
+ 121 000a 8DED080B 		vstr.64	d0, [sp, #32]
+ 122 000e 55EC114B 		vmov	r4, r5, d1
+ 123 0012 51EC120B 		vmov	r0, r1, d2
+  18:Core/Src/calculations.c ****     double P_hpa = pressure_pa / 100.0;
+ 124              		.loc 1 18 5 is_stmt 1 view .LVU12
+ 125              		.loc 1 18 12 is_stmt 0 view .LVU13
+ 126 0016 0022     		movs	r2, #0
+ 127 0018 434B     		ldr	r3, .L15+24
+ 128 001a FFF7FEFF 		bl	__aeabi_ddiv
+ 129              	.LVL8:
+ 130              		.loc 1 18 12 view .LVU14
+ 131 001e CDE90401 		strd	r0, [sp, #16]
+ 132              	.LVL9:
+  19:Core/Src/calculations.c ****     double e_actual = (rh / 100.0) * saturation_vapor_pressure(T_c);
+ 133              		.loc 1 19 5 is_stmt 1 view .LVU15
+ 134              		.loc 1 19 27 is_stmt 0 view .LVU16
+ 135 0022 0022     		movs	r2, #0
+ 136 0024 404B     		ldr	r3, .L15+24
+ 137 0026 2046     		mov	r0, r4
+ 138              	.LVL10:
+ 139              		.loc 1 19 27 view .LVU17
+ 140 0028 2946     		mov	r1, r5
+ 141 002a FFF7FEFF 		bl	__aeabi_ddiv
+ 142              	.LVL11:
+ 143 002e 0446     		mov	r4, r0
+ 144              	.LVL12:
+ 145              		.loc 1 19 27 view .LVU18
+ 146 0030 0D46     		mov	r5, r1
+ 147              		.loc 1 19 38 view .LVU19
+ 148 0032 47EC106B 		vmov	d0, r6, r7
+ 149 0036 FFF7FEFF 		bl	saturation_vapor_pressure
+ 150              	.LVL13:
+ 151 003a 53EC102B 		vmov	r2, r3, d0
+ 152              		.loc 1 19 12 discriminator 1 view .LVU20
+ 153 003e 2046     		mov	r0, r4
+ 154 0040 2946     		mov	r1, r5
+ 155 0042 FFF7FEFF 		bl	__aeabi_dmul
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 4
+
+
+ 156              	.LVL14:
+ 157 0046 CDE90601 		strd	r0, [sp, #24]
+ 158              	.LVL15:
+  20:Core/Src/calculations.c **** 
+  21:Core/Src/calculations.c ****     // Wet-bulb temperature is always between frost/dew point and air temperature
+  22:Core/Src/calculations.c ****     double low = -60.0;
+ 159              		.loc 1 22 5 is_stmt 1 view .LVU21
+  23:Core/Src/calculations.c ****     double high = T_c;
+ 160              		.loc 1 23 5 view .LVU22
+  24:Core/Src/calculations.c ****     double mid = T_c;
+ 161              		.loc 1 24 5 view .LVU23
+  25:Core/Src/calculations.c **** 
+  26:Core/Src/calculations.c ****     // Bisection method (50 iterations achieves precision better than 1e-12 °C)
+  27:Core/Src/calculations.c ****     for (int i = 0; i < 50; i++) {
+ 162              		.loc 1 27 5 view .LVU24
+ 163              	.LBB2:
+ 164              		.loc 1 27 10 view .LVU25
+ 165              		.loc 1 27 10 is_stmt 0 view .LVU26
+ 166              	.LBE2:
+  24:Core/Src/calculations.c ****     double mid = T_c;
+ 167              		.loc 1 24 12 view .LVU27
+ 168 004a 3346     		mov	r3, r6
+ 169 004c 3C46     		mov	r4, r7
+  23:Core/Src/calculations.c ****     double mid = T_c;
+ 170              		.loc 1 23 12 view .LVU28
+ 171 004e 44EC173B 		vmov	d7, r3, r4
+ 172 0052 8DED007B 		vstr.64	d7, [sp]
+ 173              	.LBB5:
+ 174              		.loc 1 27 14 view .LVU29
+ 175 0056 4FF0000A 		mov	r10, #0
+ 176              	.LBE5:
+  22:Core/Src/calculations.c ****     double high = T_c;
+ 177              		.loc 1 22 12 view .LVU30
+ 178 005a 9FED2D7B 		vldr.64	d7, .L15
+ 179 005e 8DED027B 		vstr.64	d7, [sp, #8]
+ 180              	.LBB6:
+ 181              		.loc 1 27 5 view .LVU31
+ 182 0062 03E0     		b	.L6
+ 183              	.LVL16:
+ 184              	.L12:
+ 185              	.LBB3:
+  28:Core/Src/calculations.c ****         mid = 0.5 * (low + high);
+  29:Core/Src/calculations.c ****         double e_s_mid = saturation_vapor_pressure(mid);
+  30:Core/Src/calculations.c **** 
+  31:Core/Src/calculations.c ****         // Psychrometric equation: f(Tw) = e_s(Tw) - gamma * P * (T - Tw) - e_actual
+  32:Core/Src/calculations.c ****         double f_mid = e_s_mid - 0.00066 * (1.0 + 0.00115 * mid) * P_hpa * (T_c - mid) - e_actual;
+  33:Core/Src/calculations.c **** 
+  34:Core/Src/calculations.c ****         if (f_mid > 0.0) {
+  35:Core/Src/calculations.c ****             high = mid; // Guess is too high
+  36:Core/Src/calculations.c ****         } else {
+  37:Core/Src/calculations.c ****             low = mid;  // Guess is too low
+ 186              		.loc 1 37 17 view .LVU32
+ 187 0064 CDE90267 		strd	r6, [sp, #8]
+ 188              	.LVL17:
+ 189              	.L7:
+ 190              		.loc 1 37 17 view .LVU33
+ 191              	.LBE3:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 5
+
+
+  27:Core/Src/calculations.c ****         mid = 0.5 * (low + high);
+ 192              		.loc 1 27 30 is_stmt 1 discriminator 2 view .LVU34
+ 193 0068 0AF1010A 		add	r10, r10, #1
+ 194              	.LVL18:
+ 195              	.L6:
+  27:Core/Src/calculations.c ****         mid = 0.5 * (low + high);
+ 196              		.loc 1 27 23 discriminator 1 view .LVU35
+ 197 006c BAF1310F 		cmp	r10, #49
+ 198 0070 46DC     		bgt	.L14
+ 199              	.LBB4:
+  28:Core/Src/calculations.c ****         mid = 0.5 * (low + high);
+ 200              		.loc 1 28 9 view .LVU36
+  28:Core/Src/calculations.c ****         mid = 0.5 * (low + high);
+ 201              		.loc 1 28 26 is_stmt 0 view .LVU37
+ 202 0072 DDE90023 		ldrd	r2, [sp]
+ 203 0076 DDE90201 		ldrd	r0, [sp, #8]
+ 204 007a FFF7FEFF 		bl	__aeabi_dadd
+ 205              	.LVL19:
+  28:Core/Src/calculations.c ****         mid = 0.5 * (low + high);
+ 206              		.loc 1 28 13 view .LVU38
+ 207 007e 0022     		movs	r2, #0
+ 208 0080 2A4B     		ldr	r3, .L15+28
+ 209 0082 FFF7FEFF 		bl	__aeabi_dmul
+ 210              	.LVL20:
+ 211 0086 0646     		mov	r6, r0
+ 212              	.LVL21:
+  28:Core/Src/calculations.c ****         mid = 0.5 * (low + high);
+ 213              		.loc 1 28 13 view .LVU39
+ 214 0088 0F46     		mov	r7, r1
+ 215              	.LVL22:
+  29:Core/Src/calculations.c **** 
+ 216              		.loc 1 29 9 is_stmt 1 view .LVU40
+  29:Core/Src/calculations.c **** 
+ 217              		.loc 1 29 26 is_stmt 0 view .LVU41
+ 218 008a 47EC106B 		vmov	d0, r6, r7
+ 219 008e FFF7FEFF 		bl	saturation_vapor_pressure
+ 220              	.LVL23:
+ 221 0092 55EC104B 		vmov	r4, r5, d0
+ 222              	.LVL24:
+  32:Core/Src/calculations.c **** 
+ 223              		.loc 1 32 9 is_stmt 1 view .LVU42
+  32:Core/Src/calculations.c **** 
+ 224              		.loc 1 32 59 is_stmt 0 view .LVU43
+ 225 0096 20A3     		adr	r3, .L15+8
+ 226 0098 D3E90023 		ldrd	r2, [r3]
+ 227 009c 3046     		mov	r0, r6
+ 228 009e 3946     		mov	r1, r7
+ 229 00a0 FFF7FEFF 		bl	__aeabi_dmul
+ 230              	.LVL25:
+  32:Core/Src/calculations.c **** 
+ 231              		.loc 1 32 49 view .LVU44
+ 232 00a4 0022     		movs	r2, #0
+ 233 00a6 224B     		ldr	r3, .L15+32
+ 234 00a8 FFF7FEFF 		bl	__aeabi_dadd
+ 235              	.LVL26:
+  32:Core/Src/calculations.c **** 
+ 236              		.loc 1 32 42 view .LVU45
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 6
+
+
+ 237 00ac 1CA3     		adr	r3, .L15+16
+ 238 00ae D3E90023 		ldrd	r2, [r3]
+ 239 00b2 FFF7FEFF 		bl	__aeabi_dmul
+ 240              	.LVL27:
+  32:Core/Src/calculations.c **** 
+ 241              		.loc 1 32 66 view .LVU46
+ 242 00b6 DDE90423 		ldrd	r2, [sp, #16]
+ 243 00ba FFF7FEFF 		bl	__aeabi_dmul
+ 244              	.LVL28:
+ 245 00be 8046     		mov	r8, r0
+ 246 00c0 8946     		mov	r9, r1
+  32:Core/Src/calculations.c **** 
+ 247              		.loc 1 32 81 view .LVU47
+ 248 00c2 3246     		mov	r2, r6
+ 249 00c4 3B46     		mov	r3, r7
+ 250 00c6 DDE90801 		ldrd	r0, [sp, #32]
+ 251 00ca FFF7FEFF 		bl	__aeabi_dsub
+ 252              	.LVL29:
+ 253 00ce 0246     		mov	r2, r0
+ 254 00d0 0B46     		mov	r3, r1
+  32:Core/Src/calculations.c **** 
+ 255              		.loc 1 32 74 view .LVU48
+ 256 00d2 4046     		mov	r0, r8
+ 257 00d4 4946     		mov	r1, r9
+ 258 00d6 FFF7FEFF 		bl	__aeabi_dmul
+ 259              	.LVL30:
+ 260 00da 0246     		mov	r2, r0
+ 261 00dc 0B46     		mov	r3, r1
+  32:Core/Src/calculations.c **** 
+ 262              		.loc 1 32 32 view .LVU49
+ 263 00de 2046     		mov	r0, r4
+ 264 00e0 2946     		mov	r1, r5
+ 265 00e2 FFF7FEFF 		bl	__aeabi_dsub
+ 266              	.LVL31:
+  32:Core/Src/calculations.c **** 
+ 267              		.loc 1 32 16 view .LVU50
+ 268 00e6 DDE90623 		ldrd	r2, [sp, #24]
+ 269 00ea FFF7FEFF 		bl	__aeabi_dsub
+ 270              	.LVL32:
+  34:Core/Src/calculations.c ****             high = mid; // Guess is too high
+ 271              		.loc 1 34 9 is_stmt 1 view .LVU51
+  34:Core/Src/calculations.c ****             high = mid; // Guess is too high
+ 272              		.loc 1 34 12 is_stmt 0 view .LVU52
+ 273 00ee 0022     		movs	r2, #0
+ 274 00f0 0023     		movs	r3, #0
+ 275 00f2 FFF7FEFF 		bl	__aeabi_dcmpgt
+ 276              	.LVL33:
+  34:Core/Src/calculations.c ****             high = mid; // Guess is too high
+ 277              		.loc 1 34 12 view .LVU53
+ 278 00f6 0028     		cmp	r0, #0
+ 279 00f8 B4D0     		beq	.L12
+  35:Core/Src/calculations.c ****         } else {
+ 280              		.loc 1 35 18 view .LVU54
+ 281 00fa CDE90067 		strd	r6, [sp]
+ 282              	.LVL34:
+  35:Core/Src/calculations.c ****         } else {
+ 283              		.loc 1 35 18 view .LVU55
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 7
+
+
+ 284 00fe B3E7     		b	.L7
+ 285              	.LVL35:
+ 286              	.L14:
+  35:Core/Src/calculations.c ****         } else {
+ 287              		.loc 1 35 18 view .LVU56
+ 288              	.LBE4:
+ 289              	.LBE6:
+  38:Core/Src/calculations.c ****         }
+  39:Core/Src/calculations.c ****     }
+  40:Core/Src/calculations.c **** 
+  41:Core/Src/calculations.c ****     return mid;
+ 290              		.loc 1 41 5 is_stmt 1 view .LVU57
+  42:Core/Src/calculations.c **** }
+ 291              		.loc 1 42 1 is_stmt 0 view .LVU58
+ 292 0100 47EC106B 		vmov	d0, r6, r7
+ 293 0104 0AB0     		add	sp, sp, #40
+ 294              		.cfi_def_cfa_offset 32
+ 295              	.LVL36:
+ 296              		.loc 1 42 1 view .LVU59
+ 297              		@ sp needed
+ 298 0106 BDE8F087 		pop	{r4, r5, r6, r7, r8, r9, r10, pc}
+ 299              	.LVL37:
+ 300              	.L16:
+ 301              		.loc 1 42 1 view .LVU60
+ 302 010a 00BFAFF3 		.align	3
+ 302      0080
+ 303              	.L15:
+ 304 0110 00000000 		.word	0
+ 305 0114 00004EC0 		.word	-1068630016
+ 306 0118 4850FC18 		.word	419188808
+ 307 011c 73D7523F 		.word	1062393715
+ 308 0120 38842A35 		.word	891978808
+ 309 0124 7BA0453F 		.word	1061527675
+ 310 0128 00005940 		.word	1079574528
+ 311 012c 0000E03F 		.word	1071644672
+ 312 0130 0000F03F 		.word	1072693248
+ 313              		.cfi_endproc
+ 314              	.LFE457:
+ 316              		.section	.text.calculate_wet_bulb_temperature,"ax",%progbits
+ 317              		.align	1
+ 318              		.global	calculate_wet_bulb_temperature
+ 319              		.syntax unified
+ 320              		.thumb
+ 321              		.thumb_func
+ 323              	calculate_wet_bulb_temperature:
+ 324              	.LVL38:
+ 325              	.LFB458:
+  43:Core/Src/calculations.c **** 
+  44:Core/Src/calculations.c **** double calculate_wet_bulb_temperature(bme_converted_data_s* converted_data) {
+ 326              		.loc 1 44 77 is_stmt 1 view -0
+ 327              		.cfi_startproc
+ 328              		@ args = 0, pretend = 0, frame = 0
+ 329              		@ frame_needed = 0, uses_anonymous_args = 0
+ 330              		.loc 1 44 77 is_stmt 0 view .LVU62
+ 331 0000 38B5     		push	{r3, r4, r5, lr}
+ 332              		.cfi_def_cfa_offset 16
+ 333              		.cfi_offset 3, -16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 8
+
+
+ 334              		.cfi_offset 4, -12
+ 335              		.cfi_offset 5, -8
+ 336              		.cfi_offset 14, -4
+ 337 0002 2DED048B 		vpush.64	{d8, d9}
+ 338              		.cfi_def_cfa_offset 32
+ 339              		.cfi_offset 80, -32
+ 340              		.cfi_offset 81, -28
+ 341              		.cfi_offset 82, -24
+ 342              		.cfi_offset 83, -20
+  45:Core/Src/calculations.c ****     return calculate_wet_bulb((converted_data->temp_celcius / 100.0), 
+ 343              		.loc 1 45 5 is_stmt 1 view .LVU63
+ 344              		.loc 1 45 46 is_stmt 0 view .LVU64
+ 345 0006 0468     		ldr	r4, [r0]
+  46:Core/Src/calculations.c ****         (converted_data->humid_percent / 1000.0), converted_data->pressure_pascals);
+ 346              		.loc 1 46 24 view .LVU65
+ 347 0008 8568     		ldr	r5, [r0, #8]
+  45:Core/Src/calculations.c ****     return calculate_wet_bulb((converted_data->temp_celcius / 100.0), 
+ 348              		.loc 1 45 12 view .LVU66
+ 349 000a 4068     		ldr	r0, [r0, #4]
+ 350              	.LVL39:
+  45:Core/Src/calculations.c ****     return calculate_wet_bulb((converted_data->temp_celcius / 100.0), 
+ 351              		.loc 1 45 12 view .LVU67
+ 352 000c FFF7FEFF 		bl	__aeabi_ui2d
+ 353              	.LVL40:
+ 354 0010 41EC190B 		vmov	d9, r0, r1
+ 355 0014 2846     		mov	r0, r5
+ 356 0016 FFF7FEFF 		bl	__aeabi_ui2d
+ 357              	.LVL41:
+ 358 001a 0022     		movs	r2, #0
+ 359 001c 0D4B     		ldr	r3, .L19
+ 360 001e FFF7FEFF 		bl	__aeabi_ddiv
+ 361              	.LVL42:
+ 362 0022 41EC180B 		vmov	d8, r0, r1
+ 363 0026 2046     		mov	r0, r4
+ 364 0028 FFF7FEFF 		bl	__aeabi_ui2d
+ 365              	.LVL43:
+ 366 002c 0022     		movs	r2, #0
+ 367 002e 0A4B     		ldr	r3, .L19+4
+ 368 0030 FFF7FEFF 		bl	__aeabi_ddiv
+ 369              	.LVL44:
+ 370 0034 B0EE492A 		vmov.f32	s4, s18
+ 371 0038 F0EE692A 		vmov.f32	s5, s19
+ 372 003c B0EE481A 		vmov.f32	s2, s16
+ 373 0040 F0EE681A 		vmov.f32	s3, s17
+ 374 0044 41EC100B 		vmov	d0, r0, r1
+ 375 0048 FFF7FEFF 		bl	calculate_wet_bulb
+ 376              	.LVL45:
+  47:Core/Src/calculations.c **** }...
+ 377              		.loc 1 47 1 view .LVU68
+ 378 004c BDEC048B 		vldm	sp!, {d8-d9}
+ 379              		.cfi_restore 82
+ 380              		.cfi_restore 83
+ 381              		.cfi_restore 80
+ 382              		.cfi_restore 81
+ 383              		.cfi_def_cfa_offset 16
+ 384 0050 38BD     		pop	{r3, r4, r5, pc}
+ 385              	.L20:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 9
+
+
+ 386 0052 00BF     		.align	2
+ 387              	.L19:
+ 388 0054 00408F40 		.word	1083129856
+ 389 0058 00005940 		.word	1079574528
+ 390              		.cfi_endproc
+ 391              	.LFE458:
+ 393              		.text
+ 394              	.Letext0:
+ 395              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 396              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 397              		.file 4 "Core/Inc/bme.h"
+ 398              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ 399              		.file 6 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/math.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s 			page 10
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 calculations.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:21     .text.saturation_vapor_pressure:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:26     .text.saturation_vapor_pressure:00000000 saturation_vapor_pressure
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:85     .text.saturation_vapor_pressure:00000050 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:95     .text.calculate_wet_bulb:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:100    .text.calculate_wet_bulb:00000000 calculate_wet_bulb
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:304    .text.calculate_wet_bulb:00000110 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:317    .text.calculate_wet_bulb_temperature:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:323    .text.calculate_wet_bulb_temperature:00000000 calculate_wet_bulb_temperature
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpTxUzw.s:388    .text.calculate_wet_bulb_temperature:00000054 $d
+
+UNDEFINED SYMBOLS
+__aeabi_dmul
+__aeabi_dadd
+__aeabi_ddiv
+exp
+__aeabi_dsub
+__aeabi_dcmpgt
+__aeabi_ui2d
