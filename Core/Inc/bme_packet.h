@@ -22,6 +22,6 @@ extern osMessageQueueId_t bmeQueueHandle;
 bme_packet_s packet_data(uint32_t temp_celcius, uint32_t pressure_pascals, uint32_t humid_percent);
 void bme_queue_init(uint8_t queue_size);
 bool bme_queue_push(const bme_packet_s* packet);  
-bme_packet_s* bme_queue_pop(void);
+bool bme_queue_pop(bme_packet_s* out_packet);
 
 #endif

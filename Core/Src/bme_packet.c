@@ -47,15 +47,12 @@ bool bme_queue_push(const bme_packet_s* packet) {
     return (osMessageQueuePut(bmeQueueHandle, packet, 0U, osWaitForever) == osOK);
 }
 
-bme_packet_s* bme_queue_pop(void) {
-    bme_packet_s* rx_pkt = NULL;
-    uint8_t prio = 0U;
-
-    osStatus_t status = osMessageQueueGet(bmeQueueHandle, rx_pkt, &prio, osWaitForever);
-
-    if (status != osOK) {
-        return NULL;
+bool bme_queue_pop(bme_packet_s* out_packet) {
+    if (bmeQueueHandle == NULL || out_packet == NULL) {
+        return false;
     }
 
-    return rx_pkt;
+    uint8_t prio = 0U;
+    osStatus_t status = osMessageQueueGet(bmeQueueHandle, out_packet, &prio, osWaitForever);
+    return (status == osOK);
 }

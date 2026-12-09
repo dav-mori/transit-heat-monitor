@@ -762,17 +762,6 @@ void start_task_1(void *argument)
       convert_data(&hi2c1, data, converted_data);
       bme_packet_s packet = packet_data(converted_data->temp_celcius, converted_data->pressure_pascals, converted_data->humid_percent);
       bme_queue_push(&packet);  
-
-      print_decimal(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, packet.pressure_pascals, FOUR_DATA_BYTE);
-      print(&hlpuart1, " Pascals | ", NO_NEW_LINE);
-
-      print_decimal(&hlpuart1, "Temperature Reading: ", NO_NEW_LINE, packet.temp_celcius, FOUR_DATA_BYTE);
-      print(&hlpuart1, " Celcius | ", NO_NEW_LINE);
-
-      print_decimal(&hlpuart1, "Humidity Reading: ", NO_NEW_LINE, packet.humid_percent, FOUR_DATA_BYTE);
-      print(&hlpuart1, "% | ", NO_NEW_LINE);
-
-      print(&hlpuart1, "", NEW_LINE);
     }
   }
 
@@ -792,24 +781,25 @@ void start_task_1(void *argument)
 void start_task_2(void *argument)
 {
   /* USER CODE BEGIN start_task_2 */
+  bme_packet_s* out_packet = malloc(sizeof(bme_packet_s));
 
   for(;;)
   {
-    bme_packet_s* packet = bme_queue_pop();
-
-    if (packet != NULL) {
-      print_decimal(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, packet->pressure_pascals, FOUR_DATA_BYTE);
+    if (bme_queue_pop(out_packet)) {
+      print_decimal(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, out_packet->pressure_pascals, FOUR_DATA_BYTE);
       print(&hlpuart1, " Pascals | ", NO_NEW_LINE);
 
-      print_decimal(&hlpuart1, "Temperature Reading: ", NO_NEW_LINE, packet->temp_celcius, FOUR_DATA_BYTE);
+      print_decimal(&hlpuart1, "Temperature Reading: ", NO_NEW_LINE, out_packet->temp_celcius, FOUR_DATA_BYTE);
       print(&hlpuart1, " Celcius | ", NO_NEW_LINE);
 
-      print_decimal(&hlpuart1, "Humidity Reading: ", NO_NEW_LINE, packet->humid_percent, FOUR_DATA_BYTE);
+      print_decimal(&hlpuart1, "Humidity Reading: ", NO_NEW_LINE, out_packet->humid_percent, FOUR_DATA_BYTE);
       print(&hlpuart1, "% | ", NO_NEW_LINE);
 
       print(&hlpuart1, "", NEW_LINE);
     }
   }
+
+  free(out_packet);
 
   /* USER CODE END start_task_2 */
 }
