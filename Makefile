@@ -81,7 +81,11 @@ Core/Src/print.c \
 Core/Src/bme.c \
 Core/Src/common.c \
 Core/Src/calculations.c \
-Core/Src/bme_packet.c
+Core/Src/bme_packet.c \
+Core/Src/oled.c \
+Core/Src/test.c \
+Core/Src/ssd1306.c \
+Core/Src/ssd1306_fonts.c \
 
 # ASM sources
 ASM_SOURCES =  \

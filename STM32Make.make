@@ -81,13 +81,17 @@ Core/Src/calculations.c \
 Core/Src/common.c \
 Core/Src/freertos.c \
 Core/Src/main.c \
+Core/Src/oled.c \
 Core/Src/print.c \
+Core/Src/ssd1306.c \
+Core/Src/ssd1306_fonts.c \
 Core/Src/stm32l4xx_hal_msp.c \
 Core/Src/stm32l4xx_hal_timebase_tim.c \
 Core/Src/stm32l4xx_it.c \
 Core/Src/syscalls.c \
 Core/Src/sysmem.c \
 Core/Src/system_stm32l4xx.c \
+Core/Src/test.c \
 Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c \
 Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_adc.c \
 Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_adc_ex.c \
@@ -124,7 +128,6 @@ Middlewares/Third_Party/FreeRTOS/Source/timers.c
 
 
 CXX_SOURCES = \
-Core/Src/test.cpp
 
 
 # ASM sources

@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpc2HqD.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -15,16 +15,528 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpc2HqD.s 			page 1
   12              		.eabi_attribute 30, 1
   13              		.eabi_attribute 34, 1
   14              		.eabi_attribute 18, 4
-  15              		.file	"test.cpp"
+  15              		.file	"test.c"
   16              		.text
   17              	.Ltext0:
   18              		.cfi_sections	.debug_frame
-  19              		.file 1 "Core/Src/test.cpp"
-  20              	.Letext0:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpc2HqD.s 			page 2
+  19              		.file 1 "Core/Src/test.c"
+  20              		.section	.text.test_oled_screen,"ax",%progbits
+  21              		.align	1
+  22              		.global	test_oled_screen
+  23              		.syntax unified
+  24              		.thumb
+  25              		.thumb_func
+  27              	test_oled_screen:
+  28              	.LFB460:
+   1:Core/Src/test.c **** #include "test.h"
+   2:Core/Src/test.c **** 
+   3:Core/Src/test.c **** void test_oled_screen(void) {
+  29              		.loc 1 3 29 view -0
+  30              		.cfi_startproc
+  31              		@ Volatile: function does not return.
+  32              		@ args = 0, pretend = 0, frame = 0
+  33              		@ frame_needed = 0, uses_anonymous_args = 0
+  34 0000 08B5     		push	{r3, lr}
+  35              		.cfi_def_cfa_offset 8
+  36              		.cfi_offset 3, -8
+  37              		.cfi_offset 14, -4
+  38              	.L2:
+   4:Core/Src/test.c ****     for(;;) {
+  39              		.loc 1 4 5 view .LVU1
+   5:Core/Src/test.c ****         oled_init();
+  40              		.loc 1 5 9 view .LVU2
+  41 0002 FFF7FEFF 		bl	oled_init
+  42              	.LVL0:
+   6:Core/Src/test.c ****         osDelay(1000);
+  43              		.loc 1 6 9 discriminator 2 view .LVU3
+  44 0006 4FF47A70 		mov	r0, #1000
+  45 000a FFF7FEFF 		bl	osDelay
+  46              	.LVL1:
+   4:Core/Src/test.c ****     for(;;) {
+  47              		.loc 1 4 5 view .LVU4
+  48 000e F8E7     		b	.L2
+  49              		.cfi_endproc
+  50              	.LFE460:
+  52              		.section	.text.test_interrupt_read_data_task_1,"ax",%progbits
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 2
+
+
+  53              		.align	1
+  54              		.global	test_interrupt_read_data_task_1
+  55              		.syntax unified
+  56              		.thumb
+  57              		.thumb_func
+  59              	test_interrupt_read_data_task_1:
+  60              	.LFB461:
+   7:Core/Src/test.c ****     }
+   8:Core/Src/test.c **** }
+   9:Core/Src/test.c **** 
+  10:Core/Src/test.c **** void test_interrupt_read_data_task_1(void) {
+  61              		.loc 1 10 44 view -0
+  62              		.cfi_startproc
+  63              		@ args = 0, pretend = 0, frame = 24
+  64              		@ frame_needed = 0, uses_anonymous_args = 0
+  65 0000 70B5     		push	{r4, r5, r6, lr}
+  66              		.cfi_def_cfa_offset 16
+  67              		.cfi_offset 4, -16
+  68              		.cfi_offset 5, -12
+  69              		.cfi_offset 6, -8
+  70              		.cfi_offset 14, -4
+  71 0002 86B0     		sub	sp, sp, #24
+  72              		.cfi_def_cfa_offset 40
+  11:Core/Src/test.c ****     bme_data_s* data = malloc(sizeof(bme_data_s));
+  73              		.loc 1 11 5 view .LVU6
+  74              		.loc 1 11 24 is_stmt 0 view .LVU7
+  75 0004 0C20     		movs	r0, #12
+  76 0006 FFF7FEFF 		bl	malloc
+  77              	.LVL2:
+  78 000a 0646     		mov	r6, r0
+  79              	.LVL3:
+  12:Core/Src/test.c ****     bme_converted_data_s* converted_data = malloc(sizeof(bme_converted_data_s));
+  80              		.loc 1 12 5 is_stmt 1 view .LVU8
+  81              		.loc 1 12 44 is_stmt 0 view .LVU9
+  82 000c 1020     		movs	r0, #16
+  83              	.LVL4:
+  84              		.loc 1 12 44 view .LVU10
+  85 000e FFF7FEFF 		bl	malloc
+  86              	.LVL5:
+  87 0012 0446     		mov	r4, r0
+  88              	.LVL6:
+  13:Core/Src/test.c ****     bme_queue_init(BME_QUEUE_SIZE);
+  89              		.loc 1 13 5 is_stmt 1 view .LVU11
+  90 0014 4020     		movs	r0, #64
+  91              	.LVL7:
+  92              		.loc 1 13 5 is_stmt 0 view .LVU12
+  93 0016 FFF7FEFF 		bl	bme_queue_init
+  94              	.LVL8:
+  95              	.L5:
+  14:Core/Src/test.c **** 
+  15:Core/Src/test.c ****     for(;;) 
+  96              		.loc 1 15 5 is_stmt 1 view .LVU13
+  97              	.LBB2:
+  16:Core/Src/test.c ****     {
+  17:Core/Src/test.c ****     /* Looked up how to use flags on RTOS */
+  18:Core/Src/test.c **** 
+  19:Core/Src/test.c ****         uint32_t flags = osThreadFlagsWait(BME_READ_FLAG, osFlagsWaitAny, osWaitForever);
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 3
+
+
+  98              		.loc 1 19 9 view .LVU14
+  99              		.loc 1 19 26 is_stmt 0 view .LVU15
+ 100 001a 4FF0FF32 		mov	r2, #-1
+ 101 001e 0021     		movs	r1, #0
+ 102 0020 0120     		movs	r0, #1
+ 103 0022 FFF7FEFF 		bl	osThreadFlagsWait
+ 104              	.LVL9:
+  20:Core/Src/test.c **** 
+  21:Core/Src/test.c ****         if (flags & BME_READ_FLAG != 0U) {
+ 105              		.loc 1 21 9 is_stmt 1 view .LVU16
+ 106              		.loc 1 21 12 is_stmt 0 view .LVU17
+ 107 0026 10F0010F 		tst	r0, #1
+ 108 002a F6D0     		beq	.L5
+ 109              	.LBB3:
+  22:Core/Src/test.c ****             read_data(&hi2c1, data);
+ 110              		.loc 1 22 13 is_stmt 1 view .LVU18
+ 111 002c 0A4D     		ldr	r5, .L8
+ 112 002e 3146     		mov	r1, r6
+ 113 0030 2846     		mov	r0, r5
+ 114              	.LVL10:
+ 115              		.loc 1 22 13 is_stmt 0 view .LVU19
+ 116 0032 FFF7FEFF 		bl	read_data
+ 117              	.LVL11:
+  23:Core/Src/test.c ****             convert_data(&hi2c1, data, converted_data);
+ 118              		.loc 1 23 13 is_stmt 1 view .LVU20
+ 119 0036 2246     		mov	r2, r4
+ 120 0038 3146     		mov	r1, r6
+ 121 003a 2846     		mov	r0, r5
+ 122 003c FFF7FEFF 		bl	convert_data
+ 123              	.LVL12:
+  24:Core/Src/test.c ****             bme_packet_s packet = packet_data(converted_data->temp_celcius, converted_data->pressur
+ 124              		.loc 1 24 13 view .LVU21
+ 125              		.loc 1 24 35 is_stmt 0 view .LVU22
+ 126 0040 01AD     		add	r5, sp, #4
+ 127 0042 A368     		ldr	r3, [r4, #8]
+ 128 0044 6268     		ldr	r2, [r4, #4]
+ 129 0046 2168     		ldr	r1, [r4]
+ 130 0048 2846     		mov	r0, r5
+ 131 004a FFF7FEFF 		bl	packet_data
+ 132              	.LVL13:
+  25:Core/Src/test.c ****             bme_queue_push(&packet);  
+ 133              		.loc 1 25 13 is_stmt 1 view .LVU23
+ 134 004e 2846     		mov	r0, r5
+ 135 0050 FFF7FEFF 		bl	bme_queue_push
+ 136              	.LVL14:
+ 137 0054 E1E7     		b	.L5
+ 138              	.L9:
+ 139 0056 00BF     		.align	2
+ 140              	.L8:
+ 141 0058 00000000 		.word	hi2c1
+ 142              	.LBE3:
+ 143              	.LBE2:
+ 144              		.cfi_endproc
+ 145              	.LFE461:
+ 147              		.section	.rodata.test_print_bme_queue_data_task_2.str1.4,"aMS",%progbits,1
+ 148              		.align	2
+ 149              	.LC0:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 4
+
+
+ 150 0000 50726573 		.ascii	"Pressure Reading: \000"
+ 150      73757265 
+ 150      20526561 
+ 150      64696E67 
+ 150      3A2000
+ 151 0013 00       		.align	2
+ 152              	.LC1:
+ 153 0014 20506173 		.ascii	" Pascals | \000"
+ 153      63616C73 
+ 153      207C2000 
+ 154              		.align	2
+ 155              	.LC2:
+ 156 0020 54656D70 		.ascii	"Temperature Reading: \000"
+ 156      65726174 
+ 156      75726520 
+ 156      52656164 
+ 156      696E673A 
+ 157 0036 0000     		.align	2
+ 158              	.LC3:
+ 159 0038 2043656C 		.ascii	" Celcius | \000"
+ 159      63697573 
+ 159      207C2000 
+ 160              		.align	2
+ 161              	.LC4:
+ 162 0044 48756D69 		.ascii	"Humidity Reading: \000"
+ 162      64697479 
+ 162      20526561 
+ 162      64696E67 
+ 162      3A2000
+ 163 0057 00       		.align	2
+ 164              	.LC5:
+ 165 0058 25207C20 		.ascii	"% | \000"
+ 165      00
+ 166 005d 000000   		.align	2
+ 167              	.LC6:
+ 168 0060 00       		.ascii	"\000"
+ 169              		.section	.text.test_print_bme_queue_data_task_2,"ax",%progbits
+ 170              		.align	1
+ 171              		.global	test_print_bme_queue_data_task_2
+ 172              		.syntax unified
+ 173              		.thumb
+ 174              		.thumb_func
+ 176              	test_print_bme_queue_data_task_2:
+ 177              	.LVL15:
+ 178              	.LFB462:
+  26:Core/Src/test.c ****         }
+  27:Core/Src/test.c ****     }
+  28:Core/Src/test.c **** 
+  29:Core/Src/test.c ****     free(data);
+  30:Core/Src/test.c ****     free(converted_data);
+  31:Core/Src/test.c **** }
+  32:Core/Src/test.c **** 
+  33:Core/Src/test.c **** void test_print_bme_queue_data_task_2(UART_HandleTypeDef* hlpuart1) {
+ 179              		.loc 1 33 69 view -0
+ 180              		.cfi_startproc
+ 181              		@ args = 0, pretend = 0, frame = 0
+ 182              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 5
+
+
+ 183              		.loc 1 33 69 is_stmt 0 view .LVU25
+ 184 0000 70B5     		push	{r4, r5, r6, lr}
+ 185              		.cfi_def_cfa_offset 16
+ 186              		.cfi_offset 4, -16
+ 187              		.cfi_offset 5, -12
+ 188              		.cfi_offset 6, -8
+ 189              		.cfi_offset 14, -4
+ 190 0002 82B0     		sub	sp, sp, #8
+ 191              		.cfi_def_cfa_offset 24
+ 192 0004 0446     		mov	r4, r0
+  34:Core/Src/test.c ****     bme_packet_s* out_packet = malloc(sizeof(bme_packet_s));
+ 193              		.loc 1 34 5 is_stmt 1 view .LVU26
+ 194              		.loc 1 34 32 is_stmt 0 view .LVU27
+ 195 0006 1420     		movs	r0, #20
+ 196              	.LVL16:
+ 197              		.loc 1 34 32 view .LVU28
+ 198 0008 FFF7FEFF 		bl	malloc
+ 199              	.LVL17:
+ 200 000c 0546     		mov	r5, r0
+ 201              	.LVL18:
+ 202              	.L11:
+  35:Core/Src/test.c **** 
+  36:Core/Src/test.c ****     for(;;)
+ 203              		.loc 1 36 5 is_stmt 1 view .LVU29
+  37:Core/Src/test.c ****     {
+  38:Core/Src/test.c ****         if (bme_queue_pop(out_packet)) {
+ 204              		.loc 1 38 9 view .LVU30
+ 205              		.loc 1 38 13 is_stmt 0 view .LVU31
+ 206 000e 2846     		mov	r0, r5
+ 207 0010 FFF7FEFF 		bl	bme_queue_pop
+ 208              	.LVL19:
+ 209              		.loc 1 38 12 discriminator 1 view .LVU32
+ 210 0014 0028     		cmp	r0, #0
+ 211 0016 FAD0     		beq	.L11
+  39:Core/Src/test.c ****         print_decimal(hlpuart1, "Pressure Reading: ", NO_NEW_LINE, out_packet->pressure_pascals, FO
+ 212              		.loc 1 39 9 is_stmt 1 view .LVU33
+ 213 0018 0426     		movs	r6, #4
+ 214 001a 0096     		str	r6, [sp]
+ 215 001c 6B68     		ldr	r3, [r5, #4]
+ 216 001e 0122     		movs	r2, #1
+ 217 0020 1349     		ldr	r1, .L14
+ 218 0022 2046     		mov	r0, r4
+ 219 0024 FFF7FEFF 		bl	print_decimal
+ 220              	.LVL20:
+  40:Core/Src/test.c ****         print(hlpuart1, " Pascals | ", NO_NEW_LINE);
+ 221              		.loc 1 40 9 view .LVU34
+ 222 0028 0122     		movs	r2, #1
+ 223 002a 1249     		ldr	r1, .L14+4
+ 224 002c 2046     		mov	r0, r4
+ 225 002e FFF7FEFF 		bl	print
+ 226              	.LVL21:
+  41:Core/Src/test.c **** 
+  42:Core/Src/test.c ****         print_decimal(hlpuart1, "Temperature Reading: ", NO_NEW_LINE, out_packet->temp_celcius, FOU
+ 227              		.loc 1 42 9 view .LVU35
+ 228 0032 0096     		str	r6, [sp]
+ 229 0034 2B68     		ldr	r3, [r5]
+ 230 0036 0122     		movs	r2, #1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 6
+
+
+ 231 0038 0F49     		ldr	r1, .L14+8
+ 232 003a 2046     		mov	r0, r4
+ 233 003c FFF7FEFF 		bl	print_decimal
+ 234              	.LVL22:
+  43:Core/Src/test.c ****         print(hlpuart1, " Celcius | ", NO_NEW_LINE);
+ 235              		.loc 1 43 9 view .LVU36
+ 236 0040 0122     		movs	r2, #1
+ 237 0042 0E49     		ldr	r1, .L14+12
+ 238 0044 2046     		mov	r0, r4
+ 239 0046 FFF7FEFF 		bl	print
+ 240              	.LVL23:
+  44:Core/Src/test.c **** 
+  45:Core/Src/test.c ****         print_decimal(hlpuart1, "Humidity Reading: ", NO_NEW_LINE, out_packet->humid_percent, FOUR_
+ 241              		.loc 1 45 9 view .LVU37
+ 242 004a 0096     		str	r6, [sp]
+ 243 004c AB68     		ldr	r3, [r5, #8]
+ 244 004e 0122     		movs	r2, #1
+ 245 0050 0B49     		ldr	r1, .L14+16
+ 246 0052 2046     		mov	r0, r4
+ 247 0054 FFF7FEFF 		bl	print_decimal
+ 248              	.LVL24:
+  46:Core/Src/test.c ****         print(hlpuart1, "% | ", NO_NEW_LINE);
+ 249              		.loc 1 46 9 view .LVU38
+ 250 0058 0122     		movs	r2, #1
+ 251 005a 0A49     		ldr	r1, .L14+20
+ 252 005c 2046     		mov	r0, r4
+ 253 005e FFF7FEFF 		bl	print
+ 254              	.LVL25:
+  47:Core/Src/test.c **** 
+  48:Core/Src/test.c ****         print(hlpuart1, "", NEW_LINE);
+ 255              		.loc 1 48 9 view .LVU39
+ 256 0062 0022     		movs	r2, #0
+ 257 0064 0849     		ldr	r1, .L14+24
+ 258 0066 2046     		mov	r0, r4
+ 259 0068 FFF7FEFF 		bl	print
+ 260              	.LVL26:
+ 261 006c CFE7     		b	.L11
+ 262              	.L15:
+ 263 006e 00BF     		.align	2
+ 264              	.L14:
+ 265 0070 00000000 		.word	.LC0
+ 266 0074 14000000 		.word	.LC1
+ 267 0078 20000000 		.word	.LC2
+ 268 007c 38000000 		.word	.LC3
+ 269 0080 44000000 		.word	.LC4
+ 270 0084 58000000 		.word	.LC5
+ 271 0088 60000000 		.word	.LC6
+ 272              		.cfi_endproc
+ 273              	.LFE462:
+ 275              		.section	.rodata.hello_world.str1.4,"aMS",%progbits,1
+ 276              		.align	2
+ 277              	.LC7:
+ 278 0000 686900   		.ascii	"hi\000"
+ 279              		.section	.text.hello_world,"ax",%progbits
+ 280              		.align	1
+ 281              		.global	hello_world
+ 282              		.syntax unified
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 7
+
+
+ 283              		.thumb
+ 284              		.thumb_func
+ 286              	hello_world:
+ 287              	.LVL27:
+ 288              	.LFB463:
+  49:Core/Src/test.c ****         }
+  50:Core/Src/test.c ****     }
+  51:Core/Src/test.c **** 
+  52:Core/Src/test.c ****     free(out_packet);
+  53:Core/Src/test.c **** }
+  54:Core/Src/test.c **** 
+  55:Core/Src/test.c **** void hello_world(UART_HandleTypeDef* hlpuart1) {
+ 289              		.loc 1 55 48 view -0
+ 290              		.cfi_startproc
+ 291              		@ Volatile: function does not return.
+ 292              		@ args = 0, pretend = 0, frame = 0
+ 293              		@ frame_needed = 0, uses_anonymous_args = 0
+ 294              		.loc 1 55 48 is_stmt 0 view .LVU41
+ 295 0000 08B5     		push	{r3, lr}
+ 296              		.cfi_def_cfa_offset 8
+ 297              		.cfi_offset 3, -8
+ 298              		.cfi_offset 14, -4
+ 299 0002 0446     		mov	r4, r0
+ 300              	.LVL28:
+ 301              	.L17:
+  56:Core/Src/test.c ****     for(;;) {
+ 302              		.loc 1 56 5 is_stmt 1 view .LVU42
+  57:Core/Src/test.c ****         print(hlpuart1, "hi", NEW_LINE);
+ 303              		.loc 1 57 9 view .LVU43
+ 304 0004 0022     		movs	r2, #0
+ 305 0006 0449     		ldr	r1, .L19
+ 306 0008 2046     		mov	r0, r4
+ 307 000a FFF7FEFF 		bl	print
+ 308              	.LVL29:
+  58:Core/Src/test.c ****         osDelay(1000);
+ 309              		.loc 1 58 9 discriminator 2 view .LVU44
+ 310 000e 4FF47A70 		mov	r0, #1000
+ 311 0012 FFF7FEFF 		bl	osDelay
+ 312              	.LVL30:
+  56:Core/Src/test.c ****     for(;;) {
+ 313              		.loc 1 56 5 view .LVU45
+ 314 0016 F5E7     		b	.L17
+ 315              	.L20:
+ 316              		.align	2
+ 317              	.L19:
+ 318 0018 00000000 		.word	.LC7
+ 319              		.cfi_endproc
+ 320              	.LFE463:
+ 322              		.section	.text.blinky,"ax",%progbits
+ 323              		.align	1
+ 324              		.global	blinky
+ 325              		.syntax unified
+ 326              		.thumb
+ 327              		.thumb_func
+ 329              	blinky:
+ 330              	.LFB464:
+  59:Core/Src/test.c ****     }
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 8
+
+
+  60:Core/Src/test.c **** }
+  61:Core/Src/test.c **** 
+  62:Core/Src/test.c **** 
+  63:Core/Src/test.c **** void blinky(void) {
+ 331              		.loc 1 63 19 view -0
+ 332              		.cfi_startproc
+ 333              		@ Volatile: function does not return.
+ 334              		@ args = 0, pretend = 0, frame = 0
+ 335              		@ frame_needed = 0, uses_anonymous_args = 0
+ 336 0000 08B5     		push	{r3, lr}
+ 337              		.cfi_def_cfa_offset 8
+ 338              		.cfi_offset 3, -8
+ 339              		.cfi_offset 14, -4
+ 340              	.L22:
+  64:Core/Src/test.c ****     for(;;) {
+ 341              		.loc 1 64 5 view .LVU47
+  65:Core/Src/test.c ****         ASSERT();
+ 342              		.loc 1 65 9 discriminator 2 view .LVU48
+ 343              		.loc 1 65 9 discriminator 2 view .LVU49
+ 344              		.loc 1 65 9 discriminator 2 view .LVU50
+ 345 0002 FFF7FEFF 		bl	toggle_and_wait
+ 346              	.LVL31:
+ 347              		.loc 1 65 9 discriminator 2 view .LVU51
+ 348 0006 FCE7     		b	.L22
+ 349              		.cfi_endproc
+ 350              	.LFE464:
+ 352              		.section	.text.do_nothing,"ax",%progbits
+ 353              		.align	1
+ 354              		.global	do_nothing
+ 355              		.syntax unified
+ 356              		.thumb
+ 357              		.thumb_func
+ 359              	do_nothing:
+ 360              	.LFB465:
+  66:Core/Src/test.c ****     }
+  67:Core/Src/test.c **** }
+  68:Core/Src/test.c **** 
+  69:Core/Src/test.c **** void do_nothing(void) {
+ 361              		.loc 1 69 23 view -0
+ 362              		.cfi_startproc
+ 363              		@ Volatile: function does not return.
+ 364              		@ args = 0, pretend = 0, frame = 0
+ 365              		@ frame_needed = 0, uses_anonymous_args = 0
+ 366 0000 08B5     		push	{r3, lr}
+ 367              		.cfi_def_cfa_offset 8
+ 368              		.cfi_offset 3, -8
+ 369              		.cfi_offset 14, -4
+ 370              	.L25:
+  70:Core/Src/test.c ****     for(;;) {
+ 371              		.loc 1 70 5 view .LVU53
+  71:Core/Src/test.c ****         osDelay(1000);
+ 372              		.loc 1 71 9 discriminator 2 view .LVU54
+ 373 0002 4FF47A70 		mov	r0, #1000
+ 374 0006 FFF7FEFF 		bl	osDelay
+ 375              	.LVL32:
+  70:Core/Src/test.c ****     for(;;) {
+ 376              		.loc 1 70 5 view .LVU55
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 9
+
+
+ 377 000a FAE7     		b	.L25
+ 378              		.cfi_endproc
+ 379              	.LFE465:
+ 381              		.text
+ 382              	.Letext0:
+ 383              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 384              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 385              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
+ 386              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h"
+ 387              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h"
+ 388              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h"
+ 389              		.file 8 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h"
+ 390              		.file 9 "Core/Inc/print.h"
+ 391              		.file 10 "Core/Inc/bme.h"
+ 392              		.file 11 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ 393              		.file 12 "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h"
+ 394              		.file 13 "Core/Inc/bme_packet.h"
+ 395              		.file 14 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
+ 396              		.file 15 "Core/Inc/common.h"
+ 397              		.file 16 "Core/Inc/oled.h"
+ 398              		.file 17 "Core/Inc/ssd1306.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s 			page 10
 
 
 DEFINED SYMBOLS
-                            *ABS*:00000000 test.cpp
+                            *ABS*:00000000 test.c
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:21     .text.test_oled_screen:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:27     .text.test_oled_screen:00000000 test_oled_screen
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:53     .text.test_interrupt_read_data_task_1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:59     .text.test_interrupt_read_data_task_1:00000000 test_interrupt_read_data_task_1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:141    .text.test_interrupt_read_data_task_1:00000058 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:148    .rodata.test_print_bme_queue_data_task_2.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:170    .text.test_print_bme_queue_data_task_2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:176    .text.test_print_bme_queue_data_task_2:00000000 test_print_bme_queue_data_task_2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:265    .text.test_print_bme_queue_data_task_2:00000070 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:276    .rodata.hello_world.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:280    .text.hello_world:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:286    .text.hello_world:00000000 hello_world
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:318    .text.hello_world:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:323    .text.blinky:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:329    .text.blinky:00000000 blinky
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:353    .text.do_nothing:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccTiOBah.s:359    .text.do_nothing:00000000 do_nothing
 
-NO UNDEFINED SYMBOLS
+UNDEFINED SYMBOLS
+oled_init
+osDelay
+malloc
+bme_queue_init
+osThreadFlagsWait
+read_data
+convert_data
+packet_data
+bme_queue_push
+hi2c1
+bme_queue_pop
+print_decimal
+print
+toggle_and_wait

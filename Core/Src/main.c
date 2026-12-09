@@ -27,6 +27,7 @@
 #include "bme.h"
 #include "calculations.h"
 #include "bme_packet.h"
+#include "test.h"
 
 /* USER CODE END Includes */
 
@@ -37,7 +38,6 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define BME_READ_FLAG (1U << 0)
 
 /* USER CODE END PD */
 
@@ -745,30 +745,10 @@ static void MX_GPIO_Init(void)
 /* USER CODE END Header_start_task_1 */
 void start_task_1(void *argument)
 {
-  /* USER CODE BEGIN 5 */
+  test_oled_screen();
+  // test_interrupt_read_data_task_1();
 
-  bme_data_s* data = malloc(sizeof(bme_data_s));
-  bme_converted_data_s* converted_data = malloc(sizeof(bme_converted_data_s));
-  bme_queue_init(BME_QUEUE_SIZE);
-
-  for(;;) 
-  {
-    /* Looked up how to use flags on RTOS */
-
-    uint32_t flags = osThreadFlagsWait(BME_READ_FLAG, osFlagsWaitAny, osWaitForever);
-    
-    if (flags & BME_READ_FLAG != 0U) {
-      read_data(&hi2c1, data);
-      convert_data(&hi2c1, data, converted_data);
-      bme_packet_s packet = packet_data(converted_data->temp_celcius, converted_data->pressure_pascals, converted_data->humid_percent);
-      bme_queue_push(&packet);  
-    }
-  }
-
-  free(data);
-  free(converted_data);
-  
-  /* USER CODE END 5 */
+  // hello_world(&hlpuart1);
 }
 
 /* USER CODE BEGIN Header_start_task_2 */
@@ -780,28 +760,9 @@ void start_task_1(void *argument)
 /* USER CODE END Header_start_task_2 */
 void start_task_2(void *argument)
 {
-  /* USER CODE BEGIN start_task_2 */
-  bme_packet_s* out_packet = malloc(sizeof(bme_packet_s));
+  // test_print_bme_queue_data_task_2(&hlpuart1);
 
-  for(;;)
-  {
-    if (bme_queue_pop(out_packet)) {
-      print_decimal(&hlpuart1, "Pressure Reading: ", NO_NEW_LINE, out_packet->pressure_pascals, FOUR_DATA_BYTE);
-      print(&hlpuart1, " Pascals | ", NO_NEW_LINE);
-
-      print_decimal(&hlpuart1, "Temperature Reading: ", NO_NEW_LINE, out_packet->temp_celcius, FOUR_DATA_BYTE);
-      print(&hlpuart1, " Celcius | ", NO_NEW_LINE);
-
-      print_decimal(&hlpuart1, "Humidity Reading: ", NO_NEW_LINE, out_packet->humid_percent, FOUR_DATA_BYTE);
-      print(&hlpuart1, "% | ", NO_NEW_LINE);
-
-      print(&hlpuart1, "", NEW_LINE);
-    }
-  }
-
-  free(out_packet);
-
-  /* USER CODE END start_task_2 */
+  blinky();
 }
 
 /**

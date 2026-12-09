@@ -1,0 +1,24 @@
+#ifndef TEST_H
+#define TEST_H
+
+#include "common.h"
+#include "print.h"
+#include "oled.h"
+#include "bme.h"
+#include "bme_packet.h"
+
+#include "cmsis_os.h"
+
+/* OLED TESTS */
+void test_oled_screen(void);
+
+/* BME TESTS */
+void test_interrupt_read_data_task_1(void);
+void test_print_bme_queue_data_task_2(UART_HandleTypeDef* hlpuart1);
+
+/* debugging functions */
+void do_nothing(void);
+void blinky(void);
+void hello_world(UART_HandleTypeDef* hlpuart1);
+
+#endif
