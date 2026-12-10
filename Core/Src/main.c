@@ -762,7 +762,7 @@ void start_task_2(void *argument)
 {
   // test_print_bme_queue_data_task_2(&hlpuart1);
 
-  blinky();
+  // blinky();
 }
 
 /**

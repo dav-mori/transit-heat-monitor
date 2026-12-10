@@ -36,7 +36,8 @@ build/debug/test.o: Core/Src/test.c Core/Inc/test.h Core/Inc/common.h \
  Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h \
  Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h \
  Core/Inc/print.h Core/Inc/oled.h Core/Inc/ssd1306.h \
- Core/Inc/ssd1306_conf.h Core/Inc/bme.h Core/Inc/bme_packet.h \
+ Core/Inc/ssd1306_conf.h Core/Inc/ssd1306_fonts.h Core/Inc/bme.h \
+ Core/Inc/bme_packet.h \
  Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h \
  Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h \
  Core/Inc/FreeRTOSConfig.h \
@@ -92,6 +93,7 @@ Core/Inc/print.h:
 Core/Inc/oled.h:
 Core/Inc/ssd1306.h:
 Core/Inc/ssd1306_conf.h:
+Core/Inc/ssd1306_fonts.h:
 Core/Inc/bme.h:
 Core/Inc/bme_packet.h:
 Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h:

@@ -24,3 +24,74 @@ void toggle_and_wait(void) {
       i++;
     }
 }
+
+/* Note that the bottom code is AI-generated. It's a double to string converter, which I'm using for the OLED screen. */
+
+// Helper function to reverse a string in place
+static void reverse(char* str, int len) {
+    int i = 0, j = len - 1;
+    while (i < j) {
+        char temp = str[i];
+        str[i] = str[j];
+        str[j] = temp;
+        i++;
+        j--;
+    }
+}
+
+// Helper function to convert an integer into a string
+static int intToStr(long long x, char str[], int d) {
+    int i = 0;
+    if (x == 0) {
+        str[i++] = '0';
+    }
+    while (x > 0) {
+        str[i++] = (x % 10) + '0';
+        x = x / 10;
+    }
+    // Pad with leading zeros if needed (useful for fractional parts)
+    while (i < d) {
+        str[i++] = '0';
+    }
+    reverse(str, i);
+    str[i] = '\0';
+    return i;
+}
+
+// Main function to convert double to string
+void doubleToStr(double n, char* res, int afterpoint) {
+    int i = 0;
+
+    // 1. Handle negative numbers
+    if (n < 0) {
+        res[i++] = '-';
+        n = -n;
+    }
+
+    // 2. Extract the integer part
+    long long ipart = (long long)n;
+
+    // 3. Extract the fractional part
+    double fpart = n - (double)ipart;
+
+    // 4. Convert integer part to string
+    int intLen = intToStr(ipart, res + i, 0);
+    i += intLen;
+
+    // 5. Convert fractional part if decimal places are requested
+    if (afterpoint > 0) {
+        res[i++] = '.';
+
+        // Multiply fractional part by 10^afterpoint
+        long long multiplier = 1;
+        for (int j = 0; j < afterpoint; j++) {
+            multiplier *= 10;
+        }
+
+        // Add 0.5 for standard rounding
+        long long fpartInt = (long long)(fpart * multiplier + 0.5);
+
+        // Convert fractional integer to string (padded with leading zeros)
+        intToStr(fpartInt, res + i, afterpoint);
+    }
+}

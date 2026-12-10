@@ -28,4 +28,6 @@ bool get_bit_flag(unsigned bit_index, uint8_t value);
 
 void toggle_and_wait(void);
 
+void doubleToStr(double n, char* res, int afterpoint);
+
 #endif

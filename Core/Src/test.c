@@ -1,8 +1,13 @@
 #include "test.h"
 
 void test_oled_screen(void) {
+    oled_init();
+
+    double data[10] = {20.1, 20.2, 20.3, 20.4, 20.5, 20.6, 20.7, 20.8, 20.9, 21.0};
+
+    plot_data(data, 10);
+
     for(;;) {
-        oled_init();
         osDelay(1000);
     }
 }

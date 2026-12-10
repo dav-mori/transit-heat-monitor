@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYyCY1X.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -20,61 +20,849 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYyCY1X.s 			page 1
   17              	.Ltext0:
   18              		.cfi_sections	.debug_frame
   19              		.file 1 "Core/Src/oled.c"
-  20              		.section	.text.oled_init,"ax",%progbits
-  21              		.align	1
-  22              		.global	oled_init
-  23              		.syntax unified
-  24              		.thumb
-  25              		.thumb_func
-  27              	oled_init:
-  28              	.LFB453:
+  20              		.section	.rodata.draw_average_label.str1.4,"aMS",%progbits,1
+  21              		.align	2
+  22              	.LC0:
+  23 0000 41766572 		.ascii	"Average(C):\000"
+  23      61676528 
+  23      43293A00 
+  24              		.section	.text.draw_average_label,"ax",%progbits
+  25              		.align	1
+  26              		.syntax unified
+  27              		.thumb
+  28              		.thumb_func
+  30              	draw_average_label:
+  31              	.LFB454:
    1:Core/Src/oled.c **** #include "oled.h"
    2:Core/Src/oled.c **** 
-   3:Core/Src/oled.c **** void oled_init(void) {
-  29              		.loc 1 3 22 view -0
-  30              		.cfi_startproc
-  31              		@ args = 0, pretend = 0, frame = 0
-  32              		@ frame_needed = 0, uses_anonymous_args = 0
-  33 0000 08B5     		push	{r3, lr}
-  34              		.cfi_def_cfa_offset 8
-  35              		.cfi_offset 3, -8
-  36              		.cfi_offset 14, -4
-   4:Core/Src/oled.c ****     ssd1306_Init();
-  37              		.loc 1 4 5 view .LVU1
-  38 0002 FFF7FEFF 		bl	ssd1306_Init
-  39              	.LVL0:
-   5:Core/Src/oled.c ****     ssd1306_Fill(White);
-  40              		.loc 1 5 5 view .LVU2
-  41 0006 0120     		movs	r0, #1
-  42 0008 FFF7FEFF 		bl	ssd1306_Fill
-  43              	.LVL1:
-   6:Core/Src/oled.c ****     ssd1306_UpdateScreen();
-  44              		.loc 1 6 5 view .LVU3
-  45 000c FFF7FEFF 		bl	ssd1306_UpdateScreen
-  46              	.LVL2:
-   7:Core/Src/oled.c **** }...
-  47              		.loc 1 7 1 is_stmt 0 view .LVU4
-  48 0010 08BD     		pop	{r3, pc}
-  49              		.cfi_endproc
-  50              	.LFE453:
-  52              		.text
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYyCY1X.s 			page 2
+   3:Core/Src/oled.c **** #define X_AXIS_LEN 50
+   4:Core/Src/oled.c **** #define Y_AXIS_LEN 40
+   5:Core/Src/oled.c **** #define DOUBLE_BUFFER 15
+   6:Core/Src/oled.c **** #define SMALL_BUFFER 2
+   7:Core/Src/oled.c **** #define LARGE_BUFFER 5
+   8:Core/Src/oled.c **** #define X_AXIS_INCREMENT 5 // gives 10 values
+   9:Core/Src/oled.c **** #define X_AXIS_INCREMENT_MARK_SIZE 1
+  10:Core/Src/oled.c **** 
+  11:Core/Src/oled.c **** #define DATA_LEN 10
+  12:Core/Src/oled.c **** 
+  13:Core/Src/oled.c **** static void draw_axis(void) {
+  14:Core/Src/oled.c ****     ssd1306_SetCursor(0, 0);
+  15:Core/Src/oled.c ****     ssd1306_WriteString("WGBT(C)", Font_6x8, White);
+  16:Core/Src/oled.c ****     ssd1306_Line(10, 10, 10, 10 + Y_AXIS_LEN, White);
+  17:Core/Src/oled.c ****     
+  18:Core/Src/oled.c ****     ssd1306_SetCursor(10 + X_AXIS_LEN + SMALL_BUFFER, 10 + Y_AXIS_LEN - LARGE_BUFFER);
+  19:Core/Src/oled.c ****     ssd1306_WriteString("Time(s)", Font_6x8, White);
+  20:Core/Src/oled.c ****     ssd1306_Line(10, 10 + Y_AXIS_LEN, 10 + X_AXIS_LEN, 10 + Y_AXIS_LEN, White);
+  21:Core/Src/oled.c **** 
+  22:Core/Src/oled.c ****     // X-axis marks
+  23:Core/Src/oled.c ****     for (size_t i = 1; i < (X_AXIS_LEN / X_AXIS_INCREMENT) + 1; i++) {
+  24:Core/Src/oled.c ****         ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+  25:Core/Src/oled.c ****              10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN + X_AXIS_INCREMENT_MARK_SIZE, White);
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 2
 
 
-  53              	.Letext0:
-  54              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
-  55              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
-  56              		.file 4 "Core/Inc/ssd1306.h"
-  57              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYyCY1X.s 			page 3
+  26:Core/Src/oled.c ****     }
+  27:Core/Src/oled.c **** }
+  28:Core/Src/oled.c **** 
+  29:Core/Src/oled.c **** static void draw_average_label(void) {
+  32              		.loc 1 29 38 view -0
+  33              		.cfi_startproc
+  34              		@ args = 0, pretend = 0, frame = 0
+  35              		@ frame_needed = 0, uses_anonymous_args = 0
+  36 0000 00B5     		push	{lr}
+  37              		.cfi_def_cfa_offset 4
+  38              		.cfi_offset 14, -4
+  39 0002 83B0     		sub	sp, sp, #12
+  40              		.cfi_def_cfa_offset 16
+  30:Core/Src/oled.c ****     ssd1306_SetCursor(10 + Y_AXIS_LEN, 0);
+  41              		.loc 1 30 5 view .LVU1
+  42 0004 0021     		movs	r1, #0
+  43 0006 3220     		movs	r0, #50
+  44 0008 FFF7FEFF 		bl	ssd1306_SetCursor
+  45              	.LVL0:
+  31:Core/Src/oled.c ****     ssd1306_WriteString("Average(C):", Font_7x10, White);
+  46              		.loc 1 31 5 view .LVU2
+  47 000c 044B     		ldr	r3, .L3
+  48 000e 0122     		movs	r2, #1
+  49 0010 0092     		str	r2, [sp]
+  50 0012 0ECB     		ldm	r3, {r1, r2, r3}
+  51 0014 0348     		ldr	r0, .L3+4
+  52 0016 FFF7FEFF 		bl	ssd1306_WriteString
+  53              	.LVL1:
+  32:Core/Src/oled.c **** }
+  54              		.loc 1 32 1 is_stmt 0 view .LVU3
+  55 001a 03B0     		add	sp, sp, #12
+  56              		.cfi_def_cfa_offset 4
+  57              		@ sp needed
+  58 001c 00BD     		pop	{pc}
+  59              	.L4:
+  60 001e 00BF     		.align	2
+  61              	.L3:
+  62 0020 00000000 		.word	Font_7x10
+  63 0024 00000000 		.word	.LC0
+  64              		.cfi_endproc
+  65              	.LFE454:
+  67              		.section	.rodata.draw_axis.str1.4,"aMS",%progbits,1
+  68              		.align	2
+  69              	.LC1:
+  70 0000 57474254 		.ascii	"WGBT(C)\000"
+  70      28432900 
+  71              		.align	2
+  72              	.LC2:
+  73 0008 54696D65 		.ascii	"Time(s)\000"
+  73      28732900 
+  74              		.section	.text.draw_axis,"ax",%progbits
+  75              		.align	1
+  76              		.syntax unified
+  77              		.thumb
+  78              		.thumb_func
+  80              	draw_axis:
+  81              	.LFB453:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 3
+
+
+  13:Core/Src/oled.c ****     ssd1306_SetCursor(0, 0);
+  82              		.loc 1 13 29 is_stmt 1 view -0
+  83              		.cfi_startproc
+  84              		@ args = 0, pretend = 0, frame = 0
+  85              		@ frame_needed = 0, uses_anonymous_args = 0
+  86 0000 30B5     		push	{r4, r5, lr}
+  87              		.cfi_def_cfa_offset 12
+  88              		.cfi_offset 4, -12
+  89              		.cfi_offset 5, -8
+  90              		.cfi_offset 14, -4
+  91 0002 83B0     		sub	sp, sp, #12
+  92              		.cfi_def_cfa_offset 24
+  14:Core/Src/oled.c ****     ssd1306_WriteString("WGBT(C)", Font_6x8, White);
+  93              		.loc 1 14 5 view .LVU5
+  94 0004 0021     		movs	r1, #0
+  95 0006 0846     		mov	r0, r1
+  96 0008 FFF7FEFF 		bl	ssd1306_SetCursor
+  97              	.LVL2:
+  15:Core/Src/oled.c ****     ssd1306_Line(10, 10, 10, 10 + Y_AXIS_LEN, White);
+  98              		.loc 1 15 5 view .LVU6
+  99 000c 184D     		ldr	r5, .L9
+ 100 000e 0124     		movs	r4, #1
+ 101 0010 0094     		str	r4, [sp]
+ 102 0012 95E80E00 		ldm	r5, {r1, r2, r3}
+ 103 0016 1748     		ldr	r0, .L9+4
+ 104 0018 FFF7FEFF 		bl	ssd1306_WriteString
+ 105              	.LVL3:
+  16:Core/Src/oled.c ****     
+ 106              		.loc 1 16 5 view .LVU7
+ 107 001c 0094     		str	r4, [sp]
+ 108 001e 3223     		movs	r3, #50
+ 109 0020 0A22     		movs	r2, #10
+ 110 0022 1146     		mov	r1, r2
+ 111 0024 1046     		mov	r0, r2
+ 112 0026 FFF7FEFF 		bl	ssd1306_Line
+ 113              	.LVL4:
+  18:Core/Src/oled.c ****     ssd1306_WriteString("Time(s)", Font_6x8, White);
+ 114              		.loc 1 18 5 view .LVU8
+ 115 002a 2D21     		movs	r1, #45
+ 116 002c 3E20     		movs	r0, #62
+ 117 002e FFF7FEFF 		bl	ssd1306_SetCursor
+ 118              	.LVL5:
+  19:Core/Src/oled.c ****     ssd1306_Line(10, 10 + Y_AXIS_LEN, 10 + X_AXIS_LEN, 10 + Y_AXIS_LEN, White);
+ 119              		.loc 1 19 5 view .LVU9
+ 120 0032 0094     		str	r4, [sp]
+ 121 0034 95E80E00 		ldm	r5, {r1, r2, r3}
+ 122 0038 0F48     		ldr	r0, .L9+8
+ 123 003a FFF7FEFF 		bl	ssd1306_WriteString
+ 124              	.LVL6:
+  20:Core/Src/oled.c **** 
+ 125              		.loc 1 20 5 view .LVU10
+ 126 003e 0094     		str	r4, [sp]
+ 127 0040 3223     		movs	r3, #50
+ 128 0042 3C22     		movs	r2, #60
+ 129 0044 1946     		mov	r1, r3
+ 130 0046 0A20     		movs	r0, #10
+ 131 0048 FFF7FEFF 		bl	ssd1306_Line
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 4
+
+
+ 132              	.LVL7:
+  23:Core/Src/oled.c ****         ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+ 133              		.loc 1 23 5 view .LVU11
+ 134              	.LBB2:
+  23:Core/Src/oled.c ****         ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+ 135              		.loc 1 23 10 view .LVU12
+  23:Core/Src/oled.c ****         ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+ 136              		.loc 1 23 5 is_stmt 0 view .LVU13
+ 137 004c 0BE0     		b	.L6
+ 138              	.LVL8:
+ 139              	.L7:
+  24:Core/Src/oled.c ****              10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN + X_AXIS_INCREMENT_MARK_SIZE, White);
+ 140              		.loc 1 24 9 is_stmt 1 view .LVU14
+ 141 004e 04EB8400 		add	r0, r4, r4, lsl #2
+ 142 0052 0A30     		adds	r0, r0, #10
+ 143 0054 C0B2     		uxtb	r0, r0
+ 144 0056 0123     		movs	r3, #1
+ 145 0058 0093     		str	r3, [sp]
+ 146 005a 3323     		movs	r3, #51
+ 147 005c 0246     		mov	r2, r0
+ 148 005e 3121     		movs	r1, #49
+ 149 0060 FFF7FEFF 		bl	ssd1306_Line
+ 150              	.LVL9:
+  23:Core/Src/oled.c ****         ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+ 151              		.loc 1 23 66 discriminator 3 view .LVU15
+ 152 0064 0134     		adds	r4, r4, #1
+ 153              	.LVL10:
+ 154              	.L6:
+  23:Core/Src/oled.c ****         ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+ 155              		.loc 1 23 26 discriminator 1 view .LVU16
+ 156 0066 0A2C     		cmp	r4, #10
+ 157 0068 F1D9     		bls	.L7
+ 158              	.LBE2:
+  27:Core/Src/oled.c **** 
+ 159              		.loc 1 27 1 is_stmt 0 view .LVU17
+ 160 006a 03B0     		add	sp, sp, #12
+ 161              		.cfi_def_cfa_offset 12
+ 162              		@ sp needed
+ 163 006c 30BD     		pop	{r4, r5, pc}
+ 164              	.LVL11:
+ 165              	.L10:
+  27:Core/Src/oled.c **** 
+ 166              		.loc 1 27 1 view .LVU18
+ 167 006e 00BF     		.align	2
+ 168              	.L9:
+ 169 0070 00000000 		.word	Font_6x8
+ 170 0074 00000000 		.word	.LC1
+ 171 0078 08000000 		.word	.LC2
+ 172              		.cfi_endproc
+ 173              	.LFE453:
+ 175              		.section	.text.draw_average,"ax",%progbits
+ 176              		.align	1
+ 177              		.syntax unified
+ 178              		.thumb
+ 179              		.thumb_func
+ 181              	draw_average:
+ 182              	.LVL12:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 5
+
+
+ 183              	.LFB455:
+  33:Core/Src/oled.c **** 
+  34:Core/Src/oled.c **** static void draw_average(double wgbt_average) {
+ 184              		.loc 1 34 47 is_stmt 1 view -0
+ 185              		.cfi_startproc
+ 186              		@ args = 0, pretend = 0, frame = 0
+ 187              		@ frame_needed = 0, uses_anonymous_args = 0
+ 188              		.loc 1 34 47 is_stmt 0 view .LVU20
+ 189 0000 10B5     		push	{r4, lr}
+ 190              		.cfi_def_cfa_offset 8
+ 191              		.cfi_offset 4, -8
+ 192              		.cfi_offset 14, -4
+ 193 0002 2DED028B 		vpush.64	{d8}
+ 194              		.cfi_def_cfa_offset 16
+ 195              		.cfi_offset 80, -16
+ 196              		.cfi_offset 81, -12
+ 197 0006 82B0     		sub	sp, sp, #8
+ 198              		.cfi_def_cfa_offset 24
+ 199 0008 B0EE408A 		vmov.f32	s16, s0
+ 200 000c F0EE608A 		vmov.f32	s17, s1
+  35:Core/Src/oled.c ****     char* data_str = malloc(32 * sizeof(char));
+ 201              		.loc 1 35 5 is_stmt 1 view .LVU21
+ 202              		.loc 1 35 22 is_stmt 0 view .LVU22
+ 203 0010 2020     		movs	r0, #32
+ 204 0012 FFF7FEFF 		bl	malloc
+ 205              	.LVL13:
+ 206              		.loc 1 35 22 view .LVU23
+ 207 0016 0446     		mov	r4, r0
+ 208              	.LVL14:
+  36:Core/Src/oled.c ****     doubleToStr(wgbt_average, data_str, 1);
+ 209              		.loc 1 36 5 is_stmt 1 view .LVU24
+ 210 0018 0121     		movs	r1, #1
+ 211 001a B0EE480A 		vmov.f32	s0, s16
+ 212 001e F0EE680A 		vmov.f32	s1, s17
+ 213 0022 FFF7FEFF 		bl	doubleToStr
+ 214              	.LVL15:
+  37:Core/Src/oled.c ****     ssd1306_SetCursor(10 + Y_AXIS_LEN + DOUBLE_BUFFER, DOUBLE_BUFFER);
+ 215              		.loc 1 37 5 view .LVU25
+ 216 0026 0F21     		movs	r1, #15
+ 217 0028 4120     		movs	r0, #65
+ 218 002a FFF7FEFF 		bl	ssd1306_SetCursor
+ 219              	.LVL16:
+  38:Core/Src/oled.c ****     ssd1306_WriteString(data_str, Font_11x18, White);
+ 220              		.loc 1 38 5 view .LVU26
+ 221 002e 054B     		ldr	r3, .L13
+ 222 0030 0122     		movs	r2, #1
+ 223 0032 0092     		str	r2, [sp]
+ 224 0034 0ECB     		ldm	r3, {r1, r2, r3}
+ 225 0036 2046     		mov	r0, r4
+ 226 0038 FFF7FEFF 		bl	ssd1306_WriteString
+ 227              	.LVL17:
+  39:Core/Src/oled.c **** }
+ 228              		.loc 1 39 1 is_stmt 0 view .LVU27
+ 229 003c 02B0     		add	sp, sp, #8
+ 230              		.cfi_def_cfa_offset 16
+ 231              		@ sp needed
+ 232 003e BDEC028B 		vldm	sp!, {d8}
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 6
+
+
+ 233              		.cfi_restore 80
+ 234              		.cfi_restore 81
+ 235              		.cfi_def_cfa_offset 8
+ 236              	.LVL18:
+ 237              		.loc 1 39 1 view .LVU28
+ 238 0042 10BD     		pop	{r4, pc}
+ 239              	.LVL19:
+ 240              	.L14:
+ 241              		.loc 1 39 1 view .LVU29
+ 242              		.align	2
+ 243              	.L13:
+ 244 0044 00000000 		.word	Font_11x18
+ 245              		.cfi_endproc
+ 246              	.LFE455:
+ 248              		.section	.text.oled_init,"ax",%progbits
+ 249              		.align	1
+ 250              		.global	oled_init
+ 251              		.syntax unified
+ 252              		.thumb
+ 253              		.thumb_func
+ 255              	oled_init:
+ 256              	.LFB456:
+  40:Core/Src/oled.c **** 
+  41:Core/Src/oled.c **** /* Note that the data must fall between
+  42:Core/Src/oled.c ****     Bottom left corner: (10, 50) and 
+  43:Core/Src/oled.c ****     Top right corner: (60, 10) */
+  44:Core/Src/oled.c **** void oled_init(void) {
+ 257              		.loc 1 44 22 is_stmt 1 view -0
+ 258              		.cfi_startproc
+ 259              		@ args = 0, pretend = 0, frame = 0
+ 260              		@ frame_needed = 0, uses_anonymous_args = 0
+ 261 0000 08B5     		push	{r3, lr}
+ 262              		.cfi_def_cfa_offset 8
+ 263              		.cfi_offset 3, -8
+ 264              		.cfi_offset 14, -4
+  45:Core/Src/oled.c ****     ssd1306_Init();
+ 265              		.loc 1 45 5 view .LVU31
+ 266 0002 FFF7FEFF 		bl	ssd1306_Init
+ 267              	.LVL20:
+  46:Core/Src/oled.c ****     ssd1306_Fill(Black);
+ 268              		.loc 1 46 5 view .LVU32
+ 269 0006 0020     		movs	r0, #0
+ 270 0008 FFF7FEFF 		bl	ssd1306_Fill
+ 271              	.LVL21:
+  47:Core/Src/oled.c ****     
+  48:Core/Src/oled.c ****     draw_axis();
+ 272              		.loc 1 48 5 view .LVU33
+ 273 000c FFF7FEFF 		bl	draw_axis
+ 274              	.LVL22:
+  49:Core/Src/oled.c ****     draw_average_label();
+ 275              		.loc 1 49 5 view .LVU34
+ 276 0010 FFF7FEFF 		bl	draw_average_label
+ 277              	.LVL23:
+  50:Core/Src/oled.c **** 
+  51:Core/Src/oled.c ****     ssd1306_UpdateScreen();
+ 278              		.loc 1 51 5 view .LVU35
+ 279 0014 FFF7FEFF 		bl	ssd1306_UpdateScreen
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 7
+
+
+ 280              	.LVL24:
+  52:Core/Src/oled.c **** }
+ 281              		.loc 1 52 1 is_stmt 0 view .LVU36
+ 282 0018 08BD     		pop	{r3, pc}
+ 283              		.cfi_endproc
+ 284              	.LFE456:
+ 286              		.section	.text.plot_data,"ax",%progbits
+ 287              		.align	1
+ 288              		.global	plot_data
+ 289              		.syntax unified
+ 290              		.thumb
+ 291              		.thumb_func
+ 293              	plot_data:
+ 294              	.LVL25:
+ 295              	.LFB457:
+  53:Core/Src/oled.c **** 
+  54:Core/Src/oled.c **** void plot_data(double* data, uint8_t len) {
+ 296              		.loc 1 54 43 is_stmt 1 view -0
+ 297              		.cfi_startproc
+ 298              		@ args = 0, pretend = 0, frame = 32
+ 299              		@ frame_needed = 0, uses_anonymous_args = 0
+ 300              		.loc 1 54 43 is_stmt 0 view .LVU38
+ 301 0000 2DE9F04F 		push	{r4, r5, r6, r7, r8, r9, r10, fp, lr}
+ 302              		.cfi_def_cfa_offset 36
+ 303              		.cfi_offset 4, -36
+ 304              		.cfi_offset 5, -32
+ 305              		.cfi_offset 6, -28
+ 306              		.cfi_offset 7, -24
+ 307              		.cfi_offset 8, -20
+ 308              		.cfi_offset 9, -16
+ 309              		.cfi_offset 10, -12
+ 310              		.cfi_offset 11, -8
+ 311              		.cfi_offset 14, -4
+ 312 0004 89B0     		sub	sp, sp, #36
+ 313              		.cfi_def_cfa_offset 72
+ 314 0006 0590     		str	r0, [sp, #20]
+ 315 0008 0791     		str	r1, [sp, #28]
+  55:Core/Src/oled.c ****     if (len != DATA_LEN) {
+ 316              		.loc 1 55 5 is_stmt 1 view .LVU39
+ 317              		.loc 1 55 8 is_stmt 0 view .LVU40
+ 318 000a 0A29     		cmp	r1, #10
+ 319 000c 40F0AB80 		bne	.L17
+ 320 0010 0F46     		mov	r7, r1
+ 321              	.LBB3:
+  56:Core/Src/oled.c ****         return;
+  57:Core/Src/oled.c ****     }
+  58:Core/Src/oled.c **** 
+  59:Core/Src/oled.c ****     // find the lowest and the highest value in the data segment
+  60:Core/Src/oled.c **** 
+  61:Core/Src/oled.c ****     double low = DBL_MAX;
+  62:Core/Src/oled.c ****     double high = -DBL_MAX;
+  63:Core/Src/oled.c ****     for (size_t i = 0; i < len; i++) {
+ 322              		.loc 1 63 17 view .LVU41
+ 323 0012 0026     		movs	r6, #0
+ 324              	.LBE3:
+  62:Core/Src/oled.c ****     for (size_t i = 0; i < len; i++) {
+ 325              		.loc 1 62 12 view .LVU42
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 8
+
+
+ 326 0014 4FF0FF34 		mov	r4, #-1
+ 327 0018 6FF48015 		mvn	r5, #1048576
+  61:Core/Src/oled.c ****     double high = -DBL_MAX;
+ 328              		.loc 1 61 12 view .LVU43
+ 329 001c 4FF0FF3A 		mov	r10, #-1
+ 330 0020 DFF858B1 		ldr	fp, .L42+12
+ 331 0024 00E0     		b	.L19
+ 332              	.LVL26:
+ 333              	.L21:
+ 334              	.LBB4:
+ 335              		.loc 1 63 34 is_stmt 1 discriminator 2 view .LVU44
+ 336 0026 0136     		adds	r6, r6, #1
+ 337              	.LVL27:
+ 338              	.L19:
+ 339              		.loc 1 63 26 discriminator 1 view .LVU45
+ 340 0028 B742     		cmp	r7, r6
+ 341 002a 18D9     		bls	.L39
+  64:Core/Src/oled.c ****         if (low > data[i]) {
+ 342              		.loc 1 64 9 view .LVU46
+ 343              		.loc 1 64 23 is_stmt 0 view .LVU47
+ 344 002c 059B     		ldr	r3, [sp, #20]
+ 345 002e 03EBC603 		add	r3, r3, r6, lsl #3
+ 346 0032 D3E90089 		ldrd	r8, [r3]
+ 347              		.loc 1 64 12 view .LVU48
+ 348 0036 5246     		mov	r2, r10
+ 349 0038 5B46     		mov	r3, fp
+ 350 003a 4046     		mov	r0, r8
+ 351 003c 4946     		mov	r1, r9
+ 352 003e FFF7FEFF 		bl	__aeabi_dcmplt
+ 353              	.LVL28:
+ 354 0042 08B1     		cbz	r0, .L20
+  65:Core/Src/oled.c ****             low = data[i];
+ 355              		.loc 1 65 17 view .LVU49
+ 356 0044 C246     		mov	r10, r8
+ 357              	.LVL29:
+ 358              		.loc 1 65 17 view .LVU50
+ 359 0046 CB46     		mov	fp, r9
+ 360              	.L20:
+ 361              	.LVL30:
+  66:Core/Src/oled.c ****         }
+  67:Core/Src/oled.c **** 
+  68:Core/Src/oled.c ****         if (high < data[i]) {
+ 362              		.loc 1 68 9 is_stmt 1 view .LVU51
+ 363              		.loc 1 68 12 is_stmt 0 view .LVU52
+ 364 0048 2246     		mov	r2, r4
+ 365 004a 2B46     		mov	r3, r5
+ 366 004c 4046     		mov	r0, r8
+ 367 004e 4946     		mov	r1, r9
+ 368 0050 FFF7FEFF 		bl	__aeabi_dcmpgt
+ 369              	.LVL31:
+ 370 0054 0028     		cmp	r0, #0
+ 371 0056 E6D0     		beq	.L21
+  69:Core/Src/oled.c ****             high = data[i];
+ 372              		.loc 1 69 18 view .LVU53
+ 373 0058 4446     		mov	r4, r8
+ 374              	.LVL32:
+ 375              		.loc 1 69 18 view .LVU54
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 9
+
+
+ 376 005a 4D46     		mov	r5, r9
+ 377 005c E3E7     		b	.L21
+ 378              	.LVL33:
+ 379              	.L39:
+ 380              		.loc 1 69 18 view .LVU55
+ 381              	.LBE4:
+  70:Core/Src/oled.c ****         }
+  71:Core/Src/oled.c ****     }
+  72:Core/Src/oled.c **** 
+  73:Core/Src/oled.c ****     // Note that I used to have like 40 if/else statements and asked AI about how I coudl simplify 
+  74:Core/Src/oled.c **** 
+  75:Core/Src/oled.c ****     // create buckets for the data values
+  76:Core/Src/oled.c ****     double increment = (high - low) / (double)Y_AXIS_LEN;
+ 382              		.loc 1 76 5 is_stmt 1 view .LVU56
+ 383              		.loc 1 76 30 is_stmt 0 view .LVU57
+ 384 005e 5246     		mov	r2, r10
+ 385 0060 5B46     		mov	r3, fp
+ 386 0062 2046     		mov	r0, r4
+ 387 0064 2946     		mov	r1, r5
+ 388 0066 FFF7FEFF 		bl	__aeabi_dsub
+ 389              	.LVL34:
+ 390              		.loc 1 76 12 view .LVU58
+ 391 006a 0022     		movs	r2, #0
+ 392 006c 424B     		ldr	r3, .L42+8
+ 393 006e FFF7FEFF 		bl	__aeabi_ddiv
+ 394              	.LVL35:
+ 395 0072 8046     		mov	r8, r0
+ 396 0074 8946     		mov	r9, r1
+ 397              	.LVL36:
+  77:Core/Src/oled.c **** 
+  78:Core/Src/oled.c ****     double count = 0.0;
+ 398              		.loc 1 78 5 is_stmt 1 view .LVU59
+  79:Core/Src/oled.c **** 
+  80:Core/Src/oled.c ****     for (size_t i = 0; i < len; i++) {
+ 399              		.loc 1 80 5 view .LVU60
+ 400              	.LBB5:
+ 401              		.loc 1 80 10 view .LVU61
+ 402              		.loc 1 80 17 is_stmt 0 view .LVU62
+ 403 0076 0025     		movs	r5, #0
+ 404              	.LBE5:
+  78:Core/Src/oled.c **** 
+ 405              		.loc 1 78 12 view .LVU63
+ 406 0078 9FED3D7B 		vldr.64	d7, .L42
+ 407 007c 8DED027B 		vstr.64	d7, [sp, #8]
+ 408 0080 0495     		str	r5, [sp, #16]
+ 409              	.LBB14:
+ 410              		.loc 1 80 5 view .LVU64
+ 411 0082 0BE0     		b	.L23
+ 412              	.LVL37:
+ 413              	.L41:
+ 414              	.LBB6:
+ 415              	.LBB7:
+ 416              	.LBB8:
+ 417              	.LBB9:
+  81:Core/Src/oled.c ****         const int NUM_INCREMENTS = 40;
+  82:Core/Src/oled.c ****         int x = 10 + (i + 1) * X_AXIS_INCREMENT;
+  83:Core/Src/oled.c ****         
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 10
+
+
+  84:Core/Src/oled.c ****         count += data[i];
+  85:Core/Src/oled.c **** 
+  86:Core/Src/oled.c ****         for (size_t k = 0; k < NUM_INCREMENTS; k++) {
+  87:Core/Src/oled.c ****             float bin_min = low + k * increment;
+  88:Core/Src/oled.c ****             float bin_max = low + (k + 1) * increment;
+  89:Core/Src/oled.c **** 
+  90:Core/Src/oled.c ****             if ((data[i] >= bin_min) && (data[i] <= bin_max)) {
+  91:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 418              		.loc 1 91 17 is_stmt 1 view .LVU65
+ 419              		.loc 1 91 45 is_stmt 0 view .LVU66
+ 420 0084 E9B2     		uxtb	r1, r5
+ 421              		.loc 1 91 25 view .LVU67
+ 422 0086 C1F13201 		rsb	r1, r1, #50
+ 423              	.LVL38:
+  92:Core/Src/oled.c ****                 ssd1306_DrawPixel(x, y, White);
+ 424              		.loc 1 92 17 is_stmt 1 view .LVU68
+ 425 008a 0122     		movs	r2, #1
+ 426 008c C9B2     		uxtb	r1, r1
+ 427              		.loc 1 92 17 is_stmt 0 view .LVU69
+ 428 008e 9DF81800 		ldrb	r0, [sp, #24]	@ zero_extendqisi2
+ 429 0092 FFF7FEFF 		bl	ssd1306_DrawPixel
+ 430              	.LVL39:
+  93:Core/Src/oled.c ****                 break;
+ 431              		.loc 1 93 17 is_stmt 1 view .LVU70
+ 432              	.L27:
+ 433              		.loc 1 93 17 is_stmt 0 view .LVU71
+ 434              	.LBE9:
+ 435              	.LBE8:
+ 436              	.LBE7:
+ 437              	.LBE6:
+  80:Core/Src/oled.c ****         const int NUM_INCREMENTS = 40;
+ 438              		.loc 1 80 34 is_stmt 1 discriminator 2 view .LVU72
+ 439 0096 049B     		ldr	r3, [sp, #16]
+ 440 0098 0133     		adds	r3, r3, #1
+ 441 009a 0493     		str	r3, [sp, #16]
+ 442              	.LVL40:
+ 443              	.L23:
+  80:Core/Src/oled.c ****         const int NUM_INCREMENTS = 40;
+ 444              		.loc 1 80 26 discriminator 1 view .LVU73
+ 445 009c 079B     		ldr	r3, [sp, #28]
+ 446 009e 049A     		ldr	r2, [sp, #16]
+ 447 00a0 9342     		cmp	r3, r2
+ 448 00a2 4CD9     		bls	.L40
+ 449              	.LBB13:
+  81:Core/Src/oled.c ****         int x = 10 + (i + 1) * X_AXIS_INCREMENT;
+ 450              		.loc 1 81 9 view .LVU74
+ 451              	.LVL41:
+  82:Core/Src/oled.c ****         
+ 452              		.loc 1 82 9 view .LVU75
+  82:Core/Src/oled.c ****         
+ 453              		.loc 1 82 20 is_stmt 0 view .LVU76
+ 454 00a4 049A     		ldr	r2, [sp, #16]
+ 455 00a6 02EB8203 		add	r3, r2, r2, lsl #2
+ 456 00aa 0F33     		adds	r3, r3, #15
+ 457 00ac 0693     		str	r3, [sp, #24]
+ 458              	.LVL42:
+  84:Core/Src/oled.c **** 
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 11
+
+
+ 459              		.loc 1 84 9 is_stmt 1 view .LVU77
+  84:Core/Src/oled.c **** 
+ 460              		.loc 1 84 22 is_stmt 0 view .LVU78
+ 461 00ae 059B     		ldr	r3, [sp, #20]
+ 462              	.LVL43:
+  84:Core/Src/oled.c **** 
+ 463              		.loc 1 84 22 view .LVU79
+ 464 00b0 03EBC203 		add	r3, r3, r2, lsl #3
+ 465 00b4 D3E90067 		ldrd	r6, [r3]
+  84:Core/Src/oled.c **** 
+ 466              		.loc 1 84 15 view .LVU80
+ 467 00b8 3246     		mov	r2, r6
+ 468 00ba 3B46     		mov	r3, r7
+ 469 00bc DDE90201 		ldrd	r0, [sp, #8]
+ 470 00c0 FFF7FEFF 		bl	__aeabi_dadd
+ 471              	.LVL44:
+ 472 00c4 CDE90201 		strd	r0, [sp, #8]
+ 473              	.LVL45:
+  86:Core/Src/oled.c ****             float bin_min = low + k * increment;
+ 474              		.loc 1 86 9 is_stmt 1 view .LVU81
+ 475              	.LBB12:
+  86:Core/Src/oled.c ****             float bin_min = low + k * increment;
+ 476              		.loc 1 86 14 view .LVU82
+  86:Core/Src/oled.c ****             float bin_min = low + k * increment;
+ 477              		.loc 1 86 21 is_stmt 0 view .LVU83
+ 478 00c8 0024     		movs	r4, #0
+ 479 00ca 2546     		mov	r5, r4
+  86:Core/Src/oled.c ****             float bin_min = low + k * increment;
+ 480              		.loc 1 86 9 view .LVU84
+ 481 00cc 00E0     		b	.L24
+ 482              	.LVL46:
+ 483              	.L36:
+ 484              	.LBB10:
+  86:Core/Src/oled.c ****             float bin_min = low + k * increment;
+ 485              		.loc 1 86 9 view .LVU85
+ 486 00ce 2546     		mov	r5, r4
+ 487              	.LVL47:
+ 488              	.L24:
+  86:Core/Src/oled.c ****             float bin_min = low + k * increment;
+ 489              		.loc 1 86 9 view .LVU86
+ 490              	.LBE10:
+  86:Core/Src/oled.c ****             float bin_min = low + k * increment;
+ 491              		.loc 1 86 30 is_stmt 1 discriminator 1 view .LVU87
+ 492 00d0 272D     		cmp	r5, #39
+ 493 00d2 E0D8     		bhi	.L27
+ 494              	.LBB11:
+  87:Core/Src/oled.c ****             float bin_max = low + (k + 1) * increment;
+ 495              		.loc 1 87 13 view .LVU88
+  87:Core/Src/oled.c ****             float bin_max = low + (k + 1) * increment;
+ 496              		.loc 1 87 37 is_stmt 0 view .LVU89
+ 497 00d4 2846     		mov	r0, r5
+ 498 00d6 FFF7FEFF 		bl	__aeabi_ui2d
+ 499              	.LVL48:
+ 500 00da 4246     		mov	r2, r8
+ 501 00dc 4B46     		mov	r3, r9
+ 502 00de FFF7FEFF 		bl	__aeabi_dmul
+ 503              	.LVL49:
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 12
+
+
+  87:Core/Src/oled.c ****             float bin_max = low + (k + 1) * increment;
+ 504              		.loc 1 87 33 view .LVU90
+ 505 00e2 5246     		mov	r2, r10
+ 506 00e4 5B46     		mov	r3, fp
+ 507 00e6 FFF7FEFF 		bl	__aeabi_dadd
+ 508              	.LVL50:
+  87:Core/Src/oled.c ****             float bin_max = low + (k + 1) * increment;
+ 509              		.loc 1 87 19 view .LVU91
+ 510 00ea FFF7FEFF 		bl	__aeabi_d2f
+ 511              	.LVL51:
+ 512 00ee 0090     		str	r0, [sp]	@ float
+ 513              	.LVL52:
+  88:Core/Src/oled.c **** 
+ 514              		.loc 1 88 13 is_stmt 1 view .LVU92
+  88:Core/Src/oled.c **** 
+ 515              		.loc 1 88 38 is_stmt 0 view .LVU93
+ 516 00f0 6C1C     		adds	r4, r5, #1
+  88:Core/Src/oled.c **** 
+ 517              		.loc 1 88 43 view .LVU94
+ 518 00f2 2046     		mov	r0, r4
+ 519              	.LVL53:
+  88:Core/Src/oled.c **** 
+ 520              		.loc 1 88 43 view .LVU95
+ 521 00f4 FFF7FEFF 		bl	__aeabi_ui2d
+ 522              	.LVL54:
+ 523 00f8 4246     		mov	r2, r8
+ 524 00fa 4B46     		mov	r3, r9
+ 525 00fc FFF7FEFF 		bl	__aeabi_dmul
+ 526              	.LVL55:
+  88:Core/Src/oled.c **** 
+ 527              		.loc 1 88 33 view .LVU96
+ 528 0100 5246     		mov	r2, r10
+ 529 0102 5B46     		mov	r3, fp
+ 530 0104 FFF7FEFF 		bl	__aeabi_dadd
+ 531              	.LVL56:
+  88:Core/Src/oled.c **** 
+ 532              		.loc 1 88 19 view .LVU97
+ 533 0108 FFF7FEFF 		bl	__aeabi_d2f
+ 534              	.LVL57:
+ 535 010c 0190     		str	r0, [sp, #4]	@ float
+ 536              	.LVL58:
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 537              		.loc 1 90 13 is_stmt 1 view .LVU98
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 538              		.loc 1 90 26 is_stmt 0 view .LVU99
+ 539 010e 0098     		ldr	r0, [sp]	@ float
+ 540              	.LVL59:
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 541              		.loc 1 90 26 view .LVU100
+ 542 0110 FFF7FEFF 		bl	__aeabi_f2d
+ 543              	.LVL60:
+ 544 0114 0246     		mov	r2, r0
+ 545 0116 0B46     		mov	r3, r1
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 546              		.loc 1 90 16 view .LVU101
+ 547 0118 3046     		mov	r0, r6
+ 548 011a 3946     		mov	r1, r7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 13
+
+
+ 549 011c FFF7FEFF 		bl	__aeabi_dcmpge
+ 550              	.LVL61:
+ 551 0120 0028     		cmp	r0, #0
+ 552 0122 D4D0     		beq	.L36
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 553              		.loc 1 90 50 discriminator 1 view .LVU102
+ 554 0124 0198     		ldr	r0, [sp, #4]	@ float
+ 555 0126 FFF7FEFF 		bl	__aeabi_f2d
+ 556              	.LVL62:
+ 557 012a 0246     		mov	r2, r0
+ 558 012c 0B46     		mov	r3, r1
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 559              		.loc 1 90 38 discriminator 1 view .LVU103
+ 560 012e 3046     		mov	r0, r6
+ 561 0130 3946     		mov	r1, r7
+ 562 0132 FFF7FEFF 		bl	__aeabi_dcmple
+ 563              	.LVL63:
+ 564 0136 0028     		cmp	r0, #0
+ 565 0138 A4D1     		bne	.L41
+ 566 013a 2546     		mov	r5, r4
+ 567              	.LVL64:
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 568              		.loc 1 90 38 discriminator 1 view .LVU104
+ 569 013c C8E7     		b	.L24
+ 570              	.LVL65:
+ 571              	.L40:
+  90:Core/Src/oled.c ****                 uint8_t y = 10 + Y_AXIS_LEN - k;
+ 572              		.loc 1 90 38 discriminator 1 view .LVU105
+ 573              	.LBE11:
+ 574              	.LBE12:
+ 575              	.LBE13:
+ 576              	.LBE14:
+  94:Core/Src/oled.c ****             }
+  95:Core/Src/oled.c ****         }
+  96:Core/Src/oled.c ****     }
+  97:Core/Src/oled.c **** 
+  98:Core/Src/oled.c ****     double average = count / ((double) len);
+ 577              		.loc 1 98 5 is_stmt 1 view .LVU106
+ 578              		.loc 1 98 31 is_stmt 0 view .LVU107
+ 579 013e 1846     		mov	r0, r3
+ 580 0140 FFF7FEFF 		bl	__aeabi_ui2d
+ 581              	.LVL66:
+ 582              		.loc 1 98 31 view .LVU108
+ 583 0144 0246     		mov	r2, r0
+ 584 0146 0B46     		mov	r3, r1
+ 585              		.loc 1 98 12 view .LVU109
+ 586 0148 DDE90201 		ldrd	r0, [sp, #8]
+ 587 014c FFF7FEFF 		bl	__aeabi_ddiv
+ 588              	.LVL67:
+  99:Core/Src/oled.c **** 
+ 100:Core/Src/oled.c ****     draw_average(average);
+ 589              		.loc 1 100 5 is_stmt 1 view .LVU110
+ 590 0150 41EC100B 		vmov	d0, r0, r1
+ 591 0154 FFF7FEFF 		bl	draw_average
+ 592              	.LVL68:
+ 101:Core/Src/oled.c **** 
+ 102:Core/Src/oled.c ****     ssd1306_DrawPixel(50, 50, White);
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 14
+
+
+ 593              		.loc 1 102 5 view .LVU111
+ 594 0158 0122     		movs	r2, #1
+ 595 015a 3221     		movs	r1, #50
+ 596 015c 0846     		mov	r0, r1
+ 597 015e FFF7FEFF 		bl	ssd1306_DrawPixel
+ 598              	.LVL69:
+ 103:Core/Src/oled.c **** 
+ 104:Core/Src/oled.c ****     ssd1306_UpdateScreen();
+ 599              		.loc 1 104 5 view .LVU112
+ 600 0162 FFF7FEFF 		bl	ssd1306_UpdateScreen
+ 601              	.LVL70:
+ 602              	.L17:
+ 105:Core/Src/oled.c **** }...
+ 603              		.loc 1 105 1 is_stmt 0 view .LVU113
+ 604 0166 09B0     		add	sp, sp, #36
+ 605              		.cfi_def_cfa_offset 36
+ 606              		@ sp needed
+ 607 0168 BDE8F08F 		pop	{r4, r5, r6, r7, r8, r9, r10, fp, pc}
+ 608              	.LVL71:
+ 609              	.L43:
+ 610              		.loc 1 105 1 view .LVU114
+ 611 016c AFF30080 		.align	3
+ 612              	.L42:
+ 613 0170 00000000 		.word	0
+ 614 0174 00000000 		.word	0
+ 615 0178 00004440 		.word	1078198272
+ 616 017c FFFFEF7F 		.word	2146435071
+ 617              		.cfi_endproc
+ 618              	.LFE457:
+ 620              		.text
+ 621              	.Letext0:
+ 622              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/includ
+ 623              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 624              		.file 4 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 625              		.file 5 "Core/Inc/ssd1306.h"
+ 626              		.file 6 "Core/Inc/ssd1306_fonts.h"
+ 627              		.file 7 "Core/Inc/common.h"
+ 628              		.file 8 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
+ 629              		.file 9 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s 			page 15
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 oled.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYyCY1X.s:21     .text.oled_init:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYyCY1X.s:27     .text.oled_init:00000000 oled_init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:21     .rodata.draw_average_label.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:25     .text.draw_average_label:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:30     .text.draw_average_label:00000000 draw_average_label
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:62     .text.draw_average_label:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:68     .rodata.draw_axis.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:75     .text.draw_axis:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:80     .text.draw_axis:00000000 draw_axis
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:169    .text.draw_axis:00000070 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:176    .text.draw_average:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:181    .text.draw_average:00000000 draw_average
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:244    .text.draw_average:00000044 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:249    .text.oled_init:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:255    .text.oled_init:00000000 oled_init
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:287    .text.plot_data:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:293    .text.plot_data:00000000 plot_data
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccrhCMDN.s:613    .text.plot_data:00000170 $d
 
 UNDEFINED SYMBOLS
+ssd1306_SetCursor
+ssd1306_WriteString
+Font_7x10
+ssd1306_Line
+Font_6x8
+malloc
+doubleToStr
+Font_11x18
 ssd1306_Init
 ssd1306_Fill
 ssd1306_UpdateScreen
+__aeabi_dcmplt
+__aeabi_dcmpgt
+__aeabi_dsub
+__aeabi_ddiv
+ssd1306_DrawPixel
+__aeabi_dadd
+__aeabi_ui2d
+__aeabi_dmul
+__aeabi_d2f
+__aeabi_f2d
+__aeabi_dcmpge
+__aeabi_dcmple

@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -20,222 +20,787 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s 			page 1
   17              	.Ltext0:
   18              		.cfi_sections	.debug_frame
   19              		.file 1 "Core/Src/common.c"
-  20              		.section	.text.make_mask_u8,"ax",%progbits
+  20              		.section	.text.reverse,"ax",%progbits
   21              		.align	1
-  22              		.global	make_mask_u8
-  23              		.syntax unified
-  24              		.thumb
-  25              		.thumb_func
-  27              	make_mask_u8:
-  28              	.LVL0:
-  29              	.LFB453:
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	reverse:
+  27              	.LVL0:
+  28              	.LFB457:
    1:Core/Src/common.c **** #include "common.h"
    2:Core/Src/common.c **** 
    3:Core/Src/common.c **** /* Note that this function was AI generated. Initially, I tried to create my own mask function, but
    4:Core/Src/common.c **** uint8_t make_mask_u8(unsigned bit_start, unsigned bit_end) {
-  30              		.loc 1 4 60 view -0
-  31              		.cfi_startproc
-  32              		@ args = 0, pretend = 0, frame = 0
-  33              		@ frame_needed = 0, uses_anonymous_args = 0
-  34              		@ link register save eliminated.
    5:Core/Src/common.c ****     unsigned width = bit_end - bit_start + 1U;
-  35              		.loc 1 5 5 view .LVU1
-  36              		.loc 1 5 30 is_stmt 0 view .LVU2
-  37 0000 091A     		subs	r1, r1, r0
-  38              	.LVL1:
-  39              		.loc 1 5 14 view .LVU3
-  40 0002 0131     		adds	r1, r1, #1
-  41              	.LVL2:
    6:Core/Src/common.c ****     uint8_t mask_in_lsb = (uint8_t)((1U << width) - 1U);
-  42              		.loc 1 6 5 is_stmt 1 view .LVU4
-  43              		.loc 1 6 41 is_stmt 0 view .LVU5
-  44 0004 0123     		movs	r3, #1
-  45 0006 8B40     		lsls	r3, r3, r1
-  46              		.loc 1 6 27 view .LVU6
-  47 0008 DBB2     		uxtb	r3, r3
-  48              		.loc 1 6 13 view .LVU7
-  49 000a 013B     		subs	r3, r3, #1
-  50 000c DBB2     		uxtb	r3, r3
-  51              	.LVL3:
    7:Core/Src/common.c ****     return (uint8_t)(mask_in_lsb << bit_start);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s 			page 2
-
-
-  52              		.loc 1 7 5 is_stmt 1 view .LVU8
-  53              		.loc 1 7 34 is_stmt 0 view .LVU9
-  54 000e 03FA00F0 		lsl	r0, r3, r0
-  55              	.LVL4:
    8:Core/Src/common.c **** }
-  56              		.loc 1 8 1 view .LVU10
-  57 0012 C0B2     		uxtb	r0, r0
-  58 0014 7047     		bx	lr
-  59              		.cfi_endproc
-  60              	.LFE453:
-  62              		.section	.text.make_mask_u32,"ax",%progbits
-  63              		.align	1
-  64              		.global	make_mask_u32
-  65              		.syntax unified
-  66              		.thumb
-  67              		.thumb_func
-  69              	make_mask_u32:
-  70              	.LVL5:
-  71              	.LFB454:
    9:Core/Src/common.c **** 
   10:Core/Src/common.c **** uint32_t make_mask_u32(unsigned bit_start, unsigned bit_end) {
-  72              		.loc 1 10 62 is_stmt 1 view -0
-  73              		.cfi_startproc
-  74              		@ args = 0, pretend = 0, frame = 0
-  75              		@ frame_needed = 0, uses_anonymous_args = 0
-  76              		@ link register save eliminated.
   11:Core/Src/common.c ****     unsigned width = bit_end - bit_start + 1U;
-  77              		.loc 1 11 5 view .LVU12
-  78              		.loc 1 11 30 is_stmt 0 view .LVU13
-  79 0000 091A     		subs	r1, r1, r0
-  80              	.LVL6:
-  81              		.loc 1 11 14 view .LVU14
-  82 0002 0131     		adds	r1, r1, #1
-  83              	.LVL7:
   12:Core/Src/common.c ****     uint32_t mask_in_lsb = (uint32_t)((1U << width) - 1U);
-  84              		.loc 1 12 5 is_stmt 1 view .LVU15
-  85              		.loc 1 12 43 is_stmt 0 view .LVU16
-  86 0004 0123     		movs	r3, #1
-  87 0006 8B40     		lsls	r3, r3, r1
-  88              		.loc 1 12 14 view .LVU17
-  89 0008 013B     		subs	r3, r3, #1
-  90              	.LVL8:
   13:Core/Src/common.c ****     return (uint32_t)(mask_in_lsb << bit_start);
-  91              		.loc 1 13 5 is_stmt 1 view .LVU18
   14:Core/Src/common.c **** }
-  92              		.loc 1 14 1 is_stmt 0 view .LVU19
-  93 000a 03FA00F0 		lsl	r0, r3, r0
-  94              	.LVL9:
-  95              		.loc 1 14 1 view .LVU20
-  96 000e 7047     		bx	lr
-  97              		.cfi_endproc
-  98              	.LFE454:
- 100              		.section	.text.get_bit_flag,"ax",%progbits
- 101              		.align	1
- 102              		.global	get_bit_flag
- 103              		.syntax unified
- 104              		.thumb
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s 			page 3
-
-
- 105              		.thumb_func
- 107              	get_bit_flag:
- 108              	.LVL10:
- 109              	.LFB455:
   15:Core/Src/common.c **** 
   16:Core/Src/common.c **** bool get_bit_flag(unsigned bit_index, uint8_t value) {
- 110              		.loc 1 16 54 is_stmt 1 view -0
- 111              		.cfi_startproc
- 112              		@ args = 0, pretend = 0, frame = 0
- 113              		@ frame_needed = 0, uses_anonymous_args = 0
- 114              		@ link register save eliminated.
   17:Core/Src/common.c ****     return (bool) ((value >> bit_index) & 1U);
- 115              		.loc 1 17 5 view .LVU22
- 116              		.loc 1 17 27 is_stmt 0 view .LVU23
- 117 0000 41FA00F0 		asr	r0, r1, r0
- 118              	.LVL11:
   18:Core/Src/common.c **** }
- 119              		.loc 1 18 1 view .LVU24
- 120 0004 00F00100 		and	r0, r0, #1
- 121 0008 7047     		bx	lr
- 122              		.cfi_endproc
- 123              	.LFE455:
- 125              		.section	.text.toggle_and_wait,"ax",%progbits
- 126              		.align	1
- 127              		.global	toggle_and_wait
- 128              		.syntax unified
- 129              		.thumb
- 130              		.thumb_func
- 132              	toggle_and_wait:
- 133              	.LFB456:
   19:Core/Src/common.c **** 
   20:Core/Src/common.c **** void toggle_and_wait(void) {
- 134              		.loc 1 20 28 is_stmt 1 view -0
- 135              		.cfi_startproc
- 136              		@ args = 0, pretend = 0, frame = 8
- 137              		@ frame_needed = 0, uses_anonymous_args = 0
- 138 0000 00B5     		push	{lr}
- 139              		.cfi_def_cfa_offset 4
- 140              		.cfi_offset 14, -4
- 141 0002 83B0     		sub	sp, sp, #12
- 142              		.cfi_def_cfa_offset 16
   21:Core/Src/common.c ****     HAL_GPIO_TogglePin(GPIOB, 128);
- 143              		.loc 1 21 5 view .LVU26
- 144 0004 8021     		movs	r1, #128
- 145 0006 0948     		ldr	r0, .L8
- 146 0008 FFF7FEFF 		bl	HAL_GPIO_TogglePin
- 147              	.LVL12:
   22:Core/Src/common.c ****     #define BIG_NUMBER 1000000
   23:Core/Src/common.c ****     for (volatile int i = 0; i < BIG_NUMBER; i++) {
- 148              		.loc 1 23 5 view .LVU27
- 149              	.LBB2:
- 150              		.loc 1 23 10 view .LVU28
- 151              		.loc 1 23 23 is_stmt 0 view .LVU29
- 152 000c 0023     		movs	r3, #0
- 153 000e 0193     		str	r3, [sp, #4]
- 154              		.loc 1 23 5 view .LVU30
- 155 0010 05E0     		b	.L5
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s 			page 4
-
-
- 156              	.L6:
   24:Core/Src/common.c ****       i++;
- 157              		.loc 1 24 7 is_stmt 1 view .LVU31
- 158              		.loc 1 24 8 is_stmt 0 view .LVU32
- 159 0012 019B     		ldr	r3, [sp, #4]
- 160 0014 0133     		adds	r3, r3, #1
- 161 0016 0193     		str	r3, [sp, #4]
-  23:Core/Src/common.c ****       i++;
- 162              		.loc 1 23 47 is_stmt 1 discriminator 3 view .LVU33
- 163 0018 019B     		ldr	r3, [sp, #4]
- 164 001a 0133     		adds	r3, r3, #1
- 165 001c 0193     		str	r3, [sp, #4]
- 166              	.L5:
-  23:Core/Src/common.c ****       i++;
- 167              		.loc 1 23 32 discriminator 1 view .LVU34
- 168 001e 019A     		ldr	r2, [sp, #4]
- 169 0020 034B     		ldr	r3, .L8+4
- 170 0022 9A42     		cmp	r2, r3
- 171 0024 F5DD     		ble	.L6
- 172              	.LBE2:
   25:Core/Src/common.c ****     }
-  26:Core/Src/common.c **** }...
- 173              		.loc 1 26 1 is_stmt 0 view .LVU35
- 174 0026 03B0     		add	sp, sp, #12
- 175              		.cfi_def_cfa_offset 4
- 176              		@ sp needed
- 177 0028 00BD     		pop	{pc}
- 178              	.L9:
- 179 002a 00BF     		.align	2
- 180              	.L8:
- 181 002c 00040048 		.word	1207960576
- 182 0030 3F420F00 		.word	999999
- 183              		.cfi_endproc
- 184              	.LFE456:
- 186              		.text
- 187              	.Letext0:
- 188              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
- 189              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
- 190              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
- 191              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
- 192              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s 			page 5
+  26:Core/Src/common.c **** }
+  27:Core/Src/common.c **** 
+  28:Core/Src/common.c **** /* Note that the bottom code is AI-generated. It's a double to string converter, which I'm using fo
+  29:Core/Src/common.c **** 
+  30:Core/Src/common.c **** // Helper function to reverse a string in place
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 2
+
+
+  31:Core/Src/common.c **** static void reverse(char* str, int len) {
+  29              		.loc 1 31 41 view -0
+  30              		.cfi_startproc
+  31              		@ args = 0, pretend = 0, frame = 0
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+  33              		@ link register save eliminated.
+  32:Core/Src/common.c ****     int i = 0, j = len - 1;
+  34              		.loc 1 32 5 view .LVU1
+  35              		.loc 1 32 16 is_stmt 0 view .LVU2
+  36 0000 0139     		subs	r1, r1, #1
+  37              	.LVL1:
+  33:Core/Src/common.c ****     while (i < j) {
+  38              		.loc 1 33 5 is_stmt 1 view .LVU3
+  32:Core/Src/common.c ****     int i = 0, j = len - 1;
+  39              		.loc 1 32 9 is_stmt 0 view .LVU4
+  40 0002 0023     		movs	r3, #0
+  41              		.loc 1 33 11 view .LVU5
+  42 0004 07E0     		b	.L2
+  43              	.LVL2:
+  44              	.L3:
+  45              	.LBB2:
+  34:Core/Src/common.c ****         char temp = str[i];
+  46              		.loc 1 34 9 is_stmt 1 view .LVU6
+  47              		.loc 1 34 14 is_stmt 0 view .LVU7
+  48 0006 C25C     		ldrb	r2, [r0, r3]	@ zero_extendqisi2
+  49              	.LVL3:
+  35:Core/Src/common.c ****         str[i] = str[j];
+  50              		.loc 1 35 9 is_stmt 1 view .LVU8
+  51              		.loc 1 35 21 is_stmt 0 view .LVU9
+  52 0008 10F801C0 		ldrb	ip, [r0, r1]	@ zero_extendqisi2
+  53              		.loc 1 35 16 view .LVU10
+  54 000c 00F803C0 		strb	ip, [r0, r3]
+  36:Core/Src/common.c ****         str[j] = temp;
+  55              		.loc 1 36 9 is_stmt 1 view .LVU11
+  56              		.loc 1 36 16 is_stmt 0 view .LVU12
+  57 0010 4254     		strb	r2, [r0, r1]
+  37:Core/Src/common.c ****         i++;
+  58              		.loc 1 37 9 is_stmt 1 view .LVU13
+  59              		.loc 1 37 10 is_stmt 0 view .LVU14
+  60 0012 0133     		adds	r3, r3, #1
+  61              	.LVL4:
+  38:Core/Src/common.c ****         j--;
+  62              		.loc 1 38 9 is_stmt 1 view .LVU15
+  63              		.loc 1 38 10 is_stmt 0 view .LVU16
+  64 0014 0139     		subs	r1, r1, #1
+  65              	.LVL5:
+  66              	.L2:
+  67              		.loc 1 38 10 view .LVU17
+  68              	.LBE2:
+  33:Core/Src/common.c ****         char temp = str[i];
+  69              		.loc 1 33 14 is_stmt 1 view .LVU18
+  70 0016 8B42     		cmp	r3, r1
+  71 0018 F5DB     		blt	.L3
+  39:Core/Src/common.c ****     }
+  40:Core/Src/common.c **** }
+  72              		.loc 1 40 1 is_stmt 0 view .LVU19
+  73 001a 7047     		bx	lr
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 3
+
+
+  74              		.cfi_endproc
+  75              	.LFE457:
+  77              		.section	.text.intToStr,"ax",%progbits
+  78              		.align	1
+  79              		.syntax unified
+  80              		.thumb
+  81              		.thumb_func
+  83              	intToStr:
+  84              	.LVL6:
+  85              	.LFB458:
+  41:Core/Src/common.c **** 
+  42:Core/Src/common.c **** // Helper function to convert an integer into a string
+  43:Core/Src/common.c **** static int intToStr(long long x, char str[], int d) {
+  86              		.loc 1 43 53 is_stmt 1 view -0
+  87              		.cfi_startproc
+  88              		@ args = 0, pretend = 0, frame = 0
+  89              		@ frame_needed = 0, uses_anonymous_args = 0
+  90              		.loc 1 43 53 is_stmt 0 view .LVU21
+  91 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
+  92              		.cfi_def_cfa_offset 24
+  93              		.cfi_offset 3, -24
+  94              		.cfi_offset 4, -20
+  95              		.cfi_offset 5, -16
+  96              		.cfi_offset 6, -12
+  97              		.cfi_offset 7, -8
+  98              		.cfi_offset 14, -4
+  99 0002 1546     		mov	r5, r2
+  44:Core/Src/common.c ****     int i = 0;
+ 100              		.loc 1 44 5 is_stmt 1 view .LVU22
+ 101              	.LVL7:
+  45:Core/Src/common.c ****     if (x == 0) {
+ 102              		.loc 1 45 5 view .LVU23
+ 103              		.loc 1 45 8 is_stmt 0 view .LVU24
+ 104 0004 50EA0102 		orrs	r2, r0, r1
+ 105              	.LVL8:
+ 106              		.loc 1 45 8 view .LVU25
+ 107 0008 6FD1     		bne	.L12
+  46:Core/Src/common.c ****         str[i++] = '0';
+ 108              		.loc 1 46 9 is_stmt 1 view .LVU26
+ 109              	.LVL9:
+ 110              		.loc 1 46 18 is_stmt 0 view .LVU27
+ 111 000a 3022     		movs	r2, #48
+ 112 000c 2A70     		strb	r2, [r5]
+ 113              		.loc 1 46 14 view .LVU28
+ 114 000e 0124     		movs	r4, #1
+ 115 0010 66E0     		b	.L8
+ 116              	.LVL10:
+ 117              	.L9:
+  47:Core/Src/common.c ****     }
+  48:Core/Src/common.c ****     while (x > 0) {
+  49:Core/Src/common.c ****         str[i++] = (x % 10) + '0';
+ 118              		.loc 1 49 9 is_stmt 1 view .LVU29
+ 119              		.loc 1 49 23 is_stmt 0 view .LVU30
+ 120 0012 4FEAE17E 		asr	lr, r1, #31
+ 121 0016 0EF00307 		and	r7, lr, #3
+ 122 001a 20F07042 		bic	r2, r0, #-268435456
+ 123 001e 060F     		lsrs	r6, r0, #28
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 4
+
+
+ 124 0020 46EA0116 		orr	r6, r6, r1, lsl #4
+ 125 0024 26F07046 		bic	r6, r6, #-268435456
+ 126 0028 3244     		add	r2, r2, r6
+ 127 002a 02EB1162 		add	r2, r2, r1, lsr #24
+ 128 002e 3A44     		add	r2, r2, r7
+ 129 0030 DFF8D4C0 		ldr	ip, .L14
+ 130 0034 ACFB0267 		umull	r6, r7, ip, r2
+ 131 0038 27F00306 		bic	r6, r7, #3
+ 132 003c 06EB9706 		add	r6, r6, r7, lsr #2
+ 133 0040 921B     		subs	r2, r2, r6
+ 134 0042 2EF0030E 		bic	lr, lr, #3
+ 135 0046 7244     		add	r2, r2, lr
+ 136 0048 B0EB020E 		subs	lr, r0, r2
+ 137 004c 61EBE272 		sbc	r2, r1, r2, asr #31
+ 138 0050 4FF0CC36 		mov	r6, #-858993460
+ 139 0054 06FB0EF6 		mul	r6, r6, lr
+ 140 0058 0CFB0262 		mla	r2, ip, r2, r6
+ 141 005c AEFB0CEC 		umull	lr, ip, lr, ip
+ 142 0060 9444     		add	ip, ip, r2
+ 143 0062 4FEADC72 		lsr	r2, ip, #31
+ 144 0066 12EB0E02 		adds	r2, r2, lr
+ 145 006a 4CF1000C 		adc	ip, ip, #0
+ 146 006e 5208     		lsrs	r2, r2, #1
+ 147 0070 42EACC72 		orr	r2, r2, ip, lsl #31
+ 148 0074 02EB8202 		add	r2, r2, r2, lsl #2
+ 149 0078 A0EB4202 		sub	r2, r0, r2, lsl #1
+ 150              	.LVL11:
+ 151              		.loc 1 49 29 view .LVU31
+ 152 007c 3032     		adds	r2, r2, #48
+ 153              		.loc 1 49 18 view .LVU32
+ 154 007e 2A55     		strb	r2, [r5, r4]
+  50:Core/Src/common.c ****         x = x / 10;
+ 155              		.loc 1 50 9 is_stmt 1 view .LVU33
+ 156              		.loc 1 50 11 is_stmt 0 view .LVU34
+ 157 0080 CE17     		asrs	r6, r1, #31
+ 158 0082 06F00307 		and	r7, r6, #3
+ 159 0086 20F0704C 		bic	ip, r0, #-268435456
+ 160 008a 020F     		lsrs	r2, r0, #28
+ 161 008c 42EA0112 		orr	r2, r2, r1, lsl #4
+ 162 0090 22F07042 		bic	r2, r2, #-268435456
+ 163 0094 9444     		add	ip, ip, r2
+ 164 0096 0CEB116C 		add	ip, ip, r1, lsr #24
+ 165 009a BC44     		add	ip, ip, r7
+ 166 009c 1A4A     		ldr	r2, .L14
+ 167 009e A2FB0CE7 		umull	lr, r7, r2, ip
+ 168 00a2 27F0030E 		bic	lr, r7, #3
+ 169 00a6 0EEB970E 		add	lr, lr, r7, lsr #2
+ 170 00aa ACEB0E0C 		sub	ip, ip, lr
+ 171 00ae 26F00306 		bic	r6, r6, #3
+ 172 00b2 B444     		add	ip, ip, r6
+ 173 00b4 B0EB0C00 		subs	r0, r0, ip
+ 174              	.LVL12:
+ 175              		.loc 1 50 11 view .LVU35
+ 176 00b8 61EBEC7C 		sbc	ip, r1, ip, asr #31
+ 177 00bc 4FF0CC31 		mov	r1, #-858993460
+ 178 00c0 00FB01F1 		mul	r1, r0, r1
+ 179 00c4 02FB0C11 		mla	r1, r2, ip, r1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 5
+
+
+ 180 00c8 A0FB0202 		umull	r0, r2, r0, r2
+ 181 00cc 0A44     		add	r2, r2, r1
+ 182 00ce D10F     		lsrs	r1, r2, #31
+ 183 00d0 0918     		adds	r1, r1, r0
+ 184 00d2 42F10002 		adc	r2, r2, #0
+ 185 00d6 4908     		lsrs	r1, r1, #1
+ 186 00d8 41EAC270 		orr	r0, r1, r2, lsl #31
+ 187 00dc 5110     		asrs	r1, r2, #1
+ 188              	.LVL13:
+  49:Core/Src/common.c ****         x = x / 10;
+ 189              		.loc 1 49 14 view .LVU36
+ 190 00de 0134     		adds	r4, r4, #1
+ 191              	.LVL14:
+ 192              	.L8:
+  48:Core/Src/common.c ****         str[i++] = (x % 10) + '0';
+ 193              		.loc 1 48 14 is_stmt 1 view .LVU37
+ 194 00e0 0128     		cmp	r0, #1
+ 195 00e2 71F10002 		sbcs	r2, r1, #0
+ 196 00e6 94DA     		bge	.L9
+ 197 00e8 04E0     		b	.L10
+ 198              	.LVL15:
+ 199              	.L12:
+  44:Core/Src/common.c ****     if (x == 0) {
+ 200              		.loc 1 44 9 is_stmt 0 view .LVU38
+ 201 00ea 0024     		movs	r4, #0
+ 202 00ec F8E7     		b	.L8
+ 203              	.LVL16:
+ 204              	.L11:
+  51:Core/Src/common.c ****     }
+  52:Core/Src/common.c ****     // Pad with leading zeros if needed (useful for fractional parts)
+  53:Core/Src/common.c ****     while (i < d) {
+  54:Core/Src/common.c ****         str[i++] = '0';
+ 205              		.loc 1 54 9 is_stmt 1 view .LVU39
+ 206              		.loc 1 54 18 is_stmt 0 view .LVU40
+ 207 00ee 3022     		movs	r2, #48
+ 208 00f0 2A55     		strb	r2, [r5, r4]
+ 209              		.loc 1 54 14 view .LVU41
+ 210 00f2 0134     		adds	r4, r4, #1
+ 211              	.LVL17:
+ 212              	.L10:
+  53:Core/Src/common.c ****         str[i++] = '0';
+ 213              		.loc 1 53 14 is_stmt 1 view .LVU42
+ 214 00f4 9C42     		cmp	r4, r3
+ 215 00f6 FADB     		blt	.L11
+  55:Core/Src/common.c ****     }
+  56:Core/Src/common.c ****     reverse(str, i);
+ 216              		.loc 1 56 5 view .LVU43
+ 217 00f8 2146     		mov	r1, r4
+ 218              	.LVL18:
+ 219              		.loc 1 56 5 is_stmt 0 view .LVU44
+ 220 00fa 2846     		mov	r0, r5
+ 221              		.loc 1 56 5 view .LVU45
+ 222 00fc FFF7FEFF 		bl	reverse
+ 223              	.LVL19:
+  57:Core/Src/common.c ****     str[i] = '\0';
+ 224              		.loc 1 57 5 is_stmt 1 view .LVU46
+ 225              		.loc 1 57 12 is_stmt 0 view .LVU47
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 6
+
+
+ 226 0100 0023     		movs	r3, #0
+ 227 0102 2B55     		strb	r3, [r5, r4]
+  58:Core/Src/common.c ****     return i;
+ 228              		.loc 1 58 5 is_stmt 1 view .LVU48
+  59:Core/Src/common.c **** }
+ 229              		.loc 1 59 1 is_stmt 0 view .LVU49
+ 230 0104 2046     		mov	r0, r4
+ 231 0106 F8BD     		pop	{r3, r4, r5, r6, r7, pc}
+ 232              	.LVL20:
+ 233              	.L15:
+ 234              		.loc 1 59 1 view .LVU50
+ 235              		.align	2
+ 236              	.L14:
+ 237 0108 CDCCCCCC 		.word	-858993459
+ 238              		.cfi_endproc
+ 239              	.LFE458:
+ 241              		.section	.text.make_mask_u8,"ax",%progbits
+ 242              		.align	1
+ 243              		.global	make_mask_u8
+ 244              		.syntax unified
+ 245              		.thumb
+ 246              		.thumb_func
+ 248              	make_mask_u8:
+ 249              	.LVL21:
+ 250              	.LFB453:
+   4:Core/Src/common.c ****     unsigned width = bit_end - bit_start + 1U;
+ 251              		.loc 1 4 60 is_stmt 1 view -0
+ 252              		.cfi_startproc
+ 253              		@ args = 0, pretend = 0, frame = 0
+ 254              		@ frame_needed = 0, uses_anonymous_args = 0
+ 255              		@ link register save eliminated.
+   5:Core/Src/common.c ****     uint8_t mask_in_lsb = (uint8_t)((1U << width) - 1U);
+ 256              		.loc 1 5 5 view .LVU52
+   5:Core/Src/common.c ****     uint8_t mask_in_lsb = (uint8_t)((1U << width) - 1U);
+ 257              		.loc 1 5 30 is_stmt 0 view .LVU53
+ 258 0000 091A     		subs	r1, r1, r0
+ 259              	.LVL22:
+   5:Core/Src/common.c ****     uint8_t mask_in_lsb = (uint8_t)((1U << width) - 1U);
+ 260              		.loc 1 5 14 view .LVU54
+ 261 0002 0131     		adds	r1, r1, #1
+ 262              	.LVL23:
+   6:Core/Src/common.c ****     return (uint8_t)(mask_in_lsb << bit_start);
+ 263              		.loc 1 6 5 is_stmt 1 view .LVU55
+   6:Core/Src/common.c ****     return (uint8_t)(mask_in_lsb << bit_start);
+ 264              		.loc 1 6 41 is_stmt 0 view .LVU56
+ 265 0004 0123     		movs	r3, #1
+ 266 0006 8B40     		lsls	r3, r3, r1
+   6:Core/Src/common.c ****     return (uint8_t)(mask_in_lsb << bit_start);
+ 267              		.loc 1 6 27 view .LVU57
+ 268 0008 DBB2     		uxtb	r3, r3
+   6:Core/Src/common.c ****     return (uint8_t)(mask_in_lsb << bit_start);
+ 269              		.loc 1 6 13 view .LVU58
+ 270 000a 013B     		subs	r3, r3, #1
+ 271 000c DBB2     		uxtb	r3, r3
+ 272              	.LVL24:
+   7:Core/Src/common.c **** }
+ 273              		.loc 1 7 5 is_stmt 1 view .LVU59
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 7
+
+
+   7:Core/Src/common.c **** }
+ 274              		.loc 1 7 34 is_stmt 0 view .LVU60
+ 275 000e 03FA00F0 		lsl	r0, r3, r0
+ 276              	.LVL25:
+   8:Core/Src/common.c **** 
+ 277              		.loc 1 8 1 view .LVU61
+ 278 0012 C0B2     		uxtb	r0, r0
+ 279 0014 7047     		bx	lr
+ 280              		.cfi_endproc
+ 281              	.LFE453:
+ 283              		.section	.text.make_mask_u32,"ax",%progbits
+ 284              		.align	1
+ 285              		.global	make_mask_u32
+ 286              		.syntax unified
+ 287              		.thumb
+ 288              		.thumb_func
+ 290              	make_mask_u32:
+ 291              	.LVL26:
+ 292              	.LFB454:
+  10:Core/Src/common.c ****     unsigned width = bit_end - bit_start + 1U;
+ 293              		.loc 1 10 62 is_stmt 1 view -0
+ 294              		.cfi_startproc
+ 295              		@ args = 0, pretend = 0, frame = 0
+ 296              		@ frame_needed = 0, uses_anonymous_args = 0
+ 297              		@ link register save eliminated.
+  11:Core/Src/common.c ****     uint32_t mask_in_lsb = (uint32_t)((1U << width) - 1U);
+ 298              		.loc 1 11 5 view .LVU63
+  11:Core/Src/common.c ****     uint32_t mask_in_lsb = (uint32_t)((1U << width) - 1U);
+ 299              		.loc 1 11 30 is_stmt 0 view .LVU64
+ 300 0000 091A     		subs	r1, r1, r0
+ 301              	.LVL27:
+  11:Core/Src/common.c ****     uint32_t mask_in_lsb = (uint32_t)((1U << width) - 1U);
+ 302              		.loc 1 11 14 view .LVU65
+ 303 0002 0131     		adds	r1, r1, #1
+ 304              	.LVL28:
+  12:Core/Src/common.c ****     return (uint32_t)(mask_in_lsb << bit_start);
+ 305              		.loc 1 12 5 is_stmt 1 view .LVU66
+  12:Core/Src/common.c ****     return (uint32_t)(mask_in_lsb << bit_start);
+ 306              		.loc 1 12 43 is_stmt 0 view .LVU67
+ 307 0004 0123     		movs	r3, #1
+ 308 0006 8B40     		lsls	r3, r3, r1
+  12:Core/Src/common.c ****     return (uint32_t)(mask_in_lsb << bit_start);
+ 309              		.loc 1 12 14 view .LVU68
+ 310 0008 013B     		subs	r3, r3, #1
+ 311              	.LVL29:
+  13:Core/Src/common.c **** }
+ 312              		.loc 1 13 5 is_stmt 1 view .LVU69
+  14:Core/Src/common.c **** 
+ 313              		.loc 1 14 1 is_stmt 0 view .LVU70
+ 314 000a 03FA00F0 		lsl	r0, r3, r0
+ 315              	.LVL30:
+  14:Core/Src/common.c **** 
+ 316              		.loc 1 14 1 view .LVU71
+ 317 000e 7047     		bx	lr
+ 318              		.cfi_endproc
+ 319              	.LFE454:
+ 321              		.section	.text.get_bit_flag,"ax",%progbits
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 8
+
+
+ 322              		.align	1
+ 323              		.global	get_bit_flag
+ 324              		.syntax unified
+ 325              		.thumb
+ 326              		.thumb_func
+ 328              	get_bit_flag:
+ 329              	.LVL31:
+ 330              	.LFB455:
+  16:Core/Src/common.c ****     return (bool) ((value >> bit_index) & 1U);
+ 331              		.loc 1 16 54 is_stmt 1 view -0
+ 332              		.cfi_startproc
+ 333              		@ args = 0, pretend = 0, frame = 0
+ 334              		@ frame_needed = 0, uses_anonymous_args = 0
+ 335              		@ link register save eliminated.
+  17:Core/Src/common.c **** }
+ 336              		.loc 1 17 5 view .LVU73
+  17:Core/Src/common.c **** }
+ 337              		.loc 1 17 27 is_stmt 0 view .LVU74
+ 338 0000 41FA00F0 		asr	r0, r1, r0
+ 339              	.LVL32:
+  18:Core/Src/common.c **** 
+ 340              		.loc 1 18 1 view .LVU75
+ 341 0004 00F00100 		and	r0, r0, #1
+ 342 0008 7047     		bx	lr
+ 343              		.cfi_endproc
+ 344              	.LFE455:
+ 346              		.section	.text.toggle_and_wait,"ax",%progbits
+ 347              		.align	1
+ 348              		.global	toggle_and_wait
+ 349              		.syntax unified
+ 350              		.thumb
+ 351              		.thumb_func
+ 353              	toggle_and_wait:
+ 354              	.LFB456:
+  20:Core/Src/common.c ****     HAL_GPIO_TogglePin(GPIOB, 128);
+ 355              		.loc 1 20 28 is_stmt 1 view -0
+ 356              		.cfi_startproc
+ 357              		@ args = 0, pretend = 0, frame = 8
+ 358              		@ frame_needed = 0, uses_anonymous_args = 0
+ 359 0000 00B5     		push	{lr}
+ 360              		.cfi_def_cfa_offset 4
+ 361              		.cfi_offset 14, -4
+ 362 0002 83B0     		sub	sp, sp, #12
+ 363              		.cfi_def_cfa_offset 16
+  21:Core/Src/common.c ****     #define BIG_NUMBER 1000000
+ 364              		.loc 1 21 5 view .LVU77
+ 365 0004 8021     		movs	r1, #128
+ 366 0006 0948     		ldr	r0, .L23
+ 367 0008 FFF7FEFF 		bl	HAL_GPIO_TogglePin
+ 368              	.LVL33:
+  23:Core/Src/common.c ****       i++;
+ 369              		.loc 1 23 5 view .LVU78
+ 370              	.LBB3:
+  23:Core/Src/common.c ****       i++;
+ 371              		.loc 1 23 10 view .LVU79
+  23:Core/Src/common.c ****       i++;
+ 372              		.loc 1 23 23 is_stmt 0 view .LVU80
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 9
+
+
+ 373 000c 0023     		movs	r3, #0
+ 374 000e 0193     		str	r3, [sp, #4]
+  23:Core/Src/common.c ****       i++;
+ 375              		.loc 1 23 5 view .LVU81
+ 376 0010 05E0     		b	.L20
+ 377              	.L21:
+  24:Core/Src/common.c ****     }
+ 378              		.loc 1 24 7 is_stmt 1 view .LVU82
+  24:Core/Src/common.c ****     }
+ 379              		.loc 1 24 8 is_stmt 0 view .LVU83
+ 380 0012 019B     		ldr	r3, [sp, #4]
+ 381 0014 0133     		adds	r3, r3, #1
+ 382 0016 0193     		str	r3, [sp, #4]
+  23:Core/Src/common.c ****       i++;
+ 383              		.loc 1 23 47 is_stmt 1 discriminator 3 view .LVU84
+ 384 0018 019B     		ldr	r3, [sp, #4]
+ 385 001a 0133     		adds	r3, r3, #1
+ 386 001c 0193     		str	r3, [sp, #4]
+ 387              	.L20:
+  23:Core/Src/common.c ****       i++;
+ 388              		.loc 1 23 32 discriminator 1 view .LVU85
+ 389 001e 019A     		ldr	r2, [sp, #4]
+ 390 0020 034B     		ldr	r3, .L23+4
+ 391 0022 9A42     		cmp	r2, r3
+ 392 0024 F5DD     		ble	.L21
+ 393              	.LBE3:
+  26:Core/Src/common.c **** 
+ 394              		.loc 1 26 1 is_stmt 0 view .LVU86
+ 395 0026 03B0     		add	sp, sp, #12
+ 396              		.cfi_def_cfa_offset 4
+ 397              		@ sp needed
+ 398 0028 00BD     		pop	{pc}
+ 399              	.L24:
+ 400 002a 00BF     		.align	2
+ 401              	.L23:
+ 402 002c 00040048 		.word	1207960576
+ 403 0030 3F420F00 		.word	999999
+ 404              		.cfi_endproc
+ 405              	.LFE456:
+ 407              		.section	.text.doubleToStr,"ax",%progbits
+ 408              		.align	1
+ 409              		.global	doubleToStr
+ 410              		.syntax unified
+ 411              		.thumb
+ 412              		.thumb_func
+ 414              	doubleToStr:
+ 415              	.LVL34:
+ 416              	.LFB459:
+  60:Core/Src/common.c **** 
+  61:Core/Src/common.c **** // Main function to convert double to string
+  62:Core/Src/common.c **** void doubleToStr(double n, char* res, int afterpoint) {
+ 417              		.loc 1 62 55 is_stmt 1 view -0
+ 418              		.cfi_startproc
+ 419              		@ args = 0, pretend = 0, frame = 0
+ 420              		@ frame_needed = 0, uses_anonymous_args = 0
+ 421              		.loc 1 62 55 is_stmt 0 view .LVU88
+ 422 0000 2DE9F047 		push	{r4, r5, r6, r7, r8, r9, r10, lr}
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 10
+
+
+ 423              		.cfi_def_cfa_offset 32
+ 424              		.cfi_offset 4, -32
+ 425              		.cfi_offset 5, -28
+ 426              		.cfi_offset 6, -24
+ 427              		.cfi_offset 7, -20
+ 428              		.cfi_offset 8, -16
+ 429              		.cfi_offset 9, -12
+ 430              		.cfi_offset 10, -8
+ 431              		.cfi_offset 14, -4
+ 432 0004 57EC106B 		vmov	r6, r7, d0
+ 433 0008 0546     		mov	r5, r0
+ 434 000a 0C46     		mov	r4, r1
+  63:Core/Src/common.c ****     int i = 0;
+ 435              		.loc 1 63 5 is_stmt 1 view .LVU89
+ 436              	.LVL35:
+  64:Core/Src/common.c **** 
+  65:Core/Src/common.c ****     // 1. Handle negative numbers
+  66:Core/Src/common.c ****     if (n < 0) {
+ 437              		.loc 1 66 5 view .LVU90
+ 438              		.loc 1 66 8 is_stmt 0 view .LVU91
+ 439 000c 0022     		movs	r2, #0
+ 440 000e 0023     		movs	r3, #0
+ 441 0010 3046     		mov	r0, r6
+ 442              	.LVL36:
+ 443              		.loc 1 66 8 view .LVU92
+ 444 0012 3946     		mov	r1, r7
+ 445              	.LVL37:
+ 446              		.loc 1 66 8 view .LVU93
+ 447 0014 FFF7FEFF 		bl	__aeabi_dcmplt
+ 448              	.LVL38:
+ 449              		.loc 1 66 8 view .LVU94
+ 450 0018 18BB     		cbnz	r0, .L35
+  63:Core/Src/common.c ****     int i = 0;
+ 451              		.loc 1 63 9 view .LVU95
+ 452 001a 8046     		mov	r8, r0
+ 453              	.LVL39:
+ 454              	.L26:
+  67:Core/Src/common.c ****         res[i++] = '-';
+  68:Core/Src/common.c ****         n = -n;
+  69:Core/Src/common.c ****     }
+  70:Core/Src/common.c **** 
+  71:Core/Src/common.c ****     // 2. Extract the integer part
+  72:Core/Src/common.c ****     long long ipart = (long long)n;
+ 455              		.loc 1 72 5 is_stmt 1 view .LVU96
+ 456              		.loc 1 72 15 is_stmt 0 view .LVU97
+ 457 001c 3046     		mov	r0, r6
+ 458 001e 3946     		mov	r1, r7
+ 459 0020 FFF7FEFF 		bl	__aeabi_d2lz
+ 460              	.LVL40:
+ 461 0024 8246     		mov	r10, r0
+ 462 0026 8946     		mov	r9, r1
+ 463              	.LVL41:
+  73:Core/Src/common.c **** 
+  74:Core/Src/common.c ****     // 3. Extract the fractional part
+  75:Core/Src/common.c ****     double fpart = n - (double)ipart;
+ 464              		.loc 1 75 5 is_stmt 1 view .LVU98
+ 465              		.loc 1 75 24 is_stmt 0 view .LVU99
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 11
+
+
+ 466 0028 FFF7FEFF 		bl	__aeabi_l2d
+ 467              	.LVL42:
+ 468              		.loc 1 75 24 view .LVU100
+ 469 002c 0246     		mov	r2, r0
+ 470 002e 0B46     		mov	r3, r1
+ 471              		.loc 1 75 12 view .LVU101
+ 472 0030 3046     		mov	r0, r6
+ 473 0032 3946     		mov	r1, r7
+ 474 0034 FFF7FEFF 		bl	__aeabi_dsub
+ 475              	.LVL43:
+ 476 0038 0646     		mov	r6, r0
+ 477              	.LVL44:
+ 478              		.loc 1 75 12 view .LVU102
+ 479 003a 0F46     		mov	r7, r1
+ 480              	.LVL45:
+  76:Core/Src/common.c **** 
+  77:Core/Src/common.c ****     // 4. Convert integer part to string
+  78:Core/Src/common.c ****     int intLen = intToStr(ipart, res + i, 0);
+ 481              		.loc 1 78 5 is_stmt 1 view .LVU103
+ 482              		.loc 1 78 18 is_stmt 0 view .LVU104
+ 483 003c 0023     		movs	r3, #0
+ 484 003e 05EB0802 		add	r2, r5, r8
+ 485 0042 5046     		mov	r0, r10
+ 486 0044 4946     		mov	r1, r9
+ 487 0046 FFF7FEFF 		bl	intToStr
+ 488              	.LVL46:
+  79:Core/Src/common.c ****     i += intLen;
+ 489              		.loc 1 79 5 is_stmt 1 view .LVU105
+ 490              		.loc 1 79 7 is_stmt 0 view .LVU106
+ 491 004a 4044     		add	r0, r0, r8
+ 492              	.LVL47:
+  80:Core/Src/common.c **** 
+  81:Core/Src/common.c ****     // 5. Convert fractional part if decimal places are requested
+  82:Core/Src/common.c ****     if (afterpoint > 0) {
+ 493              		.loc 1 82 5 is_stmt 1 view .LVU107
+ 494              		.loc 1 82 8 is_stmt 0 view .LVU108
+ 495 004c 002C     		cmp	r4, #0
+ 496 004e 2EDD     		ble	.L25
+ 497              	.LBB4:
+  83:Core/Src/common.c ****         res[i++] = '.';
+ 498              		.loc 1 83 9 is_stmt 1 view .LVU109
+ 499              		.loc 1 83 14 is_stmt 0 view .LVU110
+ 500 0050 00F10108 		add	r8, r0, #1
+ 501              	.LVL48:
+ 502              		.loc 1 83 18 view .LVU111
+ 503 0054 2E23     		movs	r3, #46
+ 504 0056 2B54     		strb	r3, [r5, r0]
+  84:Core/Src/common.c **** 
+  85:Core/Src/common.c ****         // Multiply fractional part by 10^afterpoint
+  86:Core/Src/common.c ****         long long multiplier = 1;
+ 505              		.loc 1 86 9 is_stmt 1 view .LVU112
+ 506              	.LVL49:
+  87:Core/Src/common.c ****         for (int j = 0; j < afterpoint; j++) {
+ 507              		.loc 1 87 9 view .LVU113
+ 508              	.LBB5:
+ 509              		.loc 1 87 14 view .LVU114
+ 510              		.loc 1 87 18 is_stmt 0 view .LVU115
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 12
+
+
+ 511 0058 4FF0000C 		mov	ip, #0
+ 512              	.LBE5:
+  86:Core/Src/common.c ****         for (int j = 0; j < afterpoint; j++) {
+ 513              		.loc 1 86 19 view .LVU116
+ 514 005c 0120     		movs	r0, #1
+ 515 005e 6146     		mov	r1, ip
+ 516              	.LBB6:
+ 517              		.loc 1 87 9 view .LVU117
+ 518 0060 12E0     		b	.L29
+ 519              	.LVL50:
+ 520              	.L35:
+ 521              		.loc 1 87 9 view .LVU118
+ 522              	.LBE6:
+ 523              	.LBE4:
+  67:Core/Src/common.c ****         n = -n;
+ 524              		.loc 1 67 9 is_stmt 1 view .LVU119
+  67:Core/Src/common.c ****         n = -n;
+ 525              		.loc 1 67 18 is_stmt 0 view .LVU120
+ 526 0062 2D23     		movs	r3, #45
+ 527 0064 2B70     		strb	r3, [r5]
+  68:Core/Src/common.c ****     }
+ 528              		.loc 1 68 9 is_stmt 1 view .LVU121
+  68:Core/Src/common.c ****     }
+ 529              		.loc 1 68 11 is_stmt 0 view .LVU122
+ 530 0066 07F10043 		add	r3, r7, #-2147483648
+ 531 006a 1F46     		mov	r7, r3
+ 532              	.LVL51:
+  67:Core/Src/common.c ****         n = -n;
+ 533              		.loc 1 67 14 view .LVU123
+ 534 006c 4FF00108 		mov	r8, #1
+ 535 0070 D4E7     		b	.L26
+ 536              	.LVL52:
+ 537              	.L30:
+ 538              	.LBB8:
+ 539              	.LBB7:
+  88:Core/Src/common.c ****             multiplier *= 10;
+ 540              		.loc 1 88 13 is_stmt 1 view .LVU124
+ 541              		.loc 1 88 24 is_stmt 0 view .LVU125
+ 542 0072 8B00     		lsls	r3, r1, #2
+ 543 0074 43EA9073 		orr	r3, r3, r0, lsr #30
+ 544 0078 8200     		lsls	r2, r0, #2
+ 545 007a 1018     		adds	r0, r2, r0
+ 546              	.LVL53:
+ 547              		.loc 1 88 24 view .LVU126
+ 548 007c 41EB0301 		adc	r1, r1, r3
+ 549 0080 0018     		adds	r0, r0, r0
+ 550 0082 4941     		adcs	r1, r1, r1
+ 551              	.LVL54:
+  87:Core/Src/common.c ****             multiplier *= 10;
+ 552              		.loc 1 87 42 is_stmt 1 discriminator 3 view .LVU127
+ 553 0084 0CF1010C 		add	ip, ip, #1
+ 554              	.LVL55:
+ 555              	.L29:
+  87:Core/Src/common.c ****             multiplier *= 10;
+ 556              		.loc 1 87 27 discriminator 1 view .LVU128
+ 557 0088 A445     		cmp	ip, r4
+ 558 008a F2DB     		blt	.L30
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 13
+
+
+ 559              	.LBE7:
+  89:Core/Src/common.c ****         }
+  90:Core/Src/common.c **** 
+  91:Core/Src/common.c ****         // Add 0.5 for standard rounding
+  92:Core/Src/common.c ****         long long fpartInt = (long long)(fpart * multiplier + 0.5);
+ 560              		.loc 1 92 9 view .LVU129
+ 561              		.loc 1 92 48 is_stmt 0 view .LVU130
+ 562 008c FFF7FEFF 		bl	__aeabi_l2d
+ 563              	.LVL56:
+ 564              		.loc 1 92 48 view .LVU131
+ 565 0090 3246     		mov	r2, r6
+ 566 0092 3B46     		mov	r3, r7
+ 567 0094 FFF7FEFF 		bl	__aeabi_dmul
+ 568              	.LVL57:
+ 569              		.loc 1 92 61 view .LVU132
+ 570 0098 0022     		movs	r2, #0
+ 571 009a 064B     		ldr	r3, .L36
+ 572 009c FFF7FEFF 		bl	__aeabi_dadd
+ 573              	.LVL58:
+ 574              		.loc 1 92 19 view .LVU133
+ 575 00a0 FFF7FEFF 		bl	__aeabi_d2lz
+ 576              	.LVL59:
+  93:Core/Src/common.c **** 
+  94:Core/Src/common.c ****         // Convert fractional integer to string (padded with leading zeros)
+  95:Core/Src/common.c ****         intToStr(fpartInt, res + i, afterpoint);
+ 577              		.loc 1 95 9 is_stmt 1 view .LVU134
+ 578 00a4 2346     		mov	r3, r4
+ 579 00a6 05EB0802 		add	r2, r5, r8
+ 580 00aa FFF7FEFF 		bl	intToStr
+ 581              	.LVL60:
+ 582              	.L25:
+ 583              		.loc 1 95 9 is_stmt 0 view .LVU135
+ 584              	.LBE8:
+  96:Core/Src/common.c ****     }
+  97:Core/Src/common.c **** }...
+ 585              		.loc 1 97 1 view .LVU136
+ 586 00ae BDE8F087 		pop	{r4, r5, r6, r7, r8, r9, r10, pc}
+ 587              	.LVL61:
+ 588              	.L37:
+ 589              		.loc 1 97 1 view .LVU137
+ 590 00b2 00BF     		.align	2
+ 591              	.L36:
+ 592 00b4 0000E03F 		.word	1071644672
+ 593              		.cfi_endproc
+ 594              	.LFE459:
+ 596              		.text
+ 597              	.Letext0:
+ 598              		.file 2 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/_defa
+ 599              		.file 3 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/sys/_stdint.h
+ 600              		.file 4 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4r5xx.h"
+ 601              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
+ 602              		.file 6 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h"
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s 			page 14
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 common.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:21     .text.make_mask_u8:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:27     .text.make_mask_u8:00000000 make_mask_u8
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:63     .text.make_mask_u32:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:69     .text.make_mask_u32:00000000 make_mask_u32
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:101    .text.get_bit_flag:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:107    .text.get_bit_flag:00000000 get_bit_flag
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:126    .text.toggle_and_wait:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:132    .text.toggle_and_wait:00000000 toggle_and_wait
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccvvUGGv.s:181    .text.toggle_and_wait:0000002c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:21     .text.reverse:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:26     .text.reverse:00000000 reverse
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:78     .text.intToStr:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:83     .text.intToStr:00000000 intToStr
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:237    .text.intToStr:00000108 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:242    .text.make_mask_u8:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:248    .text.make_mask_u8:00000000 make_mask_u8
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:284    .text.make_mask_u32:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:290    .text.make_mask_u32:00000000 make_mask_u32
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:322    .text.get_bit_flag:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:328    .text.get_bit_flag:00000000 get_bit_flag
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:347    .text.toggle_and_wait:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:353    .text.toggle_and_wait:00000000 toggle_and_wait
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:402    .text.toggle_and_wait:0000002c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:408    .text.doubleToStr:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:414    .text.doubleToStr:00000000 doubleToStr
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccpZrXo2.s:592    .text.doubleToStr:000000b4 $d
 
 UNDEFINED SYMBOLS
 HAL_GPIO_TogglePin
+__aeabi_dcmplt
+__aeabi_d2lz
+__aeabi_l2d
+__aeabi_dsub
+__aeabi_dmul
+__aeabi_dadd

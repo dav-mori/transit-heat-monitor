@@ -1,7 +1,105 @@
 #include "oled.h"
 
+#define X_AXIS_LEN 50
+#define Y_AXIS_LEN 40
+#define DOUBLE_BUFFER 15
+#define SMALL_BUFFER 2
+#define LARGE_BUFFER 5
+#define X_AXIS_INCREMENT 5 // gives 10 values
+#define X_AXIS_INCREMENT_MARK_SIZE 1
+
+#define DATA_LEN 10
+
+static void draw_axis(void) {
+    ssd1306_SetCursor(0, 0);
+    ssd1306_WriteString("WGBT(C)", Font_6x8, White);
+    ssd1306_Line(10, 10, 10, 10 + Y_AXIS_LEN, White);
+    
+    ssd1306_SetCursor(10 + X_AXIS_LEN + SMALL_BUFFER, 10 + Y_AXIS_LEN - LARGE_BUFFER);
+    ssd1306_WriteString("Time(s)", Font_6x8, White);
+    ssd1306_Line(10, 10 + Y_AXIS_LEN, 10 + X_AXIS_LEN, 10 + Y_AXIS_LEN, White);
+
+    // X-axis marks
+    for (size_t i = 1; i < (X_AXIS_LEN / X_AXIS_INCREMENT) + 1; i++) {
+        ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+             10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN + X_AXIS_INCREMENT_MARK_SIZE, White);
+    }
+}
+
+static void draw_average_label(void) {
+    ssd1306_SetCursor(10 + Y_AXIS_LEN, 0);
+    ssd1306_WriteString("Average(C):", Font_7x10, White);
+}
+
+static void draw_average(double wgbt_average) {
+    char* data_str = malloc(32 * sizeof(char));
+    doubleToStr(wgbt_average, data_str, 1);
+    ssd1306_SetCursor(10 + Y_AXIS_LEN + DOUBLE_BUFFER, DOUBLE_BUFFER);
+    ssd1306_WriteString(data_str, Font_11x18, White);
+}
+
+/* Note that the data must fall between
+    Bottom left corner: (10, 50) and 
+    Top right corner: (60, 10) */
 void oled_init(void) {
     ssd1306_Init();
-    ssd1306_Fill(White);
+    ssd1306_Fill(Black);
+    
+    draw_axis();
+    draw_average_label();
+
+    ssd1306_UpdateScreen();
+}
+
+void plot_data(double* data, uint8_t len) {
+    if (len != DATA_LEN) {
+        return;
+    }
+
+    // find the lowest and the highest value in the data segment
+
+    double low = DBL_MAX;
+    double high = -DBL_MAX;
+    for (size_t i = 0; i < len; i++) {
+        if (low > data[i]) {
+            low = data[i];
+        }
+
+        if (high < data[i]) {
+            high = data[i];
+        }
+    }
+
+    // Note that I used to have like 40 if/else statements and asked AI about how I coudl simplify my code since it was super repetitive
+
+    // create buckets for the data values
+    double increment = (high - low) / (double)Y_AXIS_LEN;
+
+    double count = 0.0;
+
+    for (size_t i = 0; i < len; i++) {
+        const int NUM_INCREMENTS = 40;
+        int x = 10 + (i + 1) * X_AXIS_INCREMENT;
+        
+        count += data[i];
+
+        for (size_t k = 0; k < NUM_INCREMENTS; k++) {
+            float bin_min = low + k * increment;
+            float bin_max = low + (k + 1) * increment;
+
+            if ((data[i] >= bin_min) && (data[i] <= bin_max)) {
+                uint8_t y = 10 + Y_AXIS_LEN - k;
+                ssd1306_DrawPixel(x, y, White);
+                break;
+            }
+        }
+    }
+
+    double average = count / ((double) len);
+
+    draw_average(average);
+
+    ssd1306_DrawPixel(50, 50, White);
+
     ssd1306_UpdateScreen();
 }
