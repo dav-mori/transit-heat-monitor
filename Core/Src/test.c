@@ -1,5 +1,30 @@
 #include "test.h"
 
+void test_simulate_stream_data(double* data) {
+    double min = 20.0;
+    double max = 22.0;
+    size_t idx = 0;
+
+#define NUM_SAMPLES (10)
+
+    for(;;) {
+        data[idx] = get_random_double(min, max);
+        idx = (idx + 1) % NUM_SAMPLES;
+        osDelay(1000);
+    }
+}
+
+void test_oled_data_display(double* data, UART_HandleTypeDef* hlpuart1) {
+#define NUM_SAMPLES (10)
+
+    oled_init();
+
+    for(;;) {
+        plot_data(data, NUM_SAMPLES);
+        osDelay(1000);
+    }
+}
+
 void test_oled_screen(void) {
     oled_init();
 

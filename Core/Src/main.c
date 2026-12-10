@@ -733,7 +733,7 @@ static void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 4 */
-
+double test_data[10] = {0.0};
 /* USER CODE END 4 */
 
 /* USER CODE BEGIN Header_start_task_1 */
@@ -745,7 +745,9 @@ static void MX_GPIO_Init(void)
 /* USER CODE END Header_start_task_1 */
 void start_task_1(void *argument)
 {
-  test_oled_screen();
+  test_simulate_stream_data(test_data);
+
+  // test_oled_screen();
   // test_interrupt_read_data_task_1();
 
   // hello_world(&hlpuart1);
@@ -760,6 +762,7 @@ void start_task_1(void *argument)
 /* USER CODE END Header_start_task_2 */
 void start_task_2(void *argument)
 {
+  test_oled_data_display(test_data, &hlpuart1);
   // test_print_bme_queue_data_task_2(&hlpuart1);
 
   // blinky();

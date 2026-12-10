@@ -95,3 +95,9 @@ void doubleToStr(double n, char* res, int afterpoint) {
         intToStr(fpartInt, res + i, afterpoint);
     }
 }
+
+// looked up how to get random numbers for testing
+double get_random_double(double min, double max) {
+    double scale = rand() / (double) RAND_MAX; // Normalized between 0.0 and 1.0
+    return min + scale * (max - min);          // Scaled to [min, max]
+}

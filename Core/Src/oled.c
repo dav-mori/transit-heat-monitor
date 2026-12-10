@@ -85,9 +85,12 @@ void plot_data(double* data, uint8_t len) {
 
         for (size_t k = 0; k < NUM_INCREMENTS; k++) {
             float bin_min = low + k * increment;
-            float bin_max = low + (k + 1) * increment;
+            float bin_max = low + (k + 1) * increment;            
 
             if ((data[i] >= bin_min) && (data[i] <= bin_max)) {
+                // draw a rectangle that's black to reset the data point
+                ssd1306_DrawRectangle(x, 10, x, 10 + Y_AXIS_LEN, Black);
+
                 uint8_t y = 10 + Y_AXIS_LEN - k;
                 ssd1306_DrawPixel(x, y, White);
                 break;

@@ -30,4 +30,6 @@ void toggle_and_wait(void);
 
 void doubleToStr(double n, char* res, int afterpoint);
 
+double get_random_double(double min, double max);
+
 #endif

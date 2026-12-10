@@ -11,6 +11,8 @@
 
 /* OLED TESTS */
 void test_oled_screen(void);
+void test_oled_data_display(double* data, UART_HandleTypeDef* hlpuart1);
+void test_simulate_stream_data(double* data);
 
 /* BME TESTS */
 void test_interrupt_read_data_task_1(void);
