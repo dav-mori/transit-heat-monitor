@@ -7,6 +7,7 @@
 #include "cmsis_os.h"
 
 #define BME_QUEUE_SIZE (64)
+#define BME_READ_FLAG (1U << 0)
 
 typedef struct {
     uint32_t temp_celcius;

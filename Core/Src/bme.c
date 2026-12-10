@@ -2,6 +2,7 @@
 #include "common.h"
 
 // debugging
+#include "print.h"
 
 #define RES_HEAT_RANGE_OFFSET (4)
 #define RES_HEAT_RANGE_BITMASK (3U << RES_HEAT_RANGE_OFFSET)
@@ -426,8 +427,6 @@ bool read_data(I2C_HandleTypeDef *hi2c1, bme_data_s* data) {
 #define GAS_BYTE_INDEX_START            (15)
 
     trigger_forced_mode_measurement(hi2c1);
-
-    HAL_Delay(200);
 
     // check that you can read data
     uint8_t* bme_data = malloc(I2C_BME_DATA_BURST_READ);

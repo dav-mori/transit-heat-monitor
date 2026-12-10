@@ -16,7 +16,8 @@ static bool humid_legit(uint32_t humid_percent) {
 }
 
 static bool temp_legit(uint32_t temp_celcius) {
-    return true;
+    return ((temp_celcius >= TEMP_LOW_BOUND) && (temp_celcius <= MAX_VALUE)) && 
+           ((temp_celcius >= 0) && (temp_celcius <= TEMP_TOP_BOUND));
 }
 
 static bool pressure_legit(uint32_t pressure_pascals) {
