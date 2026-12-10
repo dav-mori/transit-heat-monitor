@@ -6,7 +6,6 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <math.h>
-#include "stdbool.h"
 
 #define FOUR_BYTE         (32)
 #define THREE_BYTE        (24)
@@ -28,5 +27,9 @@ uint32_t make_mask_u32(unsigned bit_start, unsigned bit_end);
 bool get_bit_flag(unsigned bit_index, uint8_t value);
 
 void toggle_and_wait(void);
+
+void doubleToStr(double n, char* res, int afterpoint);
+
+double get_random_double(double min, double max);
 
 #endif
