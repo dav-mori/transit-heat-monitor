@@ -94,7 +94,7 @@ void start_task_2(void *argument);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+volatile bool imax_on = false;
 /* USER CODE END 0 */
 
 /**
@@ -560,6 +560,12 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Alternate = GPIO_AF13_SAI1;
   HAL_GPIO_Init(GPIOE, &GPIO_InitStruct);
 
+  /*Configure GPIO pin : PC13 */
+  GPIO_InitStruct.Pin = GPIO_PIN_13;
+  GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
+
   /*Configure GPIO pins : PF0 PF1 PF2 */
   GPIO_InitStruct.Pin = GPIO_PIN_0|GPIO_PIN_1|GPIO_PIN_2;
   GPIO_InitStruct.Mode = GPIO_MODE_AF_OD;
@@ -727,6 +733,10 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Alternate = GPIO_AF2_TIM4;
   HAL_GPIO_Init(GPIOE, &GPIO_InitStruct);
 
+  /* EXTI interrupt init*/
+  HAL_NVIC_SetPriority(EXTI15_10_IRQn, 5, 0);
+  HAL_NVIC_EnableIRQ(EXTI15_10_IRQn);
+
   /* USER CODE BEGIN MX_GPIO_Init_2 */
 
   /* USER CODE END MX_GPIO_Init_2 */
@@ -734,6 +744,14 @@ static void MX_GPIO_Init(void)
 
 /* USER CODE BEGIN 4 */
 double test_data[10] = {0.0};
+
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
+{
+  if (GPIO_Pin == GPIO_PIN_13)
+  {
+    imax_on = !imax_on; // asked AI about reviewing handlers
+  }
+}
 /* USER CODE END 4 */
 
 /* USER CODE BEGIN Header_start_task_1 */
@@ -745,12 +763,13 @@ double test_data[10] = {0.0};
 /* USER CODE END Header_start_task_1 */
 void start_task_1(void *argument)
 {
-  test_simulate_stream_data(test_data);
-
-  // test_oled_screen();
-  // test_interrupt_read_data_task_1();
-
-  // hello_world(&hlpuart1);
+  /* USER CODE BEGIN 5 */
+  /* Infinite loop */
+  for(;;)
+  {
+    osDelay(1);
+  }
+  /* USER CODE END 5 */
 }
 
 /* USER CODE BEGIN Header_start_task_2 */
@@ -762,10 +781,13 @@ void start_task_1(void *argument)
 /* USER CODE END Header_start_task_2 */
 void start_task_2(void *argument)
 {
-  test_oled_data_display(test_data, &hlpuart1);
-  // test_print_bme_queue_data_task_2(&hlpuart1);
-
-  // blinky();
+  /* USER CODE BEGIN start_task_2 */
+  /* Infinite loop */
+  for(;;)
+  {
+    osDelay(1);
+  }
+  /* USER CODE END start_task_2 */
 }
 
 /**

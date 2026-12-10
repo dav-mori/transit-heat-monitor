@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
   28:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @{
   29:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   */
   30:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 2
 
 
   31:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** /** @defgroup RCCEx RCCEx
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
   85:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** /* Exported functions --------------------------------------------------------*/
   86:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
   87:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** /** @defgroup RCCEx_Exported_Functions RCCEx Exported Functions
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 3
 
 
   88:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @{
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  142:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   *            @arg @ref RCC_PERIPHCLK_SAI1  SAI1 peripheral clock (only for devices with SAI1)
  143:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   @if STM32L486xx
  144:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   *            @arg @ref RCC_PERIPHCLK_SAI2  SAI2 peripheral clock (only for devices with SAI2)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 4
 
 
  145:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   @endif
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  199:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  200:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Check the parameters */
  201:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   assert_param(IS_RCC_PERIPHCLOCK(PeriphClkInit->PeriphClockSelection));
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 5
 
 
  202:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  256:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     else
  257:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  258:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       /* set overall return value */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 6
 
 
  259:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       status = ret;
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  313:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       status = ret;
  314:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     }
  315:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 7
 
 
  316:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* SAI2 */
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  370:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         /* Wait till LSE is ready */
  371:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         while(READ_BIT(RCC->BDCR, RCC_BDCR_LSERDY) == 0U)
  372:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 8
 
 
  373:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           if((HAL_GetTick() - tickstart) > RCC_LSE_TIMEOUT_VALUE)
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  427:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /*-------------------------- USART3 clock source configuration -------------------*/
  428:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   if(((PeriphClkInit->PeriphClockSelection) & RCC_PERIPHCLK_USART3) == RCC_PERIPHCLK_USART3)
  429:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 9
 
 
  430:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     /* Check the parameters */
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  484:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /*-------------------------- LPTIM2 clock source configuration -------------------*/
  485:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   if(((PeriphClkInit->PeriphClockSelection) & RCC_PERIPHCLK_LPTIM2) == (RCC_PERIPHCLK_LPTIM2))
  486:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 10
 
 
  487:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     assert_param(IS_RCC_LPTIM2CLK(PeriphClkInit->Lptim2ClockSelection));
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  541:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /*-------------------------- USB clock source configuration ----------------------*/
  542:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   if(((PeriphClkInit->PeriphClockSelection) & RCC_PERIPHCLK_USB) == (RCC_PERIPHCLK_USB))
  543:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 11
 
 
  544:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     assert_param(IS_RCC_USBCLKSOURCE(PeriphClkInit->UsbClockSelection));
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  598:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
  599:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         /* set overall return value */
  600:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         status = ret;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 12
 
 
  601:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  655:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       ret = RCCEx_PLLSAI1_Config(&(PeriphClkInit->PLLSAI1), DIVIDER_R_UPDATE);
  656:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  657:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       if(ret != HAL_OK)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 13
 
 
  658:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  712:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   }
  713:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  714:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(STM32L4P5xx) || defined(STM32L4Q5xx) || defined(STM32L4R5xx) || defined(STM32L4R7xx) ||
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 14
 
 
  715:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /*-------------------------- DFSDM1 audio clock source configuration -------------*/
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  769:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* LTDC */
  770:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  771:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(DSI)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 15
 
 
  772:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -898,7 +898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  826:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @retval None
  827:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   */
  828:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** void HAL_RCCEx_GetPeriphCLKConfig(RCC_PeriphCLKInitTypeDef  *PeriphClkInit)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 16
 
 
  829:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** {
@@ -958,7 +958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  883:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****                                         RCC_PERIPHCLK_LPUART1 | RCC_PERIPHCLK_I2C1   | RCC_PERIPHCL
  884:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****                                         RCC_PERIPHCLK_LPTIM1  | RCC_PERIPHCLK_LPTIM2 | RCC_PERIPHCL
  885:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****                                         RCC_PERIPHCLK_SDMMC1  | RCC_PERIPHCLK_RNG    | RCC_PERIPHCL
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 17
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 17
 
 
  886:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****                                         RCC_PERIPHCLK_RTC ;
@@ -1018,7 +1018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  940:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   PeriphClkInit->PLLSAI1.PLLSAI1N = READ_BIT(RCC->PLLSAI1CFGR, RCC_PLLSAI1CFGR_PLLSAI1N) >> RCC_PLL
  941:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   PeriphClkInit->PLLSAI1.PLLSAI1P = ((READ_BIT(RCC->PLLSAI1CFGR, RCC_PLLSAI1CFGR_PLLSAI1P) >> RCC_P
  942:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   PeriphClkInit->PLLSAI1.PLLSAI1Q = ((READ_BIT(RCC->PLLSAI1CFGR, RCC_PLLSAI1CFGR_PLLSAI1Q) >> RCC_P
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 18
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 18
 
 
  943:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   PeriphClkInit->PLLSAI1.PLLSAI1R = ((READ_BIT(RCC->PLLSAI1CFGR, RCC_PLLSAI1CFGR_PLLSAI1R) >> RCC_P
@@ -1078,7 +1078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  997:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Get the I2C3 clock source -----------------------------------------------*/
  998:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   PeriphClkInit->I2c3ClockSelection    = __HAL_RCC_GET_I2C3_SOURCE();
  999:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 19
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 19
 
 
 1000:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(I2C4)
@@ -1138,7 +1138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1054:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* STM32L4R5xx || STM32L4R7xx || STM32L4R9xx || STM32L4S5xx || STM32L4S7xx || STM32L4S9xx */
 1055:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* DFSDM1_Filter0 */
 1056:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 20
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 20
 
 
 1057:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(LTDC)
@@ -1198,7 +1198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1111:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   @endif
 1112:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   @if STM32L4S9xx
 1113:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   *            @arg @ref RCC_PERIPHCLK_SAI2  SAI2 peripheral clock (only for devices with SAI2)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 21
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 21
 
 
 1114:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   @endif
@@ -1258,7 +1258,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1168:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     srcclk = __HAL_RCC_GET_RTC_SOURCE();
 1169:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 1170:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     switch(srcclk)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 22
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 22
 
 
 1171:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
@@ -1318,7 +1318,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1225:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       break;
 1226:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     case RCC_PLLSOURCE_HSI:   /* HSI ? */
 1227:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       if(HAL_IS_BIT_SET(RCC->CR, RCC_CR_HSIRDY))
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 23
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 23
 
 
 1228:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
@@ -1378,7 +1378,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1282:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* SDMMC1 && !RCC_CCIPR2_SDMMCSEL */
 1283:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
 1284:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         srcclk = READ_BIT(RCC->CCIPR, RCC_CCIPR_CLK48SEL);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 24
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 24
 
 
 1285:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -1438,7 +1438,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1339:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
 1340:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         } /* switch(srcclk) */
 1341:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         break;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 25
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 25
 
 
 1342:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
@@ -1498,7 +1498,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1396:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****               frequency = (pllvco / (((READ_BIT(RCC->PLLCFGR, RCC_PLLCFGR_PLLQ) >> RCC_PLLCFGR_PLLQ
 1397:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****             }
 1398:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 26
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 26
 
 
 1399:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
@@ -1558,7 +1558,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1453:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         default:
 1454:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           /* No clock source, frequency default init at 0 */
 1455:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 27
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 27
 
 
 1456:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         }
@@ -1618,7 +1618,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1510:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           if(HAL_IS_BIT_SET(RCC->CR, RCC_CR_HSIRDY))
 1511:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
 1512:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****             frequency = HSI_VALUE;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 28
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 28
 
 
 1513:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
@@ -1678,7 +1678,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1567:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 1568:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(UART5)
 1569:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 29
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 29
 
 
 1570:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     case RCC_PERIPHCLK_UART5:
@@ -1738,7 +1738,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1624:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         case RCC_LPUART1CLKSOURCE_LSE:
 1625:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           if(HAL_IS_BIT_SET(RCC->BDCR, RCC_BDCR_LSERDY))
 1626:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 30
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 30
 
 
 1627:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****             frequency = LSE_VALUE;
@@ -1798,7 +1798,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1681:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
 1682:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* STM32L471xx || STM32L475xx || STM32L476xx || STM32L485xx || STM32L486xx || STM32L496xx ||
 1683:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         default:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 31
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 31
 
 
 1684:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           /* No clock source, frequency default init at 0 */
@@ -1858,7 +1858,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1738:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         }
 1739:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 1740:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         break;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 32
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 32
 
 
 1741:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
@@ -1918,7 +1918,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1795:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         default:
 1796:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           /* No clock source, frequency default init at 0 */
 1797:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 33
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 33
 
 
 1798:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         }
@@ -1978,7 +1978,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1852:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
 1853:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         default:
 1854:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           /* No clock source, frequency default init at 0 */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 34
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 34
 
 
 1855:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
@@ -2038,7 +2038,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1909:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
 1910:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         /* Get the current LPTIM2 source */
 1911:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****        srcclk = __HAL_RCC_GET_LPTIM2_SOURCE();
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 35
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 35
 
 
 1912:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -2098,7 +2098,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1966:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           if(HAL_IS_BIT_SET(RCC->CR, RCC_CR_HSIRDY))
 1967:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
 1968:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****             frequency = HSI_VALUE;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 36
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 36
 
 
 1969:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
@@ -2158,7 +2158,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2023:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     default:
 2024:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       break;
 2025:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 37
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 37
 
 
 2026:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   }
@@ -2218,7 +2218,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2080:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
 2081:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     if((HAL_GetTick() - tickstart) > PLLSAI1_TIMEOUT_VALUE)
 2082:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 38
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 38
 
 
 2083:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       status = HAL_TIMEOUT;
@@ -2278,7 +2278,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2137:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Wait till PLLSAI1 is ready */
 2138:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   while(READ_BIT(RCC->CR, RCC_CR_PLLSAI1RDY) != 0U)
 2139:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 39
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 39
 
 
 2140:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     if((HAL_GetTick() - tickstart) > PLLSAI1_TIMEOUT_VALUE)
@@ -2338,7 +2338,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2194:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 2195:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Get Start Tick*/
 2196:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   tickstart = HAL_GetTick();
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 40
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 40
 
 
 2197:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -2398,7 +2398,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2251:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @brief  Disable PLLISAI2.
 2252:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @retval HAL status
 2253:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 41
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 41
 
 
 2254:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** HAL_StatusTypeDef HAL_RCCEx_DisablePLLSAI2(void)
@@ -2458,7 +2458,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2308:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** }
 2309:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 2310:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** /**
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 42
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 42
 
 
 2311:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @brief  Configure the MSI range after standby mode.
@@ -2518,7 +2518,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2365:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 2366:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Enable IT on EXTI Line 19 */
 2367:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   __HAL_RCC_LSECSS_EXTI_ENABLE_IT();
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 43
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 43
 
 
 2368:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   __HAL_RCC_LSECSS_EXTI_ENABLE_RISING_EDGE();
@@ -2578,7 +2578,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2422:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
 2423:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   GPIO_InitStruct.Pull = GPIO_NOPULL;
 2424:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   HAL_GPIO_Init(LSCO_GPIO_PORT, &GPIO_InitStruct);
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 44
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 44
 
 
 2425:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -2638,7 +2638,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2479:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   }
 2480:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   if(pwrclkchanged == SET)
 2481:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 45
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 45
 
 
 2482:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     __HAL_RCC_PWR_CLK_DISABLE();
@@ -2698,7 +2698,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2536:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****  ===============================================================================
 2537:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     [..]
 2538:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       For devices with Clock Recovery System feature (CRS), RCC Extension HAL driver can be used as
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 46
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 46
 
 
 2539:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -2758,7 +2758,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2593:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 2594:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** /**
 2595:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @brief  Start automatic synchronization for polling mode
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 47
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 47
 
 
 2596:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @param  pInit Pointer on RCC_CRSInitTypeDef structure
@@ -2818,7 +2818,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2650:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @retval None
 2651:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   */
 2652:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** void HAL_RCCEx_CRSGetSynchronizationInfo(RCC_CRSSynchroInfoTypeDef *pSynchroInfo)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 48
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 48
 
 
 2653:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** {
@@ -2878,7 +2878,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2707:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       crsstatus |= RCC_CRS_SYNCOK;
 2708:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 2709:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       /* Clear CRS SYNC event OK bit */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 49
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 49
 
 
 2710:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       __HAL_RCC_CRS_CLEAR_FLAG(RCC_CRS_FLAG_SYNCOK);
@@ -2938,7 +2938,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2764:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** /**
 2765:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @brief Handle the Clock Recovery System interrupt request.
 2766:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @retval None
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 50
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 50
 
 
 2767:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   */
@@ -2998,7 +2998,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2821:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       WRITE_REG(CRS->ICR, CRS_ICR_ERRC);
 2822:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 2823:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       /* user error callback */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 51
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 51
 
 
 2824:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       HAL_RCCEx_CRS_ErrorCallback(crserror);
@@ -3058,7 +3058,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2878:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****    */
 2879:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** }
 2880:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 52
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 52
 
 
 2881:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** /**
@@ -3118,7 +3118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2935:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   else
 2936:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
 2937:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     /* Check PLLSAI1 clock source availability */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 53
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 53
 
 
 2938:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     switch(PllSai1->PLLSAI1Source)
@@ -3178,7 +3178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2992:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         break;
 2993:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
 2994:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 54
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 54
 
 
 2995:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -3238,7 +3238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3049:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****                    (((PllSai1->PLLSAI1Q >> 1U) - 1U) << RCC_PLLSAI1CFGR_PLLSAI1Q_Pos));
 3050:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* RCC_PLLSAI1M_DIV_1_16_SUPPORT */
 3051:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 55
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 55
 
 
 3052:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       else
@@ -3298,7 +3298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3106:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @param  Divider  divider parameter to be updated
 3107:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   *
 3108:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   * @note   PLLSAI2 is temporary disable to apply new parameters
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 56
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 56
 
 
 3109:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   *
@@ -3358,7 +3358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3163:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         }
 3164:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
 3165:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       break;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 57
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 57
 
 
 3166:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     default:
@@ -3418,7 +3418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3220:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****                    ((PllSai2->PLLSAI2M - 1U) << RCC_PLLSAI2CFGR_PLLSAI2M_Pos));
 3221:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* RCC_PLLSAI2P_DIV_2_31_SUPPORT */
 3222:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 58
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 58
 
 
 3223:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #else
@@ -3478,7 +3478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3277:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
 3278:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       /* Enable the PLLSAI2 again by setting PLLSAI2ON to 1*/
 3279:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       __HAL_RCC_PLLSAI2_ENABLE();
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 59
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 59
 
 
 3280:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -3538,7 +3538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3321:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     srcclk = __HAL_RCC_GET_SAI1_SOURCE();
 3322:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     if(srcclk == RCC_SAI1CLKSOURCE_PIN)
 3323:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 60
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 60
 
 
 3324:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       frequency = EXTERNAL_SAI1_CLOCK_VALUE;
@@ -3598,7 +3598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3361:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           if(READ_BIT(RCC->PLLCFGR, RCC_PLLCFGR_PLLP) != 0U)
 3362:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
 3363:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****             pllp = 17U;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 61
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 61
 
 
 3364:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
@@ -3658,7 +3658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
   89              		.loc 1 3386 14 view .LVU28
   90 0042 C2F30622 		ubfx	r2, r2, #8, #7
   91              	.LVL4:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 62
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 62
 
 
 3387:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(RCC_PLLSAI1P_DIV_2_31_SUPPORT)
@@ -3718,7 +3718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3321:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     if(srcclk == RCC_SAI1CLKSOURCE_PIN)
  129              		.loc 1 3321 12 view .LVU45
  130 0068 03F0E003 		and	r3, r3, #224
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 63
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 63
 
 
  131              	.LVL11:
@@ -3778,7 +3778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  170 0092 D868     		ldr	r0, [r3, #12]
 3350:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
  171              		.loc 1 3350 49 discriminator 1 view .LVU61
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 64
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 64
 
 
  172 0094 10F48030 		ands	r0, r0, #65536
@@ -3838,7 +3838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3363:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
  209              		.loc 1 3363 18 view .LVU79
  210 00bc 1123     		movs	r3, #17
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 65
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 65
 
 
  211              	.L7:
@@ -3898,7 +3898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3422:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         plln = READ_BIT(RCC->PLLCFGR, RCC_PLLCFGR_PLLN) >> RCC_PLLCFGR_PLLN_Pos;
 3423:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(RCC_PLLP_DIV_2_31_SUPPORT)
 3424:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         pllp = READ_BIT(RCC->PLLCFGR, RCC_PLLCFGR_PLLPDIV) >> RCC_PLLCFGR_PLLPDIV_Pos;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 66
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 66
 
 
 3425:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif
@@ -3958,7 +3958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3479:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       else if(HAL_IS_BIT_SET(RCC->CR, RCC_CR_HSIRDY))
 3480:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
 3481:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         /* HSI automatically selected as clock source if PLLs not enabled */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 67
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 67
 
 
 3482:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         frequency = HSI_VALUE;
@@ -4018,7 +4018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3527:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     else
 3528:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
 3529:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       /* No clock source, frequency default init at 0 */
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 68
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 68
 
 
 3530:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     }
@@ -4078,7 +4078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3500:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #else
  285              		.loc 1 3500 116 view .LVU106
  286 010e 0133     		adds	r3, r3, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 69
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 69
 
 
 3500:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #else
@@ -4138,7 +4138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  324              		.loc 1 3521 19 view .LVU123
  325 0132 7047     		bx	lr
  326              	.LVL40:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 70
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 70
 
 
  327              	.L21:
@@ -4198,7 +4198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  374              		.loc 1 3121 3 view .LVU132
 3122:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  375              		.loc 1 3122 3 view .LVU133
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 71
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 71
 
 
 3125:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
@@ -4258,7 +4258,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  415 0032 53D0     		beq	.L31
  416 0034 032B     		cmp	r3, #3
  417 0036 58D0     		beq	.L32
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 72
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 72
 
 
  418 0038 012B     		cmp	r3, #1
@@ -4318,7 +4318,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 3192:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  460              		.loc 1 3192 48 view .LVU161
 3192:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 73
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 73
 
 
  461              		.loc 1 3192 11 is_stmt 0 view .LVU162
@@ -4378,7 +4378,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  503              	.L39:
 3279:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  504              		.loc 1 3279 7 view .LVU175
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 74
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 74
 
 
  505 00a6 2D4A     		ldr	r2, .L55
@@ -4438,7 +4438,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  545 00d6 0B43     		orrs	r3, r3, r1
  546 00d8 5361     		str	r3, [r2, #20]
  547 00da A1E7     		b	.L29
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 75
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 75
 
 
  548              	.LVL58:
@@ -4498,7 +4498,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  588 010a 1448     		ldr	r0, .L55
  589 010c 4369     		ldr	r3, [r0, #20]
  590 010e 154A     		ldr	r2, .L55+8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 76
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 76
 
 
  591 0110 1A40     		ands	r2, r2, r3
@@ -4558,7 +4558,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  642              		.section	.text.RCCEx_PLLSAI1_Config,"ax",%progbits
  643              		.align	1
  644              		.syntax unified
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 77
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 77
 
 
  645              		.thumb
@@ -4618,7 +4618,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  686 0018 0268     		ldr	r2, [r0]
 2923:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****        ||
  687              		.loc 1 2923 7 view .LVU222
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 78
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 78
 
 
  688 001a 9342     		cmp	r3, r2
@@ -4678,7 +4678,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  729              		.loc 1 2970 7 is_stmt 0 view .LVU235
  730 004a CA68     		ldr	r2, [r1, #12]
  731 004c 22F00302 		bic	r2, r2, #3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 79
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 79
 
 
  732 0050 1343     		orrs	r3, r3, r2
@@ -4738,7 +4738,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  772 007c F5D9     		bls	.L65
 2991:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         break;
  773              		.loc 1 2991 16 view .LVU250
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 80
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 80
 
 
  774 007e 0324     		movs	r4, #3
@@ -4798,7 +4798,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  816 00b6 294B     		ldr	r3, .L85
  817 00b8 1B68     		ldr	r3, [r3]
 3078:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 81
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 81
 
 
  818              		.loc 1 3078 50 view .LVU263
@@ -4858,7 +4858,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  859 00ea 1C4A     		ldr	r2, .L85
  860 00ec 1268     		ldr	r2, [r2]
 2953:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 82
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 82
 
 
  861              		.loc 1 2953 9 view .LVU277
@@ -4918,7 +4918,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  905 0130 0369     		ldr	r3, [r0, #16]
  906 0132 0D4A     		ldr	r2, .L85+12
  907 0134 1A40     		ands	r2, r2, r3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 83
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 83
 
 
  908 0136 B168     		ldr	r1, [r6, #8]
@@ -4978,7 +4978,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  960              		.cfi_offset 8, -8
  961              		.cfi_offset 14, -4
  962 0004 82B0     		sub	sp, sp, #8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 84
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 84
 
 
  963              		.cfi_def_cfa_offset 32
@@ -5038,7 +5038,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1001              		.loc 1 211 5 is_stmt 0 view .LVU307
  1002 002a 0123     		movs	r3, #1
  1003 002c 1F46     		mov	r7, r3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 85
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 85
 
 
  1004 002e 1E46     		mov	r6, r3
@@ -5098,7 +5098,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1049 0070 0646     		mov	r6, r0
  1050              	.LVL90:
  227:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 86
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 86
 
 
  1051              		.loc 1 227 7 is_stmt 1 view .LVU317
@@ -5158,7 +5158,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1092 009e 3BB3     		cbz	r3, .L98
  1093 00a0 B3F5807F 		cmp	r3, #256
  1094 00a4 06D1     		bne	.L152
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 87
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 87
 
 
  289:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       /* SAI2 clock source config set later after clock selection check */
@@ -5218,7 +5218,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1138              	.L100:
  305:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  1139              		.loc 1 305 5 view .LVU342
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 88
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 88
 
 
  305:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
@@ -5278,7 +5278,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1180              		.loc 1 327 40 view .LVU356
  1181 010a 13F0805F 		tst	r3, #268435456
  1182 010e 52D1     		bne	.L141
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 89
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 89
 
 
  329:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       pwrclkchanged = SET;
@@ -5338,7 +5338,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  339:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  1223              		.loc 1 339 43 view .LVU371
  1224 013c 13F4807F 		tst	r3, #256
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 90
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 90
 
 
  1225 0140 06D1     		bne	.L104
@@ -5398,7 +5398,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1263 016e 1D4A     		ldr	r2, .L165
  1264 0170 D2F89030 		ldr	r3, [r2, #144]
  1265              	.LVL113:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 91
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 91
 
 
  356:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         /* RTC Clock selection can be changed only if the Backup Domain is reset */
@@ -5458,7 +5458,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  368:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  1308              		.loc 1 368 21 is_stmt 0 view .LVU400
  1309 01bc FFF7FEFF 		bl	HAL_GetTick
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 92
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 92
 
 
  1310              	.LVL118:
@@ -5518,7 +5518,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  399:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  1351              		.loc 1 399 7 is_stmt 0 view .LVU414
  1352 01ee 4346     		mov	r3, r8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 93
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 93
 
 
  1353 01f0 002B     		cmp	r3, #0
@@ -5578,7 +5578,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1393 022c 13F0040F 		tst	r3, #4
  1394 0230 08D0     		beq	.L113
  431:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 94
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 94
 
 
  1395              		.loc 1 431 5 is_stmt 1 view .LVU429
@@ -5638,7 +5638,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1436 0278 2368     		ldr	r3, [r4]
  468:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
  1437              		.loc 1 468 5 view .LVU443
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 95
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 95
 
 
  1438 027a 13F0200F 		tst	r3, #32
@@ -5698,7 +5698,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1479              		.loc 1 492 3 view .LVU456
  492:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
  1480              		.loc 1 492 21 is_stmt 0 view .LVU457
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 96
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 96
 
 
  1481 02c6 2368     		ldr	r3, [r4]
@@ -5758,7 +5758,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1522 0310 C2F88830 		str	r3, [r2, #136]
  1523              	.L121:
  528:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 97
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 97
 
 
  1524              		.loc 1 528 3 view .LVU471
@@ -5818,7 +5818,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1564              	.L123:
  575:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
  1565              		.loc 1 575 3 is_stmt 1 view .LVU486
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 98
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 98
 
 
  575:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
@@ -5878,7 +5878,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1604 039e 00F08480 		beq	.L160
  1605              	.LVL126:
  1606              	.L125:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 99
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 99
 
 
  606:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   }
@@ -5938,7 +5938,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1644 03d4 D2F88830 		ldr	r3, [r2, #136]
  1645 03d8 23F04053 		bic	r3, r3, #805306368
  1646 03dc D4F88010 		ldr	r1, [r4, #128]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 100
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 100
 
 
  1647 03e0 0B43     		orrs	r3, r3, r1
@@ -5998,7 +5998,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1687              		.loc 1 800 3 view .LVU533
  800:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
  1688              		.loc 1 800 21 is_stmt 0 view .LVU534
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 101
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 101
 
 
  1689 0428 2368     		ldr	r3, [r4]
@@ -6058,7 +6058,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1732 0464 C7E6     		b	.L101
  1733              	.LVL132:
  1734              	.L155:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 102
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 102
 
 
  401:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     }
@@ -6118,7 +6118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1778 04a6 D360     		str	r3, [r2, #12]
  1779 04a8 7BE7     		b	.L125
  1780              	.L160:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 103
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 103
 
 
  595:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -6178,7 +6178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1822 04d8 00100240 		.word	1073876992
  1823              	.LVL141:
  1824              	.L163:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 104
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 104
 
 
  655:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -6238,7 +6238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  934:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(RCC_PLLSAI1M_DIV_1_16_SUPPORT)
  1870              		.loc 1 934 42 is_stmt 0 view .LVU581
  1871 0004 5E4B     		ldr	r3, .L172+4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 105
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 105
 
 
  1872 0006 D968     		ldr	r1, [r3, #12]
@@ -6298,7 +6298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  1907 002e 1A69     		ldr	r2, [r3, #16]
  942:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   PeriphClkInit->PLLSAI1.PLLSAI1R = ((READ_BIT(RCC->PLLSAI1CFGR, RCC_PLLSAI1CFGR_PLLSAI1R) >> RCC_P
  1908              		.loc 1 942 92 view .LVU601
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 106
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 106
 
 
  1909 0030 C2F34152 		ubfx	r2, r2, #21, #2
@@ -6358,7 +6358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  957:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   PeriphClkInit->PLLSAI2.PLLSAI2P = ((READ_BIT(RCC->PLLSAI2CFGR, RCC_PLLSAI2CFGR_PLLSAI2P) >> RCC_P
  1944              		.loc 1 957 35 view .LVU621
  1945 0058 8262     		str	r2, [r0, #40]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 107
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 107
 
 
  958:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(RCC_PLLSAI2Q_DIV_SUPPORT)
@@ -6418,7 +6418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  967:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Get the USART2 clock source ---------------------------------------------*/
  1981              		.loc 1 967 42 is_stmt 0 view .LVU641
  1982 0080 D3F88820 		ldr	r2, [r3, #136]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 108
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 108
 
 
  1983 0084 02F00302 		and	r2, r2, #3
@@ -6478,7 +6478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2019 00c0 02F44052 		and	r2, r2, #12288
  990:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  2020              		.loc 1 990 40 view .LVU660
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 109
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 109
 
 
  2021 00c4 4265     		str	r2, [r0, #84]
@@ -6538,7 +6538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2057 0100 C266     		str	r2, [r0, #108]
 1018:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* SAI2 */
  2058              		.loc 1 1018 3 is_stmt 1 view .LVU679
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 110
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 110
 
 
 1018:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* SAI2 */
@@ -6598,7 +6598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2096              		.loc 1 1039 42 is_stmt 0 view .LVU696
  2097 0144 D3F88820 		ldr	r2, [r3, #136]
  2098 0148 02F04052 		and	r2, r2, #805306368
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 111
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 111
 
 
 1039:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* !STM32L412xx && !STM32L422xx */
@@ -6658,7 +6658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1155:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   uint32_t frequency = 0U;
  2143              		.loc 1 1155 1 is_stmt 1 view -0
  2144              		.cfi_startproc
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 112
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 112
 
 
  2145              		@ args = 0, pretend = 0, frame = 0
@@ -6718,7 +6718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1219:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
  2184              		.loc 1 1219 9 is_stmt 1 view .LVU725
 1219:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 113
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 113
 
 
  2185              		.loc 1 1219 33 is_stmt 0 view .LVU726
@@ -6778,7 +6778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2226 0062 10F00200 		ands	r0, r0, #2
  2227 0066 00F04E84 		beq	.L174
 1176:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 114
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 114
 
 
  2228              		.loc 1 1176 19 view .LVU740
@@ -6838,7 +6838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2270              	.L179:
 1227:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
  2271              		.loc 1 1227 7 is_stmt 1 view .LVU753
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 115
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 115
 
 
 1227:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
@@ -6898,7 +6898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2315 00e4 0228     		cmp	r0, #2
  2316 00e6 12D1     		bne	.L324
 1464:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 116
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 116
 
 
  2317              		.loc 1 1464 9 view .LVU765
@@ -6958,7 +6958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1575:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
  2359              		.loc 1 1575 9 is_stmt 1 view .LVU778
  2360 0126 B3F5007F 		cmp	r3, #512
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 117
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 117
 
 
  2361 012a 00F08382 		beq	.L245
@@ -7018,7 +7018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2404              		.loc 1 1784 11 view .LVU789
 1784:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
  2405              		.loc 1 1784 23 is_stmt 0 view .LVU790
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 118
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 118
 
 
  2406 017e FFF7FEFF 		bl	HAL_RCC_GetPCLK1Freq
@@ -7078,7 +7078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2447              		.loc 1 1884 25 view .LVU803
  2448 01c0 4FF4FA40 		mov	r0, #32000
  2449 01c4 9FE3     		b	.L174
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 119
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 119
 
 
  2450              	.LVL186:
@@ -7138,7 +7138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2493              		.loc 1 1696 9 is_stmt 1 view .LVU814
 1696:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  2494              		.loc 1 1696 18 is_stmt 0 view .LVU815
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 120
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 120
 
 
  2495 0202 244B     		ldr	r3, .L349
@@ -7198,7 +7198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2537 0248 002B     		cmp	r3, #0
  2538 024a 40F06983 		bne	.L313
 1842:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           break;
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 121
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 121
 
 
  2539              		.loc 1 1842 11 view .LVU828
@@ -7258,7 +7258,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2580 0284 0020     		movs	r0, #0
  2581              	.LVL207:
 1252:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 122
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 122
 
 
  2582              		.loc 1 1252 5 view .LVU842
@@ -7318,7 +7318,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2625 02c6 1868     		ldr	r0, [r3]
  2626              	.LVL214:
 1310:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 123
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 123
 
 
  2627              		.loc 1 1310 13 view .LVU854
@@ -7378,7 +7378,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2664 02fa 5B00     		lsls	r3, r3, #1
 1324:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****             }
  2665              		.loc 1 1324 25 view .LVU872
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 124
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 124
 
 
  2666 02fc B0FBF3F0 		udiv	r0, r0, r3
@@ -7438,7 +7438,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2706 032c C3F30313 		ubfx	r3, r3, #4, #4
  2707              	.L216:
 1292:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 125
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 125
 
 
  2708              		.loc 1 1292 23 discriminator 4 view .LVU887
@@ -7498,7 +7498,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1302:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****               /* f(PLL48M1CLK) = f(VCO input) / PLLQ */
  2748              		.loc 1 1302 33 is_stmt 0 view .LVU902
  2749 0362 03FB01F0 		mul	r0, r3, r1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 126
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 126
 
 
 1302:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****               /* f(PLL48M1CLK) = f(VCO input) / PLLQ */
@@ -7558,7 +7558,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2788 0392 B8E2     		b	.L174
  2789              	.LVL238:
  2790              	.L208:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 127
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 127
 
 
 1348:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       {
@@ -7618,7 +7618,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1356:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****             /* f(PLLSAI3CLK) = f(VCO input) / PLLP */
  2828              		.loc 1 1356 20 view .LVU936
  2829 03c8 B0FBF3F0 		udiv	r0, r0, r3
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 128
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 128
 
 
  2830              	.LVL242:
@@ -7678,7 +7678,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1376:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  2869              		.loc 1 1376 16 view .LVU952
  2870 03ec 03F04063 		and	r3, r3, #201326592
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 129
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 129
 
 
  2871              	.LVL250:
@@ -7738,7 +7738,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1407:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****               /* f(PLL48M2CLK) = f(VCOSAI1 input) / PLLSAI1Q */
  2910              		.loc 1 1407 131 view .LVU968
  2911 042c 0133     		adds	r3, r3, #1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 130
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 130
 
 
 1407:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****               /* f(PLL48M2CLK) = f(VCOSAI1 input) / PLLSAI1Q */
@@ -7798,7 +7798,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1384:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
  2950              		.loc 1 1384 66 view .LVU985
  2951 045e 13F0080F 		tst	r3, #8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 131
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 131
 
 
  2952 0462 07D0     		beq	.L223
@@ -7858,7 +7858,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  2991              		.loc 1 1393 22 is_stmt 0 view .LVU1000
  2992 0496 1A46     		mov	r2, r3
  2993 0498 DB68     		ldr	r3, [r3, #12]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 132
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 132
 
 
 1393:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****               pllvco = ((pllvco * plln) / ((READ_BIT(RCC->PLLCFGR, RCC_PLLCFGR_PLLM) >> RCC_PLLCFGR
@@ -7918,7 +7918,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3031 04c0 D3F89800 		ldr	r0, [r3, #152]
 1414:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
  3032              		.loc 1 1414 13 view .LVU1018
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 133
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 133
 
 
  3033 04c4 10F00200 		ands	r0, r0, #2
@@ -7978,7 +7978,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3074 04f4 184B     		ldr	r3, .L351
  3075              	.LVL276:
 1448:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 134
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 134
 
 
  3076              		.loc 1 1448 14 view .LVU1032
@@ -8038,7 +8038,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3117              		.loc 1 1466 9 view .LVU1045
  3118 0522 0020     		movs	r0, #0
  3119              	.LVL286:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 135
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 135
 
 
 1466:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
@@ -8098,7 +8098,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3160              	.LVL295:
 1475:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
  3161              		.loc 1 1475 14 view .LVU1060
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 136
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 136
 
 
  3162 054a 1868     		ldr	r0, [r3]
@@ -8158,7 +8158,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3205 0586 BEE1     		b	.L174
  3206              	.LVL302:
  3207              	.L236:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 137
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 137
 
 
 1501:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
@@ -8218,7 +8218,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1510:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
  3248              		.loc 1 1510 13 view .LVU1086
  3249 05ae 10F48060 		ands	r0, r0, #1024
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 138
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 138
 
 
  3250 05b2 00F0A881 		beq	.L174
@@ -8278,7 +8278,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3291              	.LVL318:
 1553:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
  3292              		.loc 1 1553 14 view .LVU1100
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 139
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 139
 
 
  3293 05e0 D3F89000 		ldr	r0, [r3, #144]
@@ -8338,7 +8338,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3334 060c 0020     		movs	r0, #0
  3335              	.LVL328:
 1575:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 140
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 140
 
 
  3336              		.loc 1 1575 9 view .LVU1114
@@ -8398,7 +8398,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1584:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
  3377              		.loc 1 1584 14 view .LVU1128
  3378 0636 1868     		ldr	r0, [r3]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 141
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 141
 
 
  3379              	.LVL338:
@@ -8458,7 +8458,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3420              		.loc 1 1625 11 is_stmt 1 view .LVU1141
 1625:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
  3421              		.loc 1 1625 14 is_stmt 0 view .LVU1142
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 142
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 142
 
 
  3422 066e 644B     		ldr	r3, .L353
@@ -8518,7 +8518,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3463              	.LVL354:
  3464              	.L204:
 1640:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 143
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 143
 
 
  3465              		.loc 1 1640 9 is_stmt 1 view .LVU1156
@@ -8578,7 +8578,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3504              		.loc 1 1651 18 view .LVU1171
  3505 06d4 C3F30623 		ubfx	r3, r3, #8, #7
  3506              	.LVL360:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 144
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 144
 
 
 1655:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #else
@@ -8638,7 +8638,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3544              		.loc 1 1715 9 is_stmt 1 view .LVU1188
 1715:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  3545              		.loc 1 1715 18 is_stmt 0 view .LVU1189
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 145
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 145
 
 
  3546 06fe 404B     		ldr	r3, .L353
@@ -8698,7 +8698,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3586 0734 324B     		ldr	r3, .L353
  3587 0736 1B68     		ldr	r3, [r3]
 1726:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 146
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 146
 
 
  3588              		.loc 1 1726 66 discriminator 1 view .LVU1204
@@ -8758,7 +8758,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3629              		.loc 1 1752 9 is_stmt 1 view .LVU1217
  3630 076a B3F5805F 		cmp	r3, #4096
  3631 076e 08D0     		beq	.L261
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 147
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 147
 
 
  3632 0770 B3F5005F 		cmp	r3, #8192
@@ -8818,7 +8818,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3672 079c B3E0     		b	.L174
  3673              	.LVL388:
  3674              	.L264:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 148
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 148
 
 
 1790:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
@@ -8878,7 +8878,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3715              	.LVL395:
 1817:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         case RCC_I2C3CLKSOURCE_HSI:
  3716              		.loc 1 1817 11 is_stmt 1 view .LVU1246
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 149
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 149
 
 
  3717 07d4 97E0     		b	.L174
@@ -8938,7 +8938,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 1868:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
  3758              		.loc 1 1868 9 view .LVU1260
  3759 07fc 0020     		movs	r0, #0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 150
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 150
 
 
  3760              	.LVL405:
@@ -8998,7 +8998,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3802              	.LVL413:
  3803              	.L269:
 1889:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 151
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 151
 
 
  3804              		.loc 1 1889 11 view .LVU1273
@@ -9058,7 +9058,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3845 0866 4EE0     		b	.L174
  3846              	.LVL420:
  3847              	.L347:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 152
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 152
 
 
 1913:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
@@ -9118,7 +9118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3888              		.loc 1 1934 11 view .LVU1300
 1934:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           {
  3889              		.loc 1 1934 14 is_stmt 0 view .LVU1301
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 153
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 153
 
 
  3890 088e 264B     		ldr	r3, .L355
@@ -9178,7 +9178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3930 08bc 23E0     		b	.L174
  3931              	.LVL436:
  3932              	.L281:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 154
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 154
 
 
 1997:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****           }
@@ -9238,7 +9238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  3971 08ea C2F30312 		ubfx	r2, r2, #4, #4
 2007:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****               /* f(PLL48M1CLK) = f(VCO input) / PLLQ */
  3972              		.loc 1 2007 111 view .LVU1332
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 155
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 155
 
 
  3973 08ee 0132     		adds	r2, r2, #1
@@ -9298,7 +9298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4013              	.LVL450:
  4014              	.L305:
 1717:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****         {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 156
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 156
 
 
  4015              		.loc 1 1717 9 view .LVU1347
@@ -9358,7 +9358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4057              		.align	2
  4058              	.L355:
  4059 0928 00100240 		.word	1073876992
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 157
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 157
 
 
  4060 092c 0024F400 		.word	16000000
@@ -9418,7 +9418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2076:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  4103              		.loc 1 2076 15 is_stmt 0 view .LVU1373
  4104 000e FFF7FEFF 		bl	HAL_GetTick
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 158
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 158
 
 
  4105              	.LVL464:
@@ -9478,7 +9478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2120:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  4144              		.loc 1 2120 1 is_stmt 0 view .LVU1389
  4145 0030 2046     		mov	r0, r4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 159
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 159
 
 
  4146 0032 38BD     		pop	{r3, r4, r5, pc}
@@ -9538,7 +9538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2109:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  4192              		.loc 1 2109 48 view .LVU1398
  4193 0080 13F0006F 		tst	r3, #134217728
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 160
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 160
 
 
  4194 0084 D4D1     		bne	.L361
@@ -9598,7 +9598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4240 0006 23F08063 		bic	r3, r3, #67108864
  4241 000a 1360     		str	r3, [r2]
 2135:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 161
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 161
 
 
  4242              		.loc 1 2135 3 view .LVU1409
@@ -9658,7 +9658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4282 003a 1368     		ldr	r3, [r2]
 2152:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
  4283              		.loc 1 2152 5 view .LVU1424
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 162
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 162
 
 
  4284 003c 13F0085F 		tst	r3, #570425344
@@ -9718,7 +9718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2184:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   assert_param(IS_RCC_PLLSAI2P_VALUE(PLLSAI2Init->PLLSAI2P));
  4330              		.loc 1 2184 3 view .LVU1435
 2185:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #if defined(RCC_PLLSAI2Q_DIV_SUPPORT)
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 163
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 163
 
 
  4331              		.loc 1 2185 3 view .LVU1436
@@ -9778,7 +9778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4368              		.loc 1 2203 14 view .LVU1453
  4369 002a 00E0     		b	.L383
  4370              	.LVL488:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 164
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 164
 
 
  4371              	.L391:
@@ -9838,7 +9838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4417 0074 1360     		str	r3, [r2]
 2234:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  4418              		.loc 1 2234 5 view .LVU1462
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 165
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 165
 
 
 2234:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -9898,7 +9898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2255:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   uint32_t tickstart;
  4464              		.loc 1 2255 1 is_stmt 1 view -0
  4465              		.cfi_startproc
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 166
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 166
 
 
  4466              		@ args = 0, pretend = 0, frame = 0
@@ -9958,7 +9958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4506 0028 00E0     		b	.L397
  4507              	.L402:
 2257:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 167
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 167
 
 
  4508              		.loc 1 2257 21 view .LVU1489
@@ -10018,7 +10018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4555              		@ link register save eliminated.
 2305:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  4556              		.loc 1 2305 3 view .LVU1499
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 168
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 168
 
 
 2307:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** }
@@ -10078,7 +10078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4608              		.thumb_func
  4610              	HAL_RCCEx_EnableLSECSS:
  4611              	.LFB462:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 169
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 169
 
 
 2336:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   SET_BIT(RCC->BDCR, RCC_BDCR_LSECSSON);
@@ -10138,7 +10138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4661              	.LFE463:
  4663              		.section	.text.HAL_RCCEx_EnableLSECSS_IT,"ax",%progbits
  4664              		.align	1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 170
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 170
 
 
  4665              		.global	HAL_RCCEx_EnableLSECSS_IT
@@ -10198,7 +10198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4715              		@ args = 0, pretend = 0, frame = 0
  4716              		@ frame_needed = 0, uses_anonymous_args = 0
  4717              		@ link register save eliminated.
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 171
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 171
 
 
 2397:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -10258,7 +10258,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4765              	.LFE465:
  4767              		.section	.text.HAL_RCCEx_EnableLSCO,"ax",%progbits
  4768              		.align	1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 172
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 172
 
 
  4769              		.global	HAL_RCCEx_EnableLSCO
@@ -10318,7 +10318,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4813 0020 03F00103 		and	r3, r3, #1
  4814 0024 0193     		str	r3, [sp, #4]
 2417:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 173
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 173
 
 
  4815              		.loc 1 2417 3 view .LVU1540
@@ -10378,7 +10378,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4852 004c A36D     		ldr	r3, [r4, #88]
  4853 004e 03F08053 		and	r3, r3, #268435456
  4854 0052 0293     		str	r3, [sp, #8]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 174
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 174
 
 
 2429:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     pwrclkchanged = SET;
@@ -10438,7 +10438,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4895              		.cfi_def_cfa_offset 12
  4896              		@ sp needed
  4897 007e 30BD     		pop	{r4, r5, pc}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 175
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 175
 
 
  4898              	.LVL513:
@@ -10498,7 +10498,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4945              		.loc 1 2455 1 is_stmt 1 view -0
  4946              		.cfi_startproc
  4947              		@ args = 0, pretend = 0, frame = 8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 176
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 176
 
 
  4948              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -10558,7 +10558,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  4988              		.loc 1 2465 3 is_stmt 1 view .LVU1594
 2465:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   {
  4989              		.loc 1 2465 6 is_stmt 0 view .LVU1595
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 177
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 177
 
 
  4990 0026 114B     		ldr	r3, .L451+4
@@ -10618,7 +10618,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5032              		.loc 1 2469 19 is_stmt 0 view .LVU1607
  5033 0052 0121     		movs	r1, #1
  5034 0054 EDE7     		b	.L442
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 178
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 178
 
 
  5035              	.LVL526:
@@ -10678,7 +10678,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5084              	.LFE469:
  5086              		.section	.text.HAL_RCCEx_DisableMSIPLLMode,"ax",%progbits
  5087              		.align	1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 179
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 179
 
 
  5088              		.global	HAL_RCCEx_DisableMSIPLLMode
@@ -10738,7 +10738,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5137              		.loc 1 2520 3 is_stmt 0 view .LVU1622
  5138 000e 0343     		orrs	r3, r3, r0
  5139 0010 C2F8A430 		str	r3, [r2, #164]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 180
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 180
 
 
 2521:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** #endif /* OCTOSPI1 && OCTOSPI2 */
@@ -10798,7 +10798,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2620:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Set the RELOAD[15:0] bits according to ReloadValue value */
  5183              		.loc 1 2620 36 view .LVU1636
  5184 0014 4268     		ldr	r2, [r0, #4]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 181
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 181
 
 
 2620:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* Set the RELOAD[15:0] bits according to ReloadValue value */
@@ -10858,7 +10858,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5225 0044 00100240 		.word	1073876992
  5226 0048 00600040 		.word	1073766400
  5227              		.cfi_endproc
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 182
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 182
 
 
  5228              	.LFE472:
@@ -10918,7 +10918,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2658:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  5279              		.loc 1 2658 29 view .LVU1658
  5280 0006 0260     		str	r2, [r0]
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 183
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 183
 
 
 2661:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
@@ -10978,7 +10978,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2686:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   uint32_t crsstatus = RCC_CRS_NONE;
  5324              		.loc 1 2686 1 is_stmt 0 view .LVU1672
  5325 0000 70B5     		push	{r4, r5, r6, lr}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 184
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 184
 
 
  5326              		.cfi_def_cfa_offset 16
@@ -11038,7 +11038,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5366 001e 0124     		movs	r4, #1
  5367              	.LVL545:
 2700:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****       }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 185
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 185
 
 
  5368              		.loc 1 2700 19 view .LVU1687
@@ -11098,7 +11098,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5406 0040 194B     		ldr	r3, .L485
  5407 0042 9B68     		ldr	r3, [r3, #8]
 2714:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 186
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 186
 
 
  5408              		.loc 1 2714 7 view .LVU1704
@@ -11158,7 +11158,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5445 006a 9B68     		ldr	r3, [r3, #8]
 2734:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  5446              		.loc 1 2734 7 view .LVU1722
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 187
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 187
 
 
  5447 006c 13F4807F 		tst	r3, #256
@@ -11218,7 +11218,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2754:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****     {
  5484              		.loc 1 2754 7 view .LVU1740
  5485 0094 13F0080F 		tst	r3, #8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 188
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 188
 
 
  5486 0098 C3D0     		beq	.L478
@@ -11278,7 +11278,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2845:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   /* NOTE : This function should not be modified, when the callback is needed,
  5536              		.loc 1 2845 1 view -0
  5537              		.cfi_startproc
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 189
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 189
 
 
  5538              		@ args = 0, pretend = 0, frame = 0
@@ -11338,7 +11338,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5591              		.thumb_func
  5593              	HAL_RCCEx_CRS_IRQHandler:
  5594              	.LFB476:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 190
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 190
 
 
 2769:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c ****   uint32_t crserror = RCC_CRS_NONE;
@@ -11398,7 +11398,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5634              		.loc 1 2794 50 discriminator 1 view .LVU1770
  5635 0026 12F0080F 		tst	r2, #8
  5636 002a 25D1     		bne	.L503
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 191
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 191
 
 
  5637              	.L495:
@@ -11458,7 +11458,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5675 0056 0422     		movs	r2, #4
  5676              	.LVL563:
 2821:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 192
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 192
 
 
  5677              		.loc 1 2821 7 view .LVU1787
@@ -11518,7 +11518,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
 2797:Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c **** 
  5719              		.loc 1 2797 5 is_stmt 0 view .LVU1800
  5720 007a 0822     		movs	r2, #8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 193
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 193
 
 
  5721              	.LVL575:
@@ -11550,111 +11550,111 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 1
  5746              		.file 11 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h"
  5747              		.file 12 "Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h"
  5748              		.file 13 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 194
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 194
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l4xx_hal_rcc_ex.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:21     .text.RCCEx_GetSAIxPeriphCLKFreq:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:26     .text.RCCEx_GetSAIxPeriphCLKFreq:00000000 RCCEx_GetSAIxPeriphCLKFreq
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:339    .text.RCCEx_GetSAIxPeriphCLKFreq:0000013c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:346    .text.RCCEx_PLLSAI2_Config:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:351    .text.RCCEx_PLLSAI2_Config:00000000 RCCEx_PLLSAI2_Config
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:635    .text.RCCEx_PLLSAI2_Config:0000015c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:643    .text.RCCEx_PLLSAI1_Config:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:648    .text.RCCEx_PLLSAI1_Config:00000000 RCCEx_PLLSAI1_Config
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:932    .text.RCCEx_PLLSAI1_Config:0000015c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:940    .text.HAL_RCCEx_PeriphCLKConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:946    .text.HAL_RCCEx_PeriphCLKConfig:00000000 HAL_RCCEx_PeriphCLKConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:1342   .text.HAL_RCCEx_PeriphCLKConfig:000001e4 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:1347   .text.HAL_RCCEx_PeriphCLKConfig:000001ec $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:1822   .text.HAL_RCCEx_PeriphCLKConfig:000004d8 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:1827   .text.HAL_RCCEx_PeriphCLKConfig:000004dc $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:1851   .text.HAL_RCCEx_GetPeriphCLKConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:1857   .text.HAL_RCCEx_GetPeriphCLKConfig:00000000 HAL_RCCEx_GetPeriphCLKConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:2128   .text.HAL_RCCEx_GetPeriphCLKConfig:0000017c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:2134   .text.HAL_RCCEx_GetPeriphCLKFreq:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:2140   .text.HAL_RCCEx_GetPeriphCLKFreq:00000000 HAL_RCCEx_GetPeriphCLKFreq
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:2598   .text.HAL_RCCEx_GetPeriphCLKFreq:00000294 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:2607   .text.HAL_RCCEx_GetPeriphCLKFreq:000002a8 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:3173   .text.HAL_RCCEx_GetPeriphCLKFreq:00000558 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:3181   .text.HAL_RCCEx_GetPeriphCLKFreq:00000568 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:3766   .text.HAL_RCCEx_GetPeriphCLKFreq:00000800 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:3772   .text.HAL_RCCEx_GetPeriphCLKFreq:0000080c $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4059   .text.HAL_RCCEx_GetPeriphCLKFreq:00000928 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4066   .text.HAL_RCCEx_EnablePLLSAI1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4072   .text.HAL_RCCEx_EnablePLLSAI1:00000000 HAL_RCCEx_EnablePLLSAI1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4212   .text.HAL_RCCEx_EnablePLLSAI1:00000094 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4218   .text.HAL_RCCEx_DisablePLLSAI1:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4224   .text.HAL_RCCEx_DisablePLLSAI1:00000000 HAL_RCCEx_DisablePLLSAI1
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4299   .text.HAL_RCCEx_DisablePLLSAI1:0000004c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4304   .text.HAL_RCCEx_EnablePLLSAI2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4310   .text.HAL_RCCEx_EnablePLLSAI2:00000000 HAL_RCCEx_EnablePLLSAI2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4450   .text.HAL_RCCEx_EnablePLLSAI2:00000094 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4456   .text.HAL_RCCEx_DisablePLLSAI2:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4462   .text.HAL_RCCEx_DisablePLLSAI2:00000000 HAL_RCCEx_DisablePLLSAI2
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4537   .text.HAL_RCCEx_DisablePLLSAI2:0000004c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4542   .text.HAL_RCCEx_WakeUpStopCLKConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4548   .text.HAL_RCCEx_WakeUpStopCLKConfig:00000000 HAL_RCCEx_WakeUpStopCLKConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4568   .text.HAL_RCCEx_WakeUpStopCLKConfig:00000010 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4573   .text.HAL_RCCEx_StandbyMSIRangeConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4579   .text.HAL_RCCEx_StandbyMSIRangeConfig:00000000 HAL_RCCEx_StandbyMSIRangeConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4599   .text.HAL_RCCEx_StandbyMSIRangeConfig:00000014 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4604   .text.HAL_RCCEx_EnableLSECSS:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4610   .text.HAL_RCCEx_EnableLSECSS:00000000 HAL_RCCEx_EnableLSECSS
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4627   .text.HAL_RCCEx_EnableLSECSS:00000010 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4632   .text.HAL_RCCEx_DisableLSECSS:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4638   .text.HAL_RCCEx_DisableLSECSS:00000000 HAL_RCCEx_DisableLSECSS
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4659   .text.HAL_RCCEx_DisableLSECSS:00000018 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4664   .text.HAL_RCCEx_EnableLSECSS_IT:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4670   .text.HAL_RCCEx_EnableLSECSS_IT:00000000 HAL_RCCEx_EnableLSECSS_IT
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4700   .text.HAL_RCCEx_EnableLSECSS_IT:0000002c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4705   .text.HAL_RCCEx_LSECSS_Callback:00000000 $t
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s 			page 195
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:21     .text.RCCEx_GetSAIxPeriphCLKFreq:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:26     .text.RCCEx_GetSAIxPeriphCLKFreq:00000000 RCCEx_GetSAIxPeriphCLKFreq
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:339    .text.RCCEx_GetSAIxPeriphCLKFreq:0000013c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:346    .text.RCCEx_PLLSAI2_Config:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:351    .text.RCCEx_PLLSAI2_Config:00000000 RCCEx_PLLSAI2_Config
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:635    .text.RCCEx_PLLSAI2_Config:0000015c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:643    .text.RCCEx_PLLSAI1_Config:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:648    .text.RCCEx_PLLSAI1_Config:00000000 RCCEx_PLLSAI1_Config
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:932    .text.RCCEx_PLLSAI1_Config:0000015c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:940    .text.HAL_RCCEx_PeriphCLKConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:946    .text.HAL_RCCEx_PeriphCLKConfig:00000000 HAL_RCCEx_PeriphCLKConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:1342   .text.HAL_RCCEx_PeriphCLKConfig:000001e4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:1347   .text.HAL_RCCEx_PeriphCLKConfig:000001ec $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:1822   .text.HAL_RCCEx_PeriphCLKConfig:000004d8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:1827   .text.HAL_RCCEx_PeriphCLKConfig:000004dc $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:1851   .text.HAL_RCCEx_GetPeriphCLKConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:1857   .text.HAL_RCCEx_GetPeriphCLKConfig:00000000 HAL_RCCEx_GetPeriphCLKConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:2128   .text.HAL_RCCEx_GetPeriphCLKConfig:0000017c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:2134   .text.HAL_RCCEx_GetPeriphCLKFreq:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:2140   .text.HAL_RCCEx_GetPeriphCLKFreq:00000000 HAL_RCCEx_GetPeriphCLKFreq
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:2598   .text.HAL_RCCEx_GetPeriphCLKFreq:00000294 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:2607   .text.HAL_RCCEx_GetPeriphCLKFreq:000002a8 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:3173   .text.HAL_RCCEx_GetPeriphCLKFreq:00000558 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:3181   .text.HAL_RCCEx_GetPeriphCLKFreq:00000568 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:3766   .text.HAL_RCCEx_GetPeriphCLKFreq:00000800 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:3772   .text.HAL_RCCEx_GetPeriphCLKFreq:0000080c $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4059   .text.HAL_RCCEx_GetPeriphCLKFreq:00000928 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4066   .text.HAL_RCCEx_EnablePLLSAI1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4072   .text.HAL_RCCEx_EnablePLLSAI1:00000000 HAL_RCCEx_EnablePLLSAI1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4212   .text.HAL_RCCEx_EnablePLLSAI1:00000094 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4218   .text.HAL_RCCEx_DisablePLLSAI1:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4224   .text.HAL_RCCEx_DisablePLLSAI1:00000000 HAL_RCCEx_DisablePLLSAI1
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4299   .text.HAL_RCCEx_DisablePLLSAI1:0000004c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4304   .text.HAL_RCCEx_EnablePLLSAI2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4310   .text.HAL_RCCEx_EnablePLLSAI2:00000000 HAL_RCCEx_EnablePLLSAI2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4450   .text.HAL_RCCEx_EnablePLLSAI2:00000094 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4456   .text.HAL_RCCEx_DisablePLLSAI2:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4462   .text.HAL_RCCEx_DisablePLLSAI2:00000000 HAL_RCCEx_DisablePLLSAI2
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4537   .text.HAL_RCCEx_DisablePLLSAI2:0000004c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4542   .text.HAL_RCCEx_WakeUpStopCLKConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4548   .text.HAL_RCCEx_WakeUpStopCLKConfig:00000000 HAL_RCCEx_WakeUpStopCLKConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4568   .text.HAL_RCCEx_WakeUpStopCLKConfig:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4573   .text.HAL_RCCEx_StandbyMSIRangeConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4579   .text.HAL_RCCEx_StandbyMSIRangeConfig:00000000 HAL_RCCEx_StandbyMSIRangeConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4599   .text.HAL_RCCEx_StandbyMSIRangeConfig:00000014 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4604   .text.HAL_RCCEx_EnableLSECSS:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4610   .text.HAL_RCCEx_EnableLSECSS:00000000 HAL_RCCEx_EnableLSECSS
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4627   .text.HAL_RCCEx_EnableLSECSS:00000010 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4632   .text.HAL_RCCEx_DisableLSECSS:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4638   .text.HAL_RCCEx_DisableLSECSS:00000000 HAL_RCCEx_DisableLSECSS
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4659   .text.HAL_RCCEx_DisableLSECSS:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4664   .text.HAL_RCCEx_EnableLSECSS_IT:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4670   .text.HAL_RCCEx_EnableLSECSS_IT:00000000 HAL_RCCEx_EnableLSECSS_IT
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4700   .text.HAL_RCCEx_EnableLSECSS_IT:0000002c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4705   .text.HAL_RCCEx_LSECSS_Callback:00000000 $t
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s 			page 195
 
 
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4711   .text.HAL_RCCEx_LSECSS_Callback:00000000 HAL_RCCEx_LSECSS_Callback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4724   .text.HAL_RCCEx_LSECSS_IRQHandler:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4730   .text.HAL_RCCEx_LSECSS_IRQHandler:00000000 HAL_RCCEx_LSECSS_IRQHandler
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4763   .text.HAL_RCCEx_LSECSS_IRQHandler:0000001c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4768   .text.HAL_RCCEx_EnableLSCO:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4774   .text.HAL_RCCEx_EnableLSCO:00000000 HAL_RCCEx_EnableLSCO
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4931   .text.HAL_RCCEx_EnableLSCO:000000a0 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4937   .text.HAL_RCCEx_DisableLSCO:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:4943   .text.HAL_RCCEx_DisableLSCO:00000000 HAL_RCCEx_DisableLSCO
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5053   .text.HAL_RCCEx_DisableLSCO:00000068 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5059   .text.HAL_RCCEx_EnableMSIPLLMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5065   .text.HAL_RCCEx_EnableMSIPLLMode:00000000 HAL_RCCEx_EnableMSIPLLMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5082   .text.HAL_RCCEx_EnableMSIPLLMode:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5087   .text.HAL_RCCEx_DisableMSIPLLMode:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5093   .text.HAL_RCCEx_DisableMSIPLLMode:00000000 HAL_RCCEx_DisableMSIPLLMode
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5110   .text.HAL_RCCEx_DisableMSIPLLMode:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5115   .text.HAL_RCCEx_OCTOSPIDelayConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5121   .text.HAL_RCCEx_OCTOSPIDelayConfig:00000000 HAL_RCCEx_OCTOSPIDelayConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5145   .text.HAL_RCCEx_OCTOSPIDelayConfig:00000018 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5150   .text.HAL_RCCEx_CRSConfig:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5156   .text.HAL_RCCEx_CRSConfig:00000000 HAL_RCCEx_CRSConfig
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5225   .text.HAL_RCCEx_CRSConfig:00000044 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5231   .text.HAL_RCCEx_CRSSoftwareSynchronizationGenerate:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5237   .text.HAL_RCCEx_CRSSoftwareSynchronizationGenerate:00000000 HAL_RCCEx_CRSSoftwareSynchronizationGenerate
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5254   .text.HAL_RCCEx_CRSSoftwareSynchronizationGenerate:0000000c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5259   .text.HAL_RCCEx_CRSGetSynchronizationInfo:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5265   .text.HAL_RCCEx_CRSGetSynchronizationInfo:00000000 HAL_RCCEx_CRSGetSynchronizationInfo
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5306   .text.HAL_RCCEx_CRSGetSynchronizationInfo:00000020 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5311   .text.HAL_RCCEx_CRSWaitSynchronization:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5317   .text.HAL_RCCEx_CRSWaitSynchronization:00000000 HAL_RCCEx_CRSWaitSynchronization
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5504   .text.HAL_RCCEx_CRSWaitSynchronization:000000a8 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5509   .text.HAL_RCCEx_CRS_SyncOkCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5515   .text.HAL_RCCEx_CRS_SyncOkCallback:00000000 HAL_RCCEx_CRS_SyncOkCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5528   .text.HAL_RCCEx_CRS_SyncWarnCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5534   .text.HAL_RCCEx_CRS_SyncWarnCallback:00000000 HAL_RCCEx_CRS_SyncWarnCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5547   .text.HAL_RCCEx_CRS_ExpectedSyncCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5553   .text.HAL_RCCEx_CRS_ExpectedSyncCallback:00000000 HAL_RCCEx_CRS_ExpectedSyncCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5566   .text.HAL_RCCEx_CRS_ErrorCallback:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5572   .text.HAL_RCCEx_CRS_ErrorCallback:00000000 HAL_RCCEx_CRS_ErrorCallback
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5587   .text.HAL_RCCEx_CRS_IRQHandler:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5593   .text.HAL_RCCEx_CRS_IRQHandler:00000000 HAL_RCCEx_CRS_IRQHandler
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccQrBGIY.s:5731   .text.HAL_RCCEx_CRS_IRQHandler:00000084 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4711   .text.HAL_RCCEx_LSECSS_Callback:00000000 HAL_RCCEx_LSECSS_Callback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4724   .text.HAL_RCCEx_LSECSS_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4730   .text.HAL_RCCEx_LSECSS_IRQHandler:00000000 HAL_RCCEx_LSECSS_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4763   .text.HAL_RCCEx_LSECSS_IRQHandler:0000001c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4768   .text.HAL_RCCEx_EnableLSCO:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4774   .text.HAL_RCCEx_EnableLSCO:00000000 HAL_RCCEx_EnableLSCO
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4931   .text.HAL_RCCEx_EnableLSCO:000000a0 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4937   .text.HAL_RCCEx_DisableLSCO:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:4943   .text.HAL_RCCEx_DisableLSCO:00000000 HAL_RCCEx_DisableLSCO
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5053   .text.HAL_RCCEx_DisableLSCO:00000068 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5059   .text.HAL_RCCEx_EnableMSIPLLMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5065   .text.HAL_RCCEx_EnableMSIPLLMode:00000000 HAL_RCCEx_EnableMSIPLLMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5082   .text.HAL_RCCEx_EnableMSIPLLMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5087   .text.HAL_RCCEx_DisableMSIPLLMode:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5093   .text.HAL_RCCEx_DisableMSIPLLMode:00000000 HAL_RCCEx_DisableMSIPLLMode
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5110   .text.HAL_RCCEx_DisableMSIPLLMode:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5115   .text.HAL_RCCEx_OCTOSPIDelayConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5121   .text.HAL_RCCEx_OCTOSPIDelayConfig:00000000 HAL_RCCEx_OCTOSPIDelayConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5145   .text.HAL_RCCEx_OCTOSPIDelayConfig:00000018 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5150   .text.HAL_RCCEx_CRSConfig:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5156   .text.HAL_RCCEx_CRSConfig:00000000 HAL_RCCEx_CRSConfig
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5225   .text.HAL_RCCEx_CRSConfig:00000044 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5231   .text.HAL_RCCEx_CRSSoftwareSynchronizationGenerate:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5237   .text.HAL_RCCEx_CRSSoftwareSynchronizationGenerate:00000000 HAL_RCCEx_CRSSoftwareSynchronizationGenerate
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5254   .text.HAL_RCCEx_CRSSoftwareSynchronizationGenerate:0000000c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5259   .text.HAL_RCCEx_CRSGetSynchronizationInfo:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5265   .text.HAL_RCCEx_CRSGetSynchronizationInfo:00000000 HAL_RCCEx_CRSGetSynchronizationInfo
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5306   .text.HAL_RCCEx_CRSGetSynchronizationInfo:00000020 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5311   .text.HAL_RCCEx_CRSWaitSynchronization:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5317   .text.HAL_RCCEx_CRSWaitSynchronization:00000000 HAL_RCCEx_CRSWaitSynchronization
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5504   .text.HAL_RCCEx_CRSWaitSynchronization:000000a8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5509   .text.HAL_RCCEx_CRS_SyncOkCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5515   .text.HAL_RCCEx_CRS_SyncOkCallback:00000000 HAL_RCCEx_CRS_SyncOkCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5528   .text.HAL_RCCEx_CRS_SyncWarnCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5534   .text.HAL_RCCEx_CRS_SyncWarnCallback:00000000 HAL_RCCEx_CRS_SyncWarnCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5547   .text.HAL_RCCEx_CRS_ExpectedSyncCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5553   .text.HAL_RCCEx_CRS_ExpectedSyncCallback:00000000 HAL_RCCEx_CRS_ExpectedSyncCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5566   .text.HAL_RCCEx_CRS_ErrorCallback:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5572   .text.HAL_RCCEx_CRS_ErrorCallback:00000000 HAL_RCCEx_CRS_ErrorCallback
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5587   .text.HAL_RCCEx_CRS_IRQHandler:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5593   .text.HAL_RCCEx_CRS_IRQHandler:00000000 HAL_RCCEx_CRS_IRQHandler
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccYjwDg4.s:5731   .text.HAL_RCCEx_CRS_IRQHandler:00000084 $d
 
 UNDEFINED SYMBOLS
 HAL_GetTick

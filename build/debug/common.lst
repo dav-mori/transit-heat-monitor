@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
   28:Core/Src/common.c **** /* Note that the bottom code is AI-generated. It's a double to string converter, which I'm using fo
   29:Core/Src/common.c **** 
   30:Core/Src/common.c **** // Helper function to reverse a string in place
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 2
 
 
   31:Core/Src/common.c **** static void reverse(char* str, int len) {
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
   40:Core/Src/common.c **** }
   72              		.loc 1 40 1 is_stmt 0 view .LVU19
   73 001a 7047     		bx	lr
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 3
 
 
   74              		.cfi_endproc
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  121 0016 0EF00307 		and	r7, lr, #3
  122 001a 20F07042 		bic	r2, r0, #-268435456
  123 001e 060F     		lsrs	r6, r0, #28
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 4
 
 
  124 0020 46EA0116 		orr	r6, r6, r1, lsl #4
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  177 00bc 4FF0CC31 		mov	r1, #-858993460
  178 00c0 00FB01F1 		mul	r1, r0, r1
  179 00c4 02FB0C11 		mla	r1, r2, ip, r1
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 5
 
 
  180 00c8 A0FB0202 		umull	r0, r2, r0, r2
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
   57:Core/Src/common.c ****     str[i] = '\0';
  224              		.loc 1 57 5 is_stmt 1 view .LVU46
  225              		.loc 1 57 12 is_stmt 0 view .LVU47
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 6
 
 
  226 0100 0023     		movs	r3, #0
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  272              	.LVL24:
    7:Core/Src/common.c **** }
  273              		.loc 1 7 5 is_stmt 1 view .LVU59
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 7
 
 
    7:Core/Src/common.c **** }
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  318              		.cfi_endproc
  319              	.LFE454:
  321              		.section	.text.get_bit_flag,"ax",%progbits
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 8
 
 
  322              		.align	1
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  371              		.loc 1 23 10 view .LVU79
   23:Core/Src/common.c ****       i++;
  372              		.loc 1 23 23 is_stmt 0 view .LVU80
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 9
 
 
  373 000c 0023     		movs	r3, #0
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  420              		@ frame_needed = 0, uses_anonymous_args = 0
  421              		.loc 1 62 55 is_stmt 0 view .LVU88
  422 0000 2DE9F047 		push	{r4, r5, r6, r7, r8, r9, r10, lr}
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 10
 
 
  423              		.cfi_def_cfa_offset 32
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
   75:Core/Src/common.c ****     double fpart = n - (double)ipart;
  464              		.loc 1 75 5 is_stmt 1 view .LVU98
  465              		.loc 1 75 24 is_stmt 0 view .LVU99
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 11
 
 
  466 0028 FFF7FEFF 		bl	__aeabi_l2d
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  508              	.LBB5:
  509              		.loc 1 87 14 view .LVU114
  510              		.loc 1 87 18 is_stmt 0 view .LVU115
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 12
 
 
  511 0058 4FF0000C 		mov	ip, #0
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  556              		.loc 1 87 27 discriminator 1 view .LVU128
  557 0088 A445     		cmp	ip, r4
  558 008a F2DB     		blt	.L30
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 13
 
 
  559              	.LBE7:
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
   98:Core/Src/common.c **** 
   99:Core/Src/common.c **** // looked up how to get random numbers for testing
  100:Core/Src/common.c **** double get_random_double(double min, double max) {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 14
 
 
  606              		.loc 1 100 50 is_stmt 1 view -0
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  657 003e 41EC100B 		vmov	d0, r0, r1
  658 0042 BDE8F883 		pop	{r3, r4, r5, r6, r7, r8, r9, pc}
  659              	.LVL70:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 15
 
 
  660              	.L41:
@@ -857,31 +857,31 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 1
  674              		.file 5 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
  675              		.file 6 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h"
  676              		.file 7 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s 			page 16
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 common.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:21     .text.reverse:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:26     .text.reverse:00000000 reverse
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:78     .text.intToStr:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:83     .text.intToStr:00000000 intToStr
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:237    .text.intToStr:00000108 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:242    .text.make_mask_u8:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:248    .text.make_mask_u8:00000000 make_mask_u8
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:284    .text.make_mask_u32:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:290    .text.make_mask_u32:00000000 make_mask_u32
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:322    .text.get_bit_flag:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:328    .text.get_bit_flag:00000000 get_bit_flag
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:347    .text.toggle_and_wait:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:353    .text.toggle_and_wait:00000000 toggle_and_wait
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:402    .text.toggle_and_wait:0000002c $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:408    .text.doubleToStr:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:414    .text.doubleToStr:00000000 doubleToStr
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:592    .text.doubleToStr:000000b4 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:597    .text.get_random_double:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:603    .text.get_random_double:00000000 get_random_double
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccLEDXh8.s:664    .text.get_random_double:00000048 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:21     .text.reverse:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:26     .text.reverse:00000000 reverse
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:78     .text.intToStr:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:83     .text.intToStr:00000000 intToStr
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:237    .text.intToStr:00000108 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:242    .text.make_mask_u8:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:248    .text.make_mask_u8:00000000 make_mask_u8
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:284    .text.make_mask_u32:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:290    .text.make_mask_u32:00000000 make_mask_u32
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:322    .text.get_bit_flag:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:328    .text.get_bit_flag:00000000 get_bit_flag
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:347    .text.toggle_and_wait:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:353    .text.toggle_and_wait:00000000 toggle_and_wait
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:402    .text.toggle_and_wait:0000002c $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:408    .text.doubleToStr:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:414    .text.doubleToStr:00000000 doubleToStr
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:592    .text.doubleToStr:000000b4 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:597    .text.get_random_double:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:603    .text.get_random_double:00000000 get_random_double
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccu5wyzN.s:664    .text.get_random_double:00000048 $d
 
 UNDEFINED SYMBOLS
 HAL_GPIO_TogglePin

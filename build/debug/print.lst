@@ -1,4 +1,4 @@
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
   46              		.loc 1 9 59 is_stmt 0 view .LVU5
   47 0008 0846     		mov	r0, r1
   48              	.LVL1:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 2
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 2
 
 
   49              		.loc 1 9 59 view .LVU6
@@ -118,7 +118,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
   33:Core/Src/print.c **** 
   34:Core/Src/print.c **** */
   35:Core/Src/print.c **** static char get_decimal_digit(uint32_t data, uint8_t digit_index) {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 3
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 3
 
 
   82              		.loc 1 35 67 is_stmt 1 view -0
@@ -178,7 +178,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  128              		.loc 1 43 1 view .LVU22
  129 0042 00BFAFF3 		.align	3
  129      0080
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 4
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 4
 
 
  130              	.L9:
@@ -238,7 +238,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
   47:Core/Src/print.c **** 
   48:Core/Src/print.c ****     char final_char = hex_digit;
  183              		.loc 1 48 5 is_stmt 1 view .LVU33
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 5
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 5
 
 
   49:Core/Src/print.c **** 
@@ -298,7 +298,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  212              	.L15:
   56:Core/Src/print.c ****             break;
  213              		.loc 1 56 24 view .LVU39
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 6
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 6
 
 
  214 005a 4220     		movs	r0, #66
@@ -358,7 +358,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
   14:Core/Src/print.c ****         return;
  258              		.loc 1 14 8 is_stmt 0 view .LVU47
  259 0000 79B1     		cbz	r1, .L25
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 7
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 7
 
 
   12:Core/Src/print.c **** 
@@ -418,7 +418,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  303              		.align	2
  304              	.L30:
  305 0024 00000000 		.word	.LC0
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 8
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 8
 
 
  306              		.cfi_endproc
@@ -478,7 +478,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  347              	.LVL31:
   96:Core/Src/print.c **** 
   97:Core/Src/print.c ****     switch(num_bytes) {
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 9
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 9
 
 
  348              		.loc 1 97 5 view .LVU64
@@ -538,7 +538,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  376              	.LBB2:
  377              		.loc 1 121 10 view .LVU71
  378              		.loc 1 121 17 is_stmt 0 view .LVU72
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 10
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 10
 
 
  379 0038 0024     		movs	r4, #0
@@ -598,7 +598,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  425              		.loc 1 125 22 is_stmt 0 view .LVU84
  426 006c 5046     		mov	r0, r10
  427 006e 5546     		mov	r5, r10
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 11
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 11
 
 
  428              	.LVL38:
@@ -658,7 +658,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  473 0096 3029     		cmp	r1, #48
  474 0098 04D1     		bne	.L41
  133:Core/Src/print.c ****             data_str[i] = ' ';
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 12
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 12
 
 
  475              		.loc 1 133 13 is_stmt 1 view .LVU101
@@ -718,7 +718,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  150:Core/Src/print.c ****     free(data_str);
  510              		.loc 1 150 5 is_stmt 1 view .LVU113
  511 00bc 2046     		mov	r0, r4
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 13
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 13
 
 
  512 00be FFF7FEFF 		bl	free
@@ -778,7 +778,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  560              		@ args = 4, pretend = 0, frame = 0
  561              		@ frame_needed = 0, uses_anonymous_args = 0
  562              		.loc 1 155 131 is_stmt 0 view .LVU121
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 14
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 14
 
 
  563 0000 2DE9F84F 		push	{r3, r4, r5, r6, r7, r8, r9, r10, fp, lr}
@@ -838,7 +838,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  607 0022 08F1FF38 		add	r8, r8, #-1
  608              		.loc 1 165 34 view .LVU135
  609 0026 4146     		mov	r1, r8
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 15
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 15
 
 
  610 0028 4046     		mov	r0, r8
@@ -898,7 +898,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  178:Core/Src/print.c **** 
  179:Core/Src/print.c ****     free(data_str);
  650              		.loc 1 179 5 is_stmt 1 view .LVU149
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 16
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 16
 
 
  651 005c 3046     		mov	r0, r6
@@ -958,7 +958,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  699              		@ args = 4, pretend = 0, frame = 8
  700              		@ frame_needed = 1, uses_anonymous_args = 0
  701              		.loc 1 184 127 is_stmt 0 view .LVU157
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 17
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 17
 
 
  702 0000 2DE9F04F 		push	{r4, r5, r6, r7, r8, r9, r10, fp, lr}
@@ -1018,7 +1018,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  745              		.loc 1 195 9 is_stmt 1 view .LVU167
  746              		.loc 1 195 21 is_stmt 0 view .LVU168
  747 0028 ECB2     		uxtb	r4, r5
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 18
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 18
 
 
  748 002a 2146     		mov	r1, r4
@@ -1078,7 +1078,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  792 0056 9E42     		cmp	r6, r3
  793 0058 F7D8     		bhi	.L68
  794              	.LBE9:
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 19
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 19
 
 
  795              	.LBB10:
@@ -1138,7 +1138,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  831              	.LVL84:
  832              		.loc 1 216 5 is_stmt 0 view .LVU197
  833 007a FFF7FEFF 		bl	uart_transmit
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 20
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 20
 
 
  834              	.LVL85:
@@ -1198,7 +1198,7 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  876              	.LVL92:
  877              	.L73:
  186:Core/Src/print.c ****     }
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 21
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 21
 
 
  878              		.loc 1 186 16 is_stmt 0 view .LVU207
@@ -1230,33 +1230,33 @@ ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 1
  904              		.file 13 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/string.h"
  905              		.file 14 "Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h"
  906              		.file 15 "/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/arm-none-eabi/include/math.h"
-ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s 			page 22
+ARM GAS  /var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s 			page 22
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 print.c
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:21     .text.uart_transmit:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:26     .text.uart_transmit:00000000 uart_transmit
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:74     .text.get_decimal_digit:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:79     .text.get_decimal_digit:00000000 get_decimal_digit
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:131    .text.get_decimal_digit:00000048 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:139    .text.get_hex_digit:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:144    .text.get_hex_digit:00000000 get_hex_digit
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:233    .text.get_hex_digit:00000068 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:240    .rodata.print.str1.4:00000000 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:244    .text.print:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:250    .text.print:00000000 print
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:305    .text.print:00000024 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:310    .text.print_decimal:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:316    .text.print_decimal:00000000 print_decimal
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:544    .text.print_decimal:000000d8 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:549    .text.print_binary:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:555    .text.print_binary:00000000 print_binary
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:679    .text.print_binary:00000078 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:684    .rodata.print_hex.str1.4:00000000 $d
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:688    .text.print_hex:00000000 $t
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:694    .text.print_hex:00000000 print_hex
-/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//ccZMacJr.s:886    .text.print_hex:000000b0 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:21     .text.uart_transmit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:26     .text.uart_transmit:00000000 uart_transmit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:74     .text.get_decimal_digit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:79     .text.get_decimal_digit:00000000 get_decimal_digit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:131    .text.get_decimal_digit:00000048 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:139    .text.get_hex_digit:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:144    .text.get_hex_digit:00000000 get_hex_digit
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:233    .text.get_hex_digit:00000068 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:240    .rodata.print.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:244    .text.print:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:250    .text.print:00000000 print
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:305    .text.print:00000024 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:310    .text.print_decimal:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:316    .text.print_decimal:00000000 print_decimal
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:544    .text.print_decimal:000000d8 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:549    .text.print_binary:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:555    .text.print_binary:00000000 print_binary
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:679    .text.print_binary:00000078 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:684    .rodata.print_hex.str1.4:00000000 $d
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:688    .text.print_hex:00000000 $t
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:694    .text.print_hex:00000000 print_hex
+/var/folders/by/wx00qgnj1lvflcrl49w_mqdh0000gn/T//cca9F69a.s:886    .text.print_hex:000000b0 $d
 
 UNDEFINED SYMBOLS
 strlen

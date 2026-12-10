@@ -8,9 +8,14 @@
 #define X_AXIS_INCREMENT 5 // gives 10 values
 #define X_AXIS_INCREMENT_MARK_SIZE 1
 
-#define DATA_LEN 10
+#define X_AXIS_LONG_LEN 80
 
-static void draw_axis(void) {
+#define DATA_LEN 10
+#define LONG_DATA_LEN 16
+
+extern volatile bool imax_on;
+
+static void draw_short_axis(void) {
     ssd1306_SetCursor(0, 0);
     ssd1306_WriteString("WGBT(C)", Font_6x8, White);
     ssd1306_Line(10, 10, 10, 10 + Y_AXIS_LEN, White);
@@ -21,6 +26,22 @@ static void draw_axis(void) {
 
     // X-axis marks
     for (size_t i = 1; i < (X_AXIS_LEN / X_AXIS_INCREMENT) + 1; i++) {
+        ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
+             10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN + X_AXIS_INCREMENT_MARK_SIZE, White);
+    }
+}
+
+static void draw_long_axis(void) {
+    ssd1306_SetCursor(0, 0);
+    ssd1306_WriteString("WGBT(C)", Font_6x8, White);
+    ssd1306_Line(10, 10, 10, 10 + Y_AXIS_LEN, White);
+    
+    ssd1306_SetCursor(10 + X_AXIS_LONG_LEN + SMALL_BUFFER, 10 + Y_AXIS_LEN - LARGE_BUFFER);
+    ssd1306_WriteString("Time(s)", Font_6x8, White);
+    ssd1306_Line(10, 10 + Y_AXIS_LEN, 10 + X_AXIS_LONG_LEN, 10 + Y_AXIS_LEN, White);
+
+    // X-axis marks
+    for (size_t i = 1; i < (X_AXIS_LONG_LEN / X_AXIS_INCREMENT) + 1; i++) {
         ssd1306_Line(10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN - X_AXIS_INCREMENT_MARK_SIZE,
              10 + i * X_AXIS_INCREMENT, 10 + Y_AXIS_LEN + X_AXIS_INCREMENT_MARK_SIZE, White);
     }
@@ -45,14 +66,19 @@ void oled_init(void) {
     ssd1306_Init();
     ssd1306_Fill(Black);
     
-    draw_axis();
+    draw_short_axis();
     draw_average_label();
 
     ssd1306_UpdateScreen();
 }
 
+static void reset(void) {
+    ssd1306_Fill(Black);
+    ssd1306_SetCursor(0, 0);
+}
+
 void plot_data(double* data, uint8_t len) {
-    if (len != DATA_LEN) {
+    if (len != DATA_LEN || len != LONG_DATA_LEN) {
         return;
     }
 
@@ -105,4 +131,13 @@ void plot_data(double* data, uint8_t len) {
     ssd1306_DrawPixel(50, 50, White);
 
     ssd1306_UpdateScreen();
+}
+
+void check_plot_data(double* data) {
+    if (imax_on) {
+        plot_data(data, LONG_DATA_LEN);
+    }
+    else {
+        plot_data(data, DATA_LEN);
+    }
 }
