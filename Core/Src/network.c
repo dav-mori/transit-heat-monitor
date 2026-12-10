@@ -2,17 +2,24 @@
 #include "lora.h"
 #include "main.h"
 
+#include <stdlib.h>
 #include <string.h>
 
 #define RX_TIMEOUT_MS 1000
 #define ACK_TIMEOUT_MS 500
 #define RESPONSE_DELAY_MS 10
 #define MAX_ATTEMPTS 3
-#define RETRY_DELAY_MS 100
+#define RETRY_DELAY_MS 100U
+#define RETRY_JITTER_MS 500U
 #define NUM_ADDRESSES 255
+
+#define REPORT_BUFFER_SIZE 64U
 
 static uint8_t local_address = ADDR_BROADCAST;
 static uint16_t tx_seq = 0;
+
+static packet_t report_buffer[REPORT_BUFFER_SIZE];
+static uint16_t report_count = 0;
 
 // Base Station State Code
 typedef struct {
@@ -51,6 +58,10 @@ bool network_conn_init(uint8_t address) {
 
 	local_address = address;
 	tx_seq = 0;
+
+	if (am_i_sensor()) report_count = 0;
+
+	srand((unsigned int)(HAL_GetTick() ^ ((uint32_t)local_address << 16U)));
 
 	memset(stations, 0, sizeof(stations));
 	return true;
@@ -149,23 +160,38 @@ bool network_process(packet_t *data) {
 bool network_report(const data_payload_t *data) {
 	if (!am_i_sensor() || data == NULL) return false;
 
-	packet_t pkt = create_packet(ADDR_BASE, PACKET_DATA);
-	pkt.data = *data;
+	bool buffered = report_count < REPORT_BUFFER_SIZE;
 
-	uint8_t retries = MAX_ATTEMPTS;
-	while (retries > 0) {
-		bool status = send_packet(&pkt);
-
-		if (status == true) {
-			// Wait for ACK
-			return true;
-		}
-
-		retries = retries - 1;
-		if (retries > 0) {
-			HAL_Delay(RETRY_DELAY_MS);
-		}
+	if (buffered) {
+		packet_t pkt = create_packet(ADDR_BASE, PACKET_DATA);
+		pkt.data = *data;
+		report_buffer[report_count++] = pkt;
 	}
 
-	return false;
+	for (uint8_t i = 0; i < 2U && report_count > 0; i++) {
+		bool acknowledged = false;
+
+		for (uint8_t attempts = 0; attempts < MAX_ATTEMPTS; attempts++) {
+			// Try to send packet
+			if (send_packet(&report_buffer[0])) {
+				packet_t reply;
+
+				if (receive_packet(&reply, ACK_TIMEOUT_MS) == PACKET_VALID &&
+						reply.type == PACKET_ACK &&
+						reply.ack.ack_seq == report_buffer[0].seq) {
+					acknowledged = true;
+					break;
+				}
+			}
+
+			HAL_Delay(RETRY_DELAY_MS + (rand() % (RETRY_JITTER_MS + 1U)));
+		}
+
+		if (!acknowledged) return false;
+
+		report_count--;
+		memmove(&report_buffer[0], &report_buffer[1], report_count * sizeof(packet_t));
+	}
+
+	return buffered && report_count == 0;
 }
