@@ -25,6 +25,8 @@
 #include "lora.h"
 #include "network.h"
 #include "battery.h"
+#include "bme.h"
+#include "bme_packet.h"
 #include <stdio.h>
 /* USER CODE END Includes */
 
@@ -35,7 +37,7 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define IS_SENSOR 0
+#define IS_SENSOR 1
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -134,6 +136,8 @@ int main(void)
   HAL_UART_Transmit(&hlpuart1, (const uint8_t *)bat, b, 100);
 
   battery_init();
+  bme_init(&hi2c1, QUICK_START_FORCED);
+
   if (!lora_init()) {
 	while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
   }
@@ -720,17 +724,51 @@ void StartDefaultTask(void *argument)
   for(;;)
   {
 	#if IS_SENSOR
-	  	data_payload_t measurement = {
-	  		.temperature = 2350,
-			.humidity = 4500,
-			.battery = 3300
-	  	};
+	  bme_data_s raw;
+	  bme_converted_data_s converted;
 
-	  	if (network_report(&measurement)) {
-	  		HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_7);
-	  	} else {
-	  		HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
-	  	}
+	  if (read_data(&hi2c1, &raw)) {
+		  convert_data(&hi2c1, &raw, &converted);
+
+		  bme_packet_s packet = packet_data(
+				  converted.temp_celcius,
+				  converted.pressure_pascals,
+				  converted.humid_percent
+		  );
+
+		  char msg[128];
+
+		  int n = snprintf(msg, sizeof(msg),
+				  "Temp: %ld | Humidity: %lu | PRessure: %lu \r\n",
+				  (long)(int32_t)converted.temp_celcius,
+				  (unsigned long)converted.humid_percent,
+				  (unsigned long)converted.pressure_pascals);
+
+		  HAL_UART_Transmit(&hlpuart1, (uint8_t *)msg, n, 100);
+
+		  if (packet.valid) {
+			  data_payload_t measurement = {
+					  .temperature = (int32_t)packet.temp_celcius,
+					  .humidity = packet.humid_percent / 10U,
+					  .battery = battery_read()
+			  };
+
+
+
+			  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_7, GPIO_PIN_SET);
+
+			  if (network_report(&measurement)) {
+				  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
+			  } else {
+				  //HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
+			  }
+		  } else {
+			  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_7, GPIO_PIN_RESET);
+			  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
+		  }
+
+		  osDelay(5U * osKernelGetTickFreq());
+	  }
 	#else
 		packet_t pkt;
 

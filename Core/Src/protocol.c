@@ -26,7 +26,8 @@ static int16_t read_i16(const uint8_t *buf) {
 	if (raw & 0x8000) return (int16_t)((int32_t)raw - 65536);
 	return (int16_t) raw;
 }
-static int16_t read_i32(const uint8_t *buf) {
+
+static int32_t read_i32(const uint8_t *buf) {
 	uint32_t raw = read_u32(buf);
 	if (raw > INT32_MAX) return (int32_t)((int64_t)raw - 4294967296LL);
 	return (int32_t)raw;
