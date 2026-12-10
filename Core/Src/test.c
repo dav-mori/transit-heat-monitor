@@ -1,5 +1,28 @@
 #include "test.h"
 
+
+/* TODO FUNCTION FOR TESTING */
+void test_base_station_read_data_task_2(void) {
+	lora_queue_init(LORA_QUEUE_SIZE);
+
+	for(;;)
+	{
+	/* Looked up how to use flags on RTOS */
+
+		uint32_t flags = osThreadFlagsWait(LORA_RECEIVE_FLAG, osFlagsWaitAny, osWaitForever);
+
+		if (flags & LORA_RECEIVE_FLAG != 0U) {
+			read_data(&hi2c1, data);
+			convert_data(&hi2c1, data, converted_data);
+			bme_packet_s packet = packet_data(converted_data->temp_celcius, converted_data->pressure_pascals, converted_data->humid_percent);
+			bme_queue_push(&packet);
+		}
+	}
+
+	free(data);
+	free(converted_data);
+}
+
 void test_simulate_stream_data(double* data) {
     double min = 20.0;
     double max = 22.0;

@@ -6,8 +6,13 @@
 #include "oled.h"
 #include "bme.h"
 #include "bme_packet.h"
+#include "lora_packet.h"
 
 #include "cmsis_os.h"
+
+/* BASE STATION INTEGRATION WITH OLED */
+void test_base_station_setup(double* data);
+
 
 /* OLED TESTS */
 void test_oled_screen(void);
