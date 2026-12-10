@@ -1,5 +1,6 @@
 #include "lora.h"
 #include "main.h"
+#include "cmsis_os2.h"
 #include <string.h>
 
 extern SPI_HandleTypeDef hspi1;
@@ -11,10 +12,12 @@ extern SPI_HandleTypeDef hspi1;
 #define BUSY_GROUP GPIOF
 #define BUSY_PIN GPIO_PIN_13 // D7
 #define DIO1_GROUP GPIOD
-#define DIO1_PIN GPIO_PIN_15 // D9
+#define DIO1_PIN GPIO_PIN_6 //
 
 #define LORA_FREQ_HZ 915000000UL // US ISM Band
 #define TX_POWER 14 // dBm, -9 to 22 range
+
+static osSemaphoreId_t lora_irq_sem = NULL;
 
 // Utility function. Waits for SX1262 to be ready to accept another command
 // Times out after 100ms
@@ -54,16 +57,40 @@ static void clear_irq(void) {
 
 // Blocks until the radio signals an interrupt or timeout occurs
 static bool wait_dio1(uint32_t timeout_ms) {
-	uint32_t t0 = HAL_GetTick();
-	while (HAL_GPIO_ReadPin(DIO1_GROUP, DIO1_PIN) == GPIO_PIN_RESET) {
-		if (timeout_ms && HAL_GetTick() - t0 > timeout_ms) return false;
+	if (lora_irq_sem == NULL) return false;
+
+	uint32_t ticks = osWaitForever;
+
+	if (timeout_ms != 0U) {
+		ticks = (uint32_t)(((uint64_t) timeout_ms * osKernelGetTickFreq() + 999U) / 1000U);
 	}
-	return true;
+
+	if (HAL_GPIO_ReadPin(DIO1_GROUP, DIO1_PIN) == GPIO_PIN_SET) {
+		return true;
+	}
+
+	return osSemaphoreAcquire(lora_irq_sem, ticks) == osOK;
+}
+
+static bool prepare_dio1(void) {
+	if (lora_irq_sem == NULL) return false;
+	clear_irq();
+	if (!wait_busy()) return false;
+
+	__HAL_GPIO_EXTI_CLEAR_IT(DIO1_PIN);
+	osSemaphoreAcquire(lora_irq_sem, 0U);
+
+	return HAL_GPIO_ReadPin(DIO1_GROUP, DIO1_PIN) == GPIO_PIN_RESET;
 }
 
 // Configures preamble, LoRa header mode, payload length, CRC, and IQ
 static void set_packet_params(uint8_t len) {
 	CMD(0x8C, 0x00, 0x08, 0x00, len, 0x01, 0x00);
+}
+
+bool lora_irq_init(void) {
+	lora_irq_sem = osSemaphoreNew(1U, 0U, NULL);
+	return lora_irq_sem != NULL;
 }
 
 bool lora_init(void) {
@@ -83,6 +110,7 @@ bool lora_init(void) {
 	g.Pull = GPIO_NOPULL;
 	g.Pin = BUSY_PIN;
 	HAL_GPIO_Init(BUSY_GROUP, &g);
+	g.Mode = GPIO_MODE_IT_RISING;
 	g.Pull = GPIO_PULLDOWN;
 	g.Pin = DIO1_PIN;
 	HAL_GPIO_Init(DIO1_GROUP, &g);
@@ -160,8 +188,8 @@ bool lora_send(const uint8_t *data, uint8_t len) {
 	spi_command(buf, 2 + len);
 
 	// Clear other radio events and transmit
-	clear_irq();
-	CMD(0x83, 0x00, 0x00, 0x00);
+	if (!prepare_dio1()) return false;
+	if(!CMD(0x83, 0x00, 0x00, 0x00)) return false;
 	bool ok = wait_dio1(5000) && (get_irq() & 0x0001);
 	clear_irq();
 	if (!ok) CMD(0x80, 0x00);
@@ -176,10 +204,10 @@ int lora_receive(uint8_t *buf, uint8_t maxlen, uint32_t timeout_ms) {
 	// Enter standby mode
 	CMD(0x80, 0x00);
 	set_packet_params(255);
-	clear_irq();
+	if (!prepare_dio1()) return 0;
 
 	// Begin receiving
-	CMD(0x82, t >> 16, t >> 8, t);
+	if (!CMD(0x82, t >> 16, t >> 8, t)) return 0;
 
 	if (!wait_dio1(timeout_ms ? timeout_ms + 3000 : 0)) {
 		CMD(0x80, 0x00);
@@ -204,4 +232,10 @@ int lora_receive(uint8_t *buf, uint8_t maxlen, uint32_t timeout_ms) {
 	spi_command(rd, 3 + len);
 	memcpy(buf, &rd[3], len);
 	return len;
+}
+
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin) {
+	if (GPIO_Pin == DIO1_PIN && lora_irq_sem != NULL) {
+		osSemaphoreRelease(lora_irq_sem);
+	}
 }
