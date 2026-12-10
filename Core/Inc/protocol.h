@@ -5,7 +5,7 @@
 #include <stdbool.h>
 #include <stddef.h>
 
-#define PROTOCOL_VERSION 0x01
+#define PROTOCOL_VERSION 0x02
 #define HEADER_SIZE 6
 #define MAX_PACKET_SIZE 255
 #define MAX_PAYLOAD_SiZE (MAX_PACKET_SIZE - HEADER_SIZE)
@@ -13,7 +13,7 @@
 #define ADDR_BASE 0x00
 #define ADDR_BROADCAST 0xFF
 
-#define PACKET_DATA_SIZE 16
+#define PACKET_DATA_SIZE 20
 #define PACKET_COMMAND_SIZE 13
 #define PACKET_ACK_SIZE 8
 #define PACKET_NACK_SIZE 8
@@ -33,6 +33,7 @@ typedef struct {
 	int32_t temperature;
 	uint32_t humidity;
 	uint16_t battery;
+	uint32_t pressure;
 } data_payload_t;
 
 typedef struct {

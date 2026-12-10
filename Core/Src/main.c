@@ -27,6 +27,7 @@
 #include "battery.h"
 #include "bme.h"
 #include "bme_packet.h"
+#include "sht40.h"
 #include <stdio.h>
 /* USER CODE END Includes */
 
@@ -38,6 +39,10 @@
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
 #define IS_SENSOR 1
+#define SENSOR_REPORT_INTERVAL 5U
+
+#define TEMP_TOLERANCE 50000U
+#define HUMID_TOLERANCE 50000U
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -137,6 +142,7 @@ int main(void)
 
   battery_init();
   bme_init(&hi2c1, QUICK_START_FORCED);
+  sht40_init();
 
   if (!lora_init()) {
 	while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
@@ -726,49 +732,66 @@ void StartDefaultTask(void *argument)
 	#if IS_SENSOR
 	  bme_data_s raw;
 	  bme_converted_data_s converted;
+	  bme_packet_s packet;
 
-	  if (read_data(&hi2c1, &raw)) {
+	  int32_t sht_temp = 0;
+	  uint32_t sht_humid = 0;
+
+	  bool bme_ok = read_data(&hi2c1, &raw);
+
+	  if (bme_ok) {
 		  convert_data(&hi2c1, &raw, &converted);
 
-		  bme_packet_s packet = packet_data(
+		  packet = packet_data(
 				  converted.temp_celcius,
 				  converted.pressure_pascals,
 				  converted.humid_percent
 		  );
 
-		  char msg[128];
+		  bme_ok = packet.valid;
+	  }
 
+	  bool sht_ok = sht40_read(&sht_temp, &sht_humid);
+
+	  if (bme_ok && sht_ok) {
+		  int32_t bme_temp = (int32_t) packet.temp_celcius;
+		  uint32_t bme_humid = packet.humid_percent / 10U;
+
+		  // Check to ensure that there isn't a huge discrepancy in sensor readings
+		  int32_t temp_diff = bme_temp - sht_temp;
+		  if (temp_diff < 0) temp_diff = -temp_diff;
+		  int32_t humid_diff = (int32_t) bme_humid - (int32_t) sht_humid;
+		  if (humid_diff < 0) humid_diff = -humid_diff;
+
+		  char msg[100];
 		  int n = snprintf(msg, sizeof(msg),
-				  "Temp: %ld | Humidity: %lu | PRessure: %lu \r\n",
-				  (long)(int32_t)converted.temp_celcius,
-				  (unsigned long)converted.humid_percent,
-				  (unsigned long)converted.pressure_pascals);
+				  "BME: T=%ld H=%lu P=%lu | SHT: T=%ld H=%lu\r\n",
+				  (long)bme_temp,
+				  (unsigned long)bme_humid,
+				  (unsigned long)packet.pressure_pascals,
+				  (long)sht_temp,
+				  (unsigned long)sht_humid);
 
-		  HAL_UART_Transmit(&hlpuart1, (uint8_t *)msg, n, 100);
+			HAL_UART_Transmit(&hlpuart1, (uint8_t *)msg, n, 100U);
 
-		  if (packet.valid) {
+		  if (temp_diff <= TEMP_TOLERANCE && humid_diff <= HUMID_TOLERANCE) {
 			  data_payload_t measurement = {
-					  .temperature = (int32_t)packet.temp_celcius,
-					  .humidity = packet.humid_percent / 10U,
-					  .battery = battery_read()
+					  .temperature = bme_temp,
+					  .humidity = bme_humid,
+					  .battery = battery_read(),
+					  .pressure = packet.pressure_pascals
 			  };
 
-
-
-			  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_7, GPIO_PIN_SET);
-
 			  if (network_report(&measurement)) {
-				  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
+				  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_7);
 			  } else {
-				  //HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
+				  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
 			  }
-		  } else {
-			  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_7, GPIO_PIN_RESET);
-			  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
 		  }
-
-		  osDelay(5U * osKernelGetTickFreq());
 	  }
+
+	  osDelay(SENSOR_REPORT_INTERVAL * osKernelGetTickFreq());
+
 	#else
 		packet_t pkt;
 

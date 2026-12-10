@@ -83,6 +83,7 @@ size_t protocol_encode(const packet_t *pkt, uint8_t *buf, size_t capacity) {
 			write_u32(&buf[6], (uint32_t)pkt->data.temperature);
 			write_u32(&buf[10], (uint32_t)pkt->data.humidity);
 			write_u16(&buf[14], pkt->data.battery);
+			write_u32(&buf[16], pkt->data.pressure);
 			break;
 		case PACKET_COMMAND:
 			write_u16(&buf[6], pkt->command.ack_seq);
@@ -123,6 +124,7 @@ bool protocol_decode(const uint8_t *buf, size_t len, packet_t *pkt) {
 			decoded.data.temperature = read_i32(&buf[6]);
 			decoded.data.humidity = read_u32(&buf[10]);
 			decoded.data.battery = read_u16(&buf[14]);
+			decoded.data.pressure = read_u32(&buf[16]);
 			break;
 		case PACKET_COMMAND:
 			decoded.command.ack_seq = read_u16(&buf[6]);
