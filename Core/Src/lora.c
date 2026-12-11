@@ -4,7 +4,7 @@
 #include <string.h>
 
 extern SPI_HandleTypeDef hspi1;
-extern osSemaphoreId_t lora_irq_sem;
+osSemaphoreId_t lora_irq_sem = NULL;
 
 // Utility function. Waits for SX1262 to be ready to accept another command
 // Times out after 100ms
@@ -219,4 +219,10 @@ int lora_receive(uint8_t *buf, uint8_t maxlen, uint32_t timeout_ms) {
 	spi_command(rd, 3 + len);
 	memcpy(buf, &rd[3], len);
 	return len;
+}
+
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin) {
+	if (GPIO_Pin == GPIO_PIN_6 && lora_irq_sem != NULL) {
+		osSemaphoreRelease(lora_irq_sem);
+	}
 }
