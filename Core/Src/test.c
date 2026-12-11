@@ -11,6 +11,7 @@ void test_oled_button(double* data) {
 
 	oled_init();
 	uint8_t points_to_plot = STANDARD_POINTS_TO_PLOT;
+	size_t head_idx = 0;
 
 	for (;;) {
 		if (change_format) {
@@ -26,9 +27,11 @@ void test_oled_button(double* data) {
 			}
 		}
 
-		plot_data(data, 64, points_to_plot);
+		head_idx = (head_idx + 1) % 64;
 
-		osDelay(100);
+		plot_data(data, 64, points_to_plot, head_idx);
+
+		osDelay(300);
 	}
 }
 
@@ -64,7 +67,7 @@ void test_simulate_stream_data(double* data) {
     for(;;) {
         data[idx] = get_random_double(min, max);
         idx = (idx + 1) % NUM_SAMPLES;
-        osDelay(1000);
+        osDelay(100);
     }
 }
 

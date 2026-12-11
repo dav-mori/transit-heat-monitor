@@ -83,24 +83,24 @@ static void reset(void) {
     ssd1306_SetCursor(0, 0);
 }
 
-void plot_data(double* data, size_t data_len, size_t window) {
+void plot_data(double* data, size_t data_len, size_t window, uint8_t head_index) {
     if (data == NULL || data_len == 0 || window == 0) {
         return;
     }
-
-    size_t start = data_len - window;  // asked AI about how to get the most recent data from the data pointer
 
     // find the lowest and the highest value in the data segment
 
     double low = DBL_MAX;
     double high = -DBL_MAX;
-    for (size_t i = start; i < data_len; i++) {
-        if (low > data[i]) {
-            low = data[i];
+    for (size_t i = 0; i < window; i++) {
+    	size_t idx = (head_index + i) % data_len;
+
+        if (low > data[idx]) {
+            low = data[idx];
         }
 
-        if (high < data[i]) {
-            high = data[i];
+        if (high < data[idx]) {
+            high = data[idx];
         }
     }
 
@@ -111,9 +111,10 @@ void plot_data(double* data, size_t data_len, size_t window) {
 
     double count = 0.0;
 
-    for (size_t i = start; i < data_len; i++) {
+    for (size_t i = 0; i < window; i++) {
+    	size_t idx = (head_index + i) % data_len;
 		const int NUM_INCREMENTS = 40;
-		int x = 10 + (i - start + 1) * X_AXIS_INCREMENT;
+		int x = 10 + (i + 1) * X_AXIS_INCREMENT;
 
 		count += data[i];
 
@@ -121,7 +122,7 @@ void plot_data(double* data, size_t data_len, size_t window) {
 			float bin_min = low + k * increment;
 			float bin_max = low + (k + 1) * increment;
 
-			if ((data[i] >= bin_min) && (data[i] <= bin_max)) {
+			if ((data[idx] >= bin_min) && (data[idx] <= bin_max)) {
 				// draw a rectangle that's black to reset the data point
 				ssd1306_DrawRectangle(x, 10, x, 10 + Y_AXIS_LEN, Black);
 
