@@ -164,24 +164,25 @@ int main(void)
 
   HAL_TIM_Base_Start_IT(&htim2);
 
-  battery_init();
-  bme_init(&hi2c1, QUICK_START_FORCED);
-  sht40_init();
-  alarm_init();
-
-  if (!lora_init()) {
-	while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
-  }
-
-  #if IS_SENSOR
-  	  if (!network_conn_init(0x07)) {
-  		  while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
-  	  }
-  #else
-  	  if(!network_conn_init(ADDR_BASE)) {
-  		  while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
-  	  }
-  #endif
+  /* TODO: uncomment out */
+//  battery_init();
+//  bme_init(&hi2c1, QUICK_START_FORCED);
+//  sht40_init();
+//  alarm_init();
+//
+//  if (!lora_init()) {
+//	while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
+//  }
+//
+//  #if IS_SENSOR
+//  	  if (!network_conn_init(0x07)) {
+//  		  while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
+//  	  }
+//  #else
+//  	  if(!network_conn_init(ADDR_BASE)) {
+//  		  while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
+//  	  }
+//  #endif
   /* USER CODE END 2 */
 
   /* Init scheduler */
@@ -905,8 +906,6 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 		last_btn_tick = now;
 		imax_on = !imax_on; // asked AI about reviewing handlers
 		change_format = true;
-
-		print(&hlpuart1, "hi", NEW_LINE);
 	}
   }
 
