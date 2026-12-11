@@ -6,6 +6,7 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <math.h>
+#include <stdbool.h>
 
 #define FOUR_BYTE         (32)
 #define THREE_BYTE        (24)

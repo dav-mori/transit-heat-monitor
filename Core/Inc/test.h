@@ -11,8 +11,8 @@
 #include "cmsis_os.h"
 
 /* BASE STATION INTEGRATION WITH OLED */
-void test_base_station_setup(double* data);
-
+void test_base_station_read_data_task_2(void);
+void test_oled_button(double* data);
 
 /* OLED TESTS */
 void test_oled_screen(void);

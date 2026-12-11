@@ -1,26 +1,54 @@
 #include "test.h"
 
+extern volatile bool change_format;
+extern volatile bool imax_on;
+
+void test_oled_button(double* data) {
+
+#define STANDARD_POINTS_TO_PLOT (10)
+#define IMAX_POINTS_TO_PLOT (16)
+
+	oled_init();
+	uint8_t points_to_plot = STANDARD_POINTS_TO_PLOT;
+
+	for (;;) {
+		if (change_format) {
+			change_format = false;
+
+			if (imax_on) {
+				points_to_plot = IMAX_POINTS_TO_PLOT;
+				imax_init();
+			}
+			else {
+				points_to_plot = STANDARD_POINTS_TO_PLOT;
+				oled_init();
+			}
+		}
+
+		plot_data(data, 64, points_to_plot);
+	}
+}
 
 /* TODO FUNCTION FOR TESTING */
 void test_base_station_read_data_task_2(void) {
-	lora_queue_init(LORA_QUEUE_SIZE);
-
-	for(;;)
-	{
-	/* Looked up how to use flags on RTOS */
-
-		uint32_t flags = osThreadFlagsWait(LORA_RECEIVE_FLAG, osFlagsWaitAny, osWaitForever);
-
-		if (flags & LORA_RECEIVE_FLAG != 0U) {
-			read_data(&hi2c1, data);
-			convert_data(&hi2c1, data, converted_data);
-			bme_packet_s packet = packet_data(converted_data->temp_celcius, converted_data->pressure_pascals, converted_data->humid_percent);
-			bme_queue_push(&packet);
-		}
-	}
-
-	free(data);
-	free(converted_data);
+//	lora_queue_init(LORA_QUEUE_SIZE);
+//
+//	for(;;)
+//	{
+//	/* Looked up how to use flags on RTOS */
+//
+//		uint32_t flags = osThreadFlagsWait(LORA_RECEIVE_FLAG, osFlagsWaitAny, osWaitForever);
+//
+//		if (flags & LORA_RECEIVE_FLAG != 0U) {
+//			read_data(&hi2c1, data);
+//			convert_data(&hi2c1, data, converted_data);
+//			bme_packet_s packet = packet_data(converted_data->temp_celcius, converted_data->pressure_pascals, converted_data->humid_percent);
+//			bme_queue_push(&packet);
+//		}
+//	}
+//
+//	free(data);
+//	free(converted_data);
 }
 
 void test_simulate_stream_data(double* data) {
@@ -28,7 +56,7 @@ void test_simulate_stream_data(double* data) {
     double max = 22.0;
     size_t idx = 0;
 
-#define NUM_SAMPLES (10)
+#define NUM_SAMPLES (64)
 
     for(;;) {
         data[idx] = get_random_double(min, max);
@@ -37,27 +65,29 @@ void test_simulate_stream_data(double* data) {
     }
 }
 
+/* The functions below were written before plot_data() was edited so the tests need to be fixed */
+
 void test_oled_data_display(double* data, UART_HandleTypeDef* hlpuart1) {
 #define NUM_SAMPLES (10)
-
-    oled_init();
-
-    for(;;) {
-        plot_data(data, NUM_SAMPLES);
-        osDelay(1000);
-    }
+//
+//    oled_init();
+//
+//    for(;;) {
+//        plot_data(data, NUM_SAMPLES);
+//        osDelay(1000);
+//    }
 }
 
 void test_oled_screen(void) {
     oled_init();
-
-    double data[10] = {20.1, 20.2, 20.3, 20.4, 20.5, 20.6, 20.7, 20.8, 20.9, 21.0};
-
-    plot_data(data, 10);
-
-    for(;;) {
-        osDelay(1000);
-    }
+//
+//    double data[10] = {20.1, 20.2, 20.3, 20.4, 20.5, 20.6, 20.7, 20.8, 20.9, 21.0};
+//
+//    plot_data(data, 10);
+//
+//    for(;;) {
+//        osDelay(1000);
+//    }
 }
 
 void test_interrupt_read_data_task_1(void) {
