@@ -72,13 +72,19 @@ void oled_init(void) {
     ssd1306_UpdateScreen();
 }
 
+void imax_init(void) {
+	ssd1306_Fill(Black);
+	draw_long_axis();
+	ssd1306_UpdateScreen();
+}
+
 static void reset(void) {
     ssd1306_Fill(Black);
     ssd1306_SetCursor(0, 0);
 }
 
-void plot_data(double* data, uint8_t len) {
-    if (len != DATA_LEN || len != LONG_DATA_LEN) {
+void plot_data(double* data, size_t data_len, size_t window, uint8_t head_index) {
+    if (data == NULL || data_len == 0 || window == 0) {
         return;
     }
 
@@ -86,13 +92,15 @@ void plot_data(double* data, uint8_t len) {
 
     double low = DBL_MAX;
     double high = -DBL_MAX;
-    for (size_t i = 0; i < len; i++) {
-        if (low > data[i]) {
-            low = data[i];
+    for (size_t i = 0; i < window; i++) {
+    	size_t idx = (head_index + i) % data_len;
+
+        if (low > data[idx]) {
+            low = data[idx];
         }
 
-        if (high < data[i]) {
-            high = data[i];
+        if (high < data[idx]) {
+            high = data[idx];
         }
     }
 
@@ -103,41 +111,33 @@ void plot_data(double* data, uint8_t len) {
 
     double count = 0.0;
 
-    for (size_t i = 0; i < len; i++) {
-        const int NUM_INCREMENTS = 40;
-        int x = 10 + (i + 1) * X_AXIS_INCREMENT;
-        
-        count += data[i];
+    for (size_t i = 0; i < window; i++) {
+    	size_t idx = (head_index + i) % data_len;
+		const int NUM_INCREMENTS = 40;
+		int x = 10 + (i + 1) * X_AXIS_INCREMENT;
 
-        for (size_t k = 0; k < NUM_INCREMENTS; k++) {
-            float bin_min = low + k * increment;
-            float bin_max = low + (k + 1) * increment;            
+		count += data[i];
 
-            if ((data[i] >= bin_min) && (data[i] <= bin_max)) {
-                // draw a rectangle that's black to reset the data point
-                ssd1306_DrawRectangle(x, 10, x, 10 + Y_AXIS_LEN, Black);
+		for (size_t k = 0; k < NUM_INCREMENTS; k++) {
+			float bin_min = low + k * increment;
+			float bin_max = low + (k + 1) * increment;
 
-                uint8_t y = 10 + Y_AXIS_LEN - k;
-                ssd1306_DrawPixel(x, y, White);
-                break;
-            }
-        }
+			if ((data[idx] >= bin_min) && (data[idx] <= bin_max)) {
+				// draw a rectangle that's black to reset the data point
+				ssd1306_DrawRectangle(x, 10, x, 10 + Y_AXIS_LEN, Black);
+
+				uint8_t y = 10 + Y_AXIS_LEN - k;
+				ssd1306_DrawPixel(x, y, White);
+				break;
+			}
+		}
     }
 
-    double average = count / ((double) len);
-
-    draw_average(average);
-
-    ssd1306_DrawPixel(50, 50, White);
+	if (!imax_on) {
+		double average = count / ((double) window);
+		draw_average(average);
+		ssd1306_DrawPixel(50, 50, White);
+	}
 
     ssd1306_UpdateScreen();
-}
-
-void check_plot_data(double* data) {
-    if (imax_on) {
-        plot_data(data, LONG_DATA_LEN);
-    }
-    else {
-        plot_data(data, DATA_LEN);
-    }
 }

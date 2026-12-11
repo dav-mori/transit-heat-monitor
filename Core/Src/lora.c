@@ -4,20 +4,7 @@
 #include <string.h>
 
 extern SPI_HandleTypeDef hspi1;
-
-#define NSS_GROUP GPIOD
-#define NSS_PIN GPIO_PIN_14 // D10
-#define RESET_GROUP GPIOF
-#define RESET_PIN GPIO_PIN_12 // D8
-#define BUSY_GROUP GPIOF
-#define BUSY_PIN GPIO_PIN_13 // D7
-#define DIO1_GROUP GPIOD
-#define DIO1_PIN GPIO_PIN_6 //
-
-#define LORA_FREQ_HZ 915000000UL // US ISM Band
-#define TX_POWER 14 // dBm, -9 to 22 range
-
-static osSemaphoreId_t lora_irq_sem = NULL;
+extern osSemaphoreId_t lora_irq_sem;
 
 // Utility function. Waits for SX1262 to be ready to accept another command
 // Times out after 100ms
@@ -232,10 +219,4 @@ int lora_receive(uint8_t *buf, uint8_t maxlen, uint32_t timeout_ms) {
 	spi_command(rd, 3 + len);
 	memcpy(buf, &rd[3], len);
 	return len;
-}
-
-void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin) {
-	if (GPIO_Pin == DIO1_PIN && lora_irq_sem != NULL) {
-		osSemaphoreRelease(lora_irq_sem);
-	}
 }

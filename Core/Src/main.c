@@ -26,13 +26,21 @@
 #include "lora_packet.h"
 #include "network.h"
 #include "battery.h"
+#include "common.h"
+#include "print.h"
 #include "bme.h"
+#include "calculations.h"
 #include "bme_packet.h"
 //#include "storage.h"
 #include "sht40.h"
 #include "alarm.h"
 #include "wbgt.h"
 #include <stdio.h>
+#include "test.h"
+#include "battery.h"
+#include "network.h"
+#include "lora.h"
+
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -71,11 +79,12 @@ SPI_HandleTypeDef hspi1;
 TIM_HandleTypeDef htim2;
 TIM_HandleTypeDef htim7;
 
-/* Definitions for defaultTask */
-osThreadId_t defaultTaskHandle;
-const osThreadAttr_t defaultTask_attributes = {
-  .name = "defaultTask",
-  .stack_size = 1024 * 4,
+DMA_HandleTypeDef hdma_dma_generator0;
+/* Definitions for task_1 */
+osThreadId_t task_1Handle;
+const osThreadAttr_t task_1_attributes = {
+  .name = "task_1",
+  .stack_size = 128 * 4,
   .priority = (osPriority_t) osPriorityNormal,
 };
 /* Definitions for task_1 */
@@ -90,7 +99,7 @@ osThreadId_t task_2Handle;
 const osThreadAttr_t task_2_attributes = {
   .name = "task_2",
   .stack_size = 1024 * 4,
-  .priority = (osPriority_t) osPriorityBelowNormal,
+  .priority = (osPriority_t) osPriorityBelowNormal
 };
 /* USER CODE BEGIN PV */
 
@@ -101,9 +110,9 @@ void SystemClock_Config(void);
 static void MX_GPIO_Init(void);
 static void MX_DMA_Init(void);
 static void MX_ADC1_Init(void);
+
 static void MX_I2C1_Init(void);
 static void MX_LPUART1_UART_Init(void);
-static void MX_SPI1_Init(void);
 static void MX_TIM2_Init(void);
 static void MX_DAC1_Init(void);
 static void MX_TIM7_Init(void);
@@ -111,13 +120,26 @@ void StartDefaultTask(void *argument);
 void start_task_1(void *argument);
 void start_task_2(void *argument);
 
+static void MX_ADC1_Init(void);
+static void MX_SPI1_Init(void);
+void start_task_1(void *argument);
+void start_task_2(void *argument);
+
+
 /* USER CODE BEGIN PFP */
 
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+volatile bool imax_on = false;
+volatile bool change_format = false;
 
+osSemaphoreId_t lora_irq_sem = NULL;
+
+#define DEBOUNCE_MS 30U // I asked AI how to debounce a button in a handler
+
+static volatile uint32_t last_btn_tick = 0U;
 /* USER CODE END 0 */
 
 /**
@@ -151,12 +173,14 @@ int main(void)
   MX_GPIO_Init();
   MX_DMA_Init();
   MX_ADC1_Init();
+
   MX_I2C1_Init();
   MX_LPUART1_UART_Init();
-  MX_SPI1_Init();
   MX_TIM2_Init();
   MX_DAC1_Init();
   MX_TIM7_Init();
+
+  MX_SPI1_Init();
   /* USER CODE BEGIN 2 */
   // Init debugging LEDs manually
   __HAL_RCC_GPIOB_CLK_ENABLE();
@@ -196,6 +220,7 @@ int main(void)
   		  while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
   	  }
   #endif
+  HAL_TIM_Base_Start_IT(&htim2);
   /* USER CODE END 2 */
 
   /* Init scheduler */
@@ -248,7 +273,6 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -517,7 +541,7 @@ static void MX_SPI1_Init(void)
   hspi1.Instance = SPI1;
   hspi1.Init.Mode = SPI_MODE_MASTER;
   hspi1.Init.Direction = SPI_DIRECTION_2LINES;
-  hspi1.Init.DataSize = SPI_DATASIZE_8BIT;
+  hspi1.Init.DataSize = SPI_DATASIZE_4BIT;
   hspi1.Init.CLKPolarity = SPI_POLARITY_LOW;
   hspi1.Init.CLKPhase = SPI_PHASE_1EDGE;
   hspi1.Init.NSS = SPI_NSS_SOFT;
@@ -610,6 +634,7 @@ static void MX_TIM2_Init(void)
 }
 
 /**
+<<<<<<< Updated upstream
   * @brief TIM7 Initialization Function
   * @param None
   * @retval None
@@ -649,6 +674,11 @@ static void MX_TIM7_Init(void)
 
 /**
   * Enable DMA controller clock
+=======
+  * Enable DMA controller clock
+  * Configure DMA for memory to memory transfers
+  *   hdma_dma_generator0
+>>>>>>> Stashed changes
   */
 static void MX_DMA_Init(void)
 {
@@ -661,6 +691,20 @@ static void MX_DMA_Init(void)
   /* DMA1_Channel1_IRQn interrupt configuration */
   HAL_NVIC_SetPriority(DMA1_Channel1_IRQn, 5, 0);
   HAL_NVIC_EnableIRQ(DMA1_Channel1_IRQn);
+  /* Configure DMA request hdma_dma_generator0 on DMA1_Channel1 */
+  hdma_dma_generator0.Instance = DMA1_Channel1;
+  hdma_dma_generator0.Init.Request = DMA_REQUEST_GENERATOR0;
+  hdma_dma_generator0.Init.Direction = DMA_PERIPH_TO_MEMORY;
+  hdma_dma_generator0.Init.PeriphInc = DMA_PINC_DISABLE;
+  hdma_dma_generator0.Init.MemInc = DMA_MINC_ENABLE;
+  hdma_dma_generator0.Init.PeriphDataAlignment = DMA_PDATAALIGN_BYTE;
+  hdma_dma_generator0.Init.MemDataAlignment = DMA_MDATAALIGN_BYTE;
+  hdma_dma_generator0.Init.Mode = DMA_NORMAL;
+  hdma_dma_generator0.Init.Priority = DMA_PRIORITY_LOW;
+  if (HAL_DMA_Init(&hdma_dma_generator0) != HAL_OK)
+  {
+    Error_Handler( );
+  }
 
 }
 
@@ -687,6 +731,9 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOG_CLK_ENABLE();
   HAL_PWREx_EnableVddIO2();
 
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_7, GPIO_PIN_RESET);
+
   /*Configure GPIO pins : PE2 PE3 */
   GPIO_InitStruct.Pin = GPIO_PIN_2|GPIO_PIN_3;
   GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
@@ -694,6 +741,12 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   GPIO_InitStruct.Alternate = GPIO_AF13_SAI1;
   HAL_GPIO_Init(GPIOE, &GPIO_InitStruct);
+
+  /*Configure GPIO pin : PC13 */
+  GPIO_InitStruct.Pin = GPIO_PIN_13;
+  GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
 
   /*Configure GPIO pins : PF0 PF1 PF2 */
   GPIO_InitStruct.Pin = GPIO_PIN_0|GPIO_PIN_1|GPIO_PIN_2;
@@ -847,10 +900,22 @@ static void MX_GPIO_Init(void)
 
   /*Configure GPIO pins : PB3 PB4 PB5 */
   GPIO_InitStruct.Pin = GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  HAL_GPIO_Init(GPIOD, &GPIO_InitStruct);
+
+  /*Configure GPIO pins : PB4 PB5 */
+  GPIO_InitStruct.Pin = GPIO_PIN_4|GPIO_PIN_5;
   GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
   GPIO_InitStruct.Alternate = GPIO_AF6_SPI3;
+  HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+
+  /*Configure GPIO pin : PB7 */
+  GPIO_InitStruct.Pin = GPIO_PIN_7;
+  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
 
   /*Configure GPIO pin : PE0 */
@@ -865,23 +930,55 @@ static void MX_GPIO_Init(void)
   HAL_NVIC_SetPriority(EXTI9_5_IRQn, 5, 0);
   HAL_NVIC_EnableIRQ(EXTI9_5_IRQn);
 
+  HAL_NVIC_SetPriority(EXTI15_10_IRQn, 5, 0);
+  HAL_NVIC_EnableIRQ(EXTI15_10_IRQn);
+
   /* USER CODE BEGIN MX_GPIO_Init_2 */
 
   /* USER CODE END MX_GPIO_Init_2 */
 }
 
 /* USER CODE BEGIN 4 */
+double test_data[64] = {0.0};
+
+/* For the button interrupt */
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
+{
+  if (GPIO_Pin == GPIO_PIN_13)
+  {
+    uint32_t now = HAL_GetTick();
+	if ((now - last_btn_tick) >= DEBOUNCE_MS) {
+		last_btn_tick = now;
+		imax_on = !imax_on; // asked AI about reviewing handlers
+		change_format = true;
+	}
+  }
+
+  if (GPIO_Pin == GPIO_PIN_6)
+  {
+
+	if (GPIO_Pin == DIO1_PIN && lora_irq_sem != NULL) {
+		osSemaphoreRelease(lora_irq_sem);
+	}
+
+	if (task_2Handle != NULL) {
+		osThreadFlagsSet(task_2Handle, LORA_RECEIVE_FLAG);
+	}
+  }
+}
+
+/* For the LORA received data interrupt */
 
 /* USER CODE END 4 */
 
-/* USER CODE BEGIN Header_StartDefaultTask */
+/* USER CODE BEGIN Header_start_task_1 */
 /**
-  * @brief  Function implementing the defaultTask thread.
+  * @brief  Function implementing the task_1 thread.
   * @param  argument: Not used
   * @retval None
   */
-/* USER CODE END Header_StartDefaultTask */
-void StartDefaultTask(void *argument)
+/* USER CODE END Header_start_task_1 */
+void start_task_1(void *argument)
 {
   /* USER CODE BEGIN 5 */
   /* Infinite loop */
@@ -1043,6 +1140,27 @@ void start_task_2(void *argument)
 			HAL_UART_Transmit(&hlpuart1, (const uint8_t *)msg, n, 100);
       #endif
   }
+	test_oled_button(test_data);
+  /* USER CODE END 5 */
+}
+
+/* USER CODE BEGIN Header_start_task_2 */
+/**
+* @brief Function implementing the task_2 thread.
+* @param argument: Not used
+* @retval None
+*/
+/* USER CODE END Header_start_task_2 */
+void start_task_2(void *argument)
+{
+  /* USER CODE BEGIN start_task_2 */
+
+	/* USER CODE BEGIN start_task_2 */
+	  /* USER CODE END start_task_2 */
+
+  /* Infinite loop */
+
+	 test_simulate_stream_data(test_data);
   /* USER CODE END start_task_2 */
 }
 
