@@ -32,7 +32,10 @@
 #include "sht40.h"
 #include "alarm.h"
 #include "wbgt.h"
+#include "oled.h"
+
 #include <stdio.h>
+#include <math.h>
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -93,7 +96,15 @@ const osThreadAttr_t task_2_attributes = {
   .priority = (osPriority_t) osPriorityBelowNormal,
 };
 /* USER CODE BEGIN PV */
+volatile bool imax_on = false;
 
+#if !IS_SENSOR
+#define OLED_HISTORY_SIZE 10U
+
+static double wbgt_history[OLED_HISTORY_SIZE];
+static uint8_t wbgt_count = 0;
+static uint8_t wbgt_head = 0;
+#endif
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -866,6 +877,11 @@ static void MX_GPIO_Init(void)
   HAL_NVIC_EnableIRQ(EXTI9_5_IRQn);
 
   /* USER CODE BEGIN MX_GPIO_Init_2 */
+  GPIO_InitTypeDef button = {0};
+  button.Pin = GPIO_PIN_13;
+  button.Mode = GPIO_MODE_INPUT;
+  button.Pull = GPIO_NOPULL;
+  HAL_GPIO_Init(GPIOC, &button);
 
   /* USER CODE END MX_GPIO_Init_2 */
 }
@@ -913,6 +929,7 @@ void start_task_1(void *argument)
 		if(!lora_irq_init()) {
 			Error_Handler();
 		}
+		oled_init();
   #endif
 
   /* Infinite loop */
@@ -1004,22 +1021,59 @@ void start_task_2(void *argument)
 
   packet_t pkt;
 
+  bool previous_button = false;
+  uint32_t last_press = HAL_GetTick() - 200U;
+
   for (;;) {
-	  if (!lora_queue_pop(&pkt)) continue;
+	  #if IS_SENSOR
+	    if (!lora_queue_pop(&pkt)) continue;
+	  #else
+	    bool pressed = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_13) == GPIO_PIN_SET;
+
+	    if (pressed && !previous_button && HAL_GetTick() - last_press >= 200U) {
+	    	last_press = HAL_GetTick();
+	    	imax_on = !imax_on;
+	    	HAL_GPIO_WritePin(GPIOC, GPIO_PIN_7, imax_on ? GPIO_PIN_SET : GPIO_PIN_RESET);
+
+	    	if (wbgt_count > 0) {
+	    		plot_data(wbgt_history, OLED_HISTORY_SIZE, wbgt_count, wbgt_head);
+	    	} else if (imax_on) {
+	    		imax_init();
+	    	} else {
+	    		oled_init();
+	    	}
+	    }
+	    previous_button = pressed;
+	    if (osMessageQueueGet(loraQueueHandle, &pkt, NULL, (osKernelGetTickFreq() + 49U) / 50U) != osOK) {
+	    	continue;
+	    }
+	  #endif
 
 	  #if IS_SENSOR
-
 	  	if (network_report(&pkt.data)) {
 	    	HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_7);
 	    } else {
 	    	HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
 	    }
       #else
+
+
 		  	double wbgt = wbgt_estimate(
 	        		pkt.data.temperature,
 					pkt.data.humidity,
 					pkt.data.pressure
 	        );
+
+		  	if (isfinite(wbgt)) {
+		  		if (wbgt_count < OLED_HISTORY_SIZE) {
+		  			wbgt_history[wbgt_count++] = wbgt;
+		  		} else {
+		  			wbgt_history[wbgt_head] = wbgt;
+			  		wbgt_head = (wbgt_head + 1U) % OLED_HISTORY_SIZE;
+		  		}
+
+			  	plot_data(wbgt_history, OLED_HISTORY_SIZE, wbgt_count, wbgt_head);
+		  	}
 
 	        // Sound over-heat alarm if applicable
 	        if (wbgt > 40) {
