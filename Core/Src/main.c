@@ -935,8 +935,13 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 /* USER CODE END Header_start_task_1 */
 void start_task_1(void *argument)
 {
+	/* USER CODE BEGIN 5 */
+
   /* USER CODE BEGIN 5 */
 	test_oled_button(test_data);
+//	for(;;) {
+//		osDelay(1000);
+//	}
   /* USER CODE END 5 */
 }
 
@@ -950,8 +955,13 @@ void start_task_1(void *argument)
 void start_task_2(void *argument)
 {
   /* USER CODE BEGIN start_task_2 */
+
+	/* USER CODE BEGIN start_task_2 */
+	  /* USER CODE END start_task_2 */
+
   /* Infinite loop */
-	test_simulate_stream_data(test_data);
+
+	 test_simulate_stream_data(test_data);
   /* USER CODE END start_task_2 */
 }
 

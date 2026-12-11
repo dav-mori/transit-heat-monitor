@@ -2,6 +2,7 @@
 
 extern volatile bool change_format;
 extern volatile bool imax_on;
+extern UART_HandleTypeDef hlpuart1;
 
 void test_oled_button(double* data) {
 
@@ -26,6 +27,8 @@ void test_oled_button(double* data) {
 		}
 
 		plot_data(data, 64, points_to_plot);
+
+		osDelay(100);
 	}
 }
 
