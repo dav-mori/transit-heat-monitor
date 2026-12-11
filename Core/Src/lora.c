@@ -50,7 +50,7 @@ static uint16_t get_irq(void) {
 	return (uint16_t)((c[2] << 8) | c[3]);
 }
 
-// Clear radio's interrup status register
+// Clear radio's interrupt status register
 static void clear_irq(void) {
 	CMD(0x02, 0x03, 0xFF);
 }

@@ -23,12 +23,15 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "lora.h"
+#include "lora_packet.h"
 #include "network.h"
 #include "battery.h"
 #include "bme.h"
 #include "bme_packet.h"
+//#include "storage.h"
 #include "sht40.h"
 #include "alarm.h"
+#include "wbgt.h"
 #include <stdio.h>
 /* USER CODE END Includes */
 
@@ -39,11 +42,13 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define IS_SENSOR 1
-#define SENSOR_REPORT_INTERVAL 5U
+#define IS_SENSOR 0
+#define SENSOR_REPORT_INTERVAL 3U
 
 #define TEMP_TOLERANCE 50000U
 #define HUMID_TOLERANCE 50000U
+
+#define BME_READ_FLAG (1U << 0)
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -73,6 +78,20 @@ const osThreadAttr_t defaultTask_attributes = {
   .stack_size = 1024 * 4,
   .priority = (osPriority_t) osPriorityNormal,
 };
+/* Definitions for task_1 */
+osThreadId_t task_1Handle;
+const osThreadAttr_t task_1_attributes = {
+  .name = "task_1",
+  .stack_size = 1024 * 4,
+  .priority = (osPriority_t) osPriorityNormal,
+};
+/* Definitions for task_2 */
+osThreadId_t task_2Handle;
+const osThreadAttr_t task_2_attributes = {
+  .name = "task_2",
+  .stack_size = 1024 * 4,
+  .priority = (osPriority_t) osPriorityBelowNormal,
+};
 /* USER CODE BEGIN PV */
 
 /* USER CODE END PV */
@@ -89,6 +108,8 @@ static void MX_TIM2_Init(void);
 static void MX_DAC1_Init(void);
 static void MX_TIM7_Init(void);
 void StartDefaultTask(void *argument);
+void start_task_1(void *argument);
+void start_task_2(void *argument);
 
 /* USER CODE BEGIN PFP */
 
@@ -137,6 +158,7 @@ int main(void)
   MX_DAC1_Init();
   MX_TIM7_Init();
   /* USER CODE BEGIN 2 */
+  // Init debugging LEDs manually
   __HAL_RCC_GPIOB_CLK_ENABLE();
   __HAL_RCC_GPIOC_CLK_ENABLE();
   GPIO_InitTypeDef led = { 0 };
@@ -146,20 +168,25 @@ int main(void)
   led.Pin = GPIO_PIN_7;
   HAL_GPIO_Init(GPIOC, &led);
 
+  // Confirm Successful Boot
   char bat[128];
-  int b = snprintf(bat, sizeof(bat), "Hello\r\n");
-
+  int b = snprintf(bat, sizeof(bat), "Booting...\r\n");
   HAL_UART_Transmit(&hlpuart1, (const uint8_t *)bat, b, 100);
 
-  battery_init();
-  bme_init(&hi2c1, QUICK_START_FORCED);
-  sht40_init();
-  alarm_init();
+  // Init Other Code
+  #if IS_SENSOR
+    battery_init();
+    bme_init(&hi2c1, QUICK_START_FORCED);
+    sht40_init();
+  #else
+     alarm_init();
+  #endif
 
   if (!lora_init()) {
 	while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
   }
 
+  // Establish network connection init
   #if IS_SENSOR
   	  if (!network_conn_init(0x07)) {
   		  while (1) { HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14); HAL_Delay(100); }
@@ -187,12 +214,22 @@ int main(void)
   /* USER CODE END RTOS_TIMERS */
 
   /* USER CODE BEGIN RTOS_QUEUES */
-  /* add queues, ... */
+  lora_queue_init(LORA_QUEUE_SIZE);
+
+  if (loraQueueHandle == NULL) {
+	  Error_Handler();
+  }
   /* USER CODE END RTOS_QUEUES */
 
   /* Create the thread(s) */
   /* creation of defaultTask */
-  defaultTaskHandle = osThreadNew(StartDefaultTask, NULL, &defaultTask_attributes);
+  //defaultTaskHandle = osThreadNew(StartDefaultTask, NULL, &defaultTask_attributes);
+
+  /* creation of task_1 */
+  task_1Handle = osThreadNew(start_task_1, NULL, &task_1_attributes);
+
+  /* creation of task_2 */
+  task_2Handle = osThreadNew(start_task_2, NULL, &task_2_attributes);
 
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */
@@ -847,15 +884,45 @@ static void MX_GPIO_Init(void)
 void StartDefaultTask(void *argument)
 {
   /* USER CODE BEGIN 5 */
+  /* Infinite loop */
+//  for(;;)
+//  {
+//    osDelay(1);
+//  }
+  /* USER CODE END 5 */
+}
 
-	if (!lora_irq_init()) {
-		Error_Handler();
-	}
+/* USER CODE BEGIN Header_start_task_1 */
+/**
+* @brief Function implementing the task_1 thread.
+* @param argument: Not used
+* @retval None
+*/
+/* USER CODE END Header_start_task_1 */
+void start_task_1(void *argument)
+{
+  /* USER CODE BEGIN start_task_1 */
+  #if IS_SENSOR
+		__HAL_TIM_SET_COUNTER(&htim2, 0U);
+		__HAL_TIM_CLEAR_FLAG(&htim2, TIM_FLAG_UPDATE);
+
+		if (HAL_TIM_Base_Start_IT(&htim2) != HAL_OK) {
+			Error_Handler();
+		}
+  #else
+		if(!lora_irq_init()) {
+			Error_Handler();
+		}
+  #endif
 
   /* Infinite loop */
   for(;;)
   {
 	#if IS_SENSOR
+	  uint32_t flags = osThreadFlagsWait(BME_READ_FLAG, osFlagsWaitAny, osWaitForever);
+	  if ((flags & osFlagsError) != 0U) continue;
+	  if ((flags & BME_READ_FLAG) == 0U) continue;
+
 	  bme_data_s raw;
 	  bme_converted_data_s converted;
 	  bme_packet_s packet;
@@ -890,48 +957,93 @@ void StartDefaultTask(void *argument)
 		  if (humid_diff < 0) humid_diff = -humid_diff;
 
 		  if (temp_diff <= TEMP_TOLERANCE && humid_diff <= HUMID_TOLERANCE) {
-			  data_payload_t measurement = {
-					  .temperature = bme_temp,
-					  .humidity = bme_humid,
-					  .battery = battery_read(),
-					  .pressure = packet.pressure_pascals
-			  };
+			  packet_t measurement = {0};
 
-			  if (network_report(&measurement)) {
-				  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_7);
-			  } else {
-				  HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
-			  }
+			  measurement.data.temperature = bme_temp;
+			  measurement.data.humidity = bme_humid;
+			  measurement.data.battery = battery_read();
+			  measurement.data.pressure = packet.pressure_pascals;
+
+			  char msg[128];
+
+			  int n = snprintf(msg, sizeof(msg),
+								"Reading: Temp: %ld C\r\n",
+								(long)(bme_temp));
+
+			  HAL_UART_Transmit(&hlpuart1, (const uint8_t *)msg, n, 100);
+
+			  lora_queue_push(&measurement);
 		  }
 	  }
-
-	  osDelay(SENSOR_REPORT_INTERVAL * osKernelGetTickFreq());
 	#else
-		packet_t pkt;
+	  	  packet_t pkt;
+	  	  if (network_process(&pkt)) {
+	  		  lora_queue_push(&pkt);
+	  	  }
+	#endif
+  }
+  /* USER CODE END start_task_1 */
+}
 
-		if (network_process(&pkt)) {
+/* USER CODE BEGIN Header_start_task_2 */
+/**
+* @brief Function implementing the task_2 thread.
+* @param argument: Not used
+* @retval None
+*/
+/* USER CODE END Header_start_task_2 */
+void start_task_2(void *argument)
+{
+  /* USER CODE BEGIN start_task_2 */
+  /* Infinite loop */
+  #if IS_SENSOR
+    if (!lora_irq_init()) {
+	  Error_Handler();
+  }
+  #endif
+
+  packet_t pkt;
+
+  for (;;) {
+	  if (!lora_queue_pop(&pkt)) continue;
+
+	  #if IS_SENSOR
+
+	  	if (network_report(&pkt.data)) {
+	    	HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_7);
+	    } else {
+	    	HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_14);
+	    }
+      #else
+		  	double wbgt = wbgt_estimate(
+	        		pkt.data.temperature,
+					pkt.data.humidity,
+					pkt.data.pressure
+	        );
+
+	        // Sound over-heat alarm if applicable
+	        if (wbgt > 40) {
+				  sound_alarm();
+				  HAL_Delay(5000U);
+				  silence_alarm();
+			}
+
+	        // UART output
 			char msg[128];
 
 			int n = snprintf(msg, sizeof(msg),
-					"Node: %u | Seq: %u | Temp: %ld C | Humidity: %lu %% | Battery: %u mV\r\n",
+					"Node: %u | Seq: %u | Temp: %ld C | Humidity: %lu %% | Battery: %u mV | WBGT: %ld C\r\n",
 					(unsigned int)pkt.src,
 					(unsigned int)pkt.seq,
 					(long)(pkt.data.temperature/100),
 					(unsigned long)(pkt.data.humidity/100),
-					(unsigned int)pkt.data.battery);
+					(unsigned int)pkt.data.battery,
+					(long)wbgt);
 
 			HAL_UART_Transmit(&hlpuart1, (const uint8_t *)msg, n, 100);
-
-			if (pkt.data.temperature > 30) {
-				  sound_alarm();
-				  HAL_Delay(1000U);
-				  silence_alarm();
-			}
-		}
-	#endif
-    osDelay(1);
+      #endif
   }
-  /* USER CODE END 5 */
+  /* USER CODE END start_task_2 */
 }
 
 /**
@@ -952,7 +1064,13 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
     HAL_IncTick();
   }
   /* USER CODE BEGIN Callback 1 */
-
+  #if IS_SENSOR
+  	  if (htim->Instance == TIM2) {
+  		  if (task_1Handle != NULL) {
+  			  osThreadFlagsSet(task_1Handle, BME_READ_FLAG);
+  		  }
+  	  }
+  #endif
   /* USER CODE END Callback 1 */
 }
 

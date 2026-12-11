@@ -2,12 +2,14 @@
 #include "lora.h"
 #include "main.h"
 
+#include "cmsis_os2.h"
+
 #include <stdlib.h>
 #include <string.h>
 
 #define RX_TIMEOUT_MS 1000
 #define ACK_TIMEOUT_MS 500
-#define RESPONSE_DELAY_MS 10
+#define RESPONSE_DELAY_MS 100U
 #define MAX_ATTEMPTS 3
 #define RETRY_DELAY_MS 100U
 #define RETRY_JITTER_MS 500U
@@ -49,6 +51,13 @@ static bool is_base(uint8_t address) {
 
 static bool is_sensor(uint8_t address) {
 	return address != ADDR_BASE && address != ADDR_BROADCAST;
+}
+
+static void network_delay(uint32_t ms) {
+	uint32_t ticks = (uint32_t)(((uint64_t)ms * osKernelGetTickFreq() + 999U) / 1000U);
+	if (ticks > 0U) {
+		osDelay(ticks);
+	}
 }
 
 // Register device on network to enable sending
@@ -94,7 +103,7 @@ static bool send_reply(uint8_t dst, uint16_t ref_seq, bool accepted) {
 	} else {
 		pkt.nack.nack_seq = ref_seq;
 	}
-	HAL_Delay(RESPONSE_DELAY_MS);
+	network_delay(RESPONSE_DELAY_MS);
 	return send_packet(&pkt);
 }
 
@@ -184,13 +193,13 @@ bool network_report(const data_payload_t *data) {
 				}
 			}
 
-			HAL_Delay(RETRY_DELAY_MS + (rand() % (RETRY_JITTER_MS + 1U)));
+			network_delay(RETRY_DELAY_MS + (rand() % (RETRY_JITTER_MS + 1U)));
 		}
-
-		if (!acknowledged) return false;
 
 		report_count--;
 		memmove(&report_buffer[0], &report_buffer[1], report_count * sizeof(packet_t));
+
+		if (!acknowledged) return false;
 	}
 
 	return buffered && report_count == 0;

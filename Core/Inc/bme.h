@@ -2,9 +2,10 @@
 #define BME_H
 
 #include "stm32l4xx_hal.h"
-#include "stdint.h"
+#include <stdint.h>
+#include <stdbool.h>
 
-#define BME_CHIP                    (0x76)
+#define BME_CHIP                    (0x77)
 #define BYTE                        (8)
 #define CHIP_ID_VERIFICATION_VALUE  (0x61)
 
